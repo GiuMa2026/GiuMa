@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "apps": {
+    "samar": {
+      "android": {
+        "versionName": "1.18",
+        "versionCode": 19,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar.apk",
+        "sha256": "4b9080c1191f96ff318b274ea5b43aa428cd48d2462e0281013186e406716f48",
+        "size": 74408,
+        "note": "Aggiornamento automatico."
+      },
+      "windows": {
+        "version": "1.4.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar-Setup.exe",
+        "sha256": "ca216cb776e99edf3ef6dd666cf89f1bfbef3a51293482beada889056961f6db",
+        "size": 104527314,
+        "note": "Aggiornamento automatico."
+      }
+    },
+    "samarPro": {
+      "android": {
+        "versionName": "1.4",
+        "versionCode": 5,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro.apk",
+        "sha256": "7299da9dc16d69837aec4818d9562e8f29e635a0f2538f28afc423e5cde5d958",
+        "size": 103174,
+        "note": "Aggiornamento automatico."
+      },
+      "windows": {
+        "version": "1.3.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro-Setup.exe",
+        "sha256": "8ca9cc1709b00515611b5ad8bd7818e38043621e4ce6ff15ca1642dc1fd10b4b",
+        "size": 104572856,
+        "note": "Aggiornamento automatico."
+      }
+    },
+    "lucyPdf": {
+      "android": {
+        "versionName": "1.1",
+        "versionCode": 2,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/LucyPdf.apk",
+        "sha256": "36916f0d9ba7acdaf750b9c0da67b7957c5044e5f992b8e420966062dd5db57d",
+        "size": 45736,
+        "note": "Aggiornamento automatico."
+      }
+    },
+    "itpmsEdit": {
+      "android": {
+        "versionName": "1.5",
+        "versionCode": 6,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/ITpmsEdit.apk",
+        "sha256": "f0031dbf333c5254aa7e10c55399ad6ad7efc4b25bf4a8947a8fcab20761d90b",
+        "size": 49832,
+        "note": "Aggiornamento automatico."
+      }
+    },
+    "editCircuit": {
+      "android": {
+        "versionName": "2.16",
+        "versionCode": 27,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit.apk",
+        "sha256": "b8f9c124fe0c2a13f10f0dfe29bbccdbe729854ab108fda915cff10338d64803",
+        "size": 90792,
+        "note": "Connessioni verdi, ponte automatico e aggiornamento automatico."
+      },
+      "windows": {
+        "version": "2.16.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit-Setup.exe",
+        "sha256": "0289353237a7964c3e6848b2bfe05dd6e66bf5b4b082d9acf5b51ecad806ce29",
+        "size": 104577842,
+        "note": "Connessioni verdi, ponte automatico e aggiornamento automatico."
+      }
+    },
+    "sizeLine": {
+      "android": {
+        "versionName": "1.4",
+        "versionCode": 5,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SizeLine.apk",
+        "sha256": "68b6aefe38ceb803db2db58c48874e72bdd1e32205e5313dd769b5968f3c407a",
+        "size": 33448,
+        "note": "Aggiornamento automatico."
+      }
+    }
+  }
+}

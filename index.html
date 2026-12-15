@@ -77,6 +77,8 @@ h1 .ma{color:var(--brand)}
 .downloads .download{margin-top:0}
 .download.windows{background:var(--surface2);color:var(--ink);border:1.5px solid var(--line)}
 .download.guida{background:#ffb703;color:#241a00;border:2px solid #c98a00;box-shadow:0 8px 20px rgba(201,138,0,.28)}
+.download.qr{background:#5b21b6;color:#ffffff;border:2px solid #4c1d95;box-shadow:0 8px 20px rgba(91,33,182,.25)}
+.download.single{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
 .download:active{transform:scale(.985)}
 .download svg{width:22px;height:22px;flex:0 0 auto}
 .copyrow{display:grid;grid-template-columns:1fr;gap:8px}
@@ -121,12 +123,14 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       <h1>Giu<span class="ma">Ma</span></h1>
     </div>
     <p class="tagline">Le app di Maurizio, tutte in un posto solo.</p>
-    <p class="sub">Sei app per il lavoro di ogni giorno: catalogo articoli, catalogo condiviso, archivio PDF, fogli ruote TPMS, circuiti elettrici e dimensione dei cavi. Samar, Samar Pro ed Edit circuit ci sono anche per Windows, come programmi normali da installare sul PC.</p>
+    <p class="sub">Sei app per il lavoro di ogni giorno: catalogo articoli, catalogo condiviso, archivio PDF, fogli ruote TPMS, circuiti elettrici e dimensione dei cavi. Samar, Samar Pro ed Edit circuit ci sono anche per Windows, come programmi normali da installare sul PC. Tutte le app avvisano quando c'è un aggiornamento: il download parte da solo, poi scegli «Installa ora» o «Dopo». Ogni app ha il suo QR PDF singolo: inquadrandolo si apre solo quella app.</p>
     <div class="badges">
       <span class="badge"><span class="dot"></span>6 app</span>
       <span class="badge">Tutte gratis</span>
       <span class="badge">Android 8.0 o superiore</span>
       <span class="badge">Samar, Samar Pro ed Edit circuit anche per Windows</span>
+      <span class="badge">Aggiornamento automatico</span>
+      <span class="badge">QR singolo per ogni app</span>
     </div>
   </header>
 
@@ -145,7 +149,7 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
 
   <section class="grid" id="griglia" aria-label="Le app di GiuMa">
 
-    <article class="card" data-cat="lavoro" data-search="samar catalogo articoli foto codice cartelle ordine fornitore pdf magazzino windows pc programma installare exe setup credenziali azienda operatore ordine da prima apertura installazione guida spiegazione foto svuota bianco cancellarsi torna bianco">
+    <article class="card" data-cat="lavoro" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova samar catalogo articoli foto codice cartelle ordine fornitore pdf magazzino windows pc programma installare exe setup credenziali azienda operatore ordine da prima apertura installazione guida spiegazione foto svuota bianco cancellarsi torna bianco">
       <div class="card-top">
         <div class="app-icon icon-samar" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><rect x="9" y="9" width="13" height="13" rx="3" fill="#fff"/><rect x="26" y="9" width="13" height="13" rx="3" fill="#fff" opacity=".65"/><rect x="9" y="26" width="13" height="13" rx="3" fill="#fff" opacity=".65"/><rect x="26" y="26" width="13" height="13" rx="3" fill="#fff"/></svg>
@@ -155,6 +159,7 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       </div>
       <p class="desc">Il catalogo dei tuoi articoli sempre in tasca: foto, codice e descrizione, organizzati in cartelle tue. Alla prima apertura chiede le credenziali: AZIENDA, OPERATORE e ORDINE DA. Dopo aver generato il PDF, il foglio d'ordine si svuota e torna bianco; le credenziali restano.</p>
       <ul class="feats">
+        <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
         <li>Prima apertura: schermata credenziali con AZIENDA, OPERATORE e ORDINE DA</li>
         <li>Le credenziali compaiono in alto sul foglio d'ordine e nel PDF</li>
         <li>Articoli con foto, numero e descrizione in cartelle tue</li>
@@ -166,24 +171,32 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
         <li>Foto intere anche su tablet</li>
       </ul>
       <div class="downloads">
-        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar.apk" target="_top">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar.apk" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Android
         </a>
-        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe" target="_top">
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar-Setup.exe" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Windows
         </a>
-        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe">Copia link Windows (Samar-Setup.exe)</button>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar-Setup.exe">Copia link Windows (Samar-Setup.exe)</button>
         <a class="download guida" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Guida-Samar-e-Samar-Pro.pdf" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6V3z"/><path d="M15 3v5h5"/><circle cx="10" cy="13" r="1.6"/><path d="M7 19l3.5-3.5 2.5 2.5 2-2L18 19"/></svg>
           Scarica guida PDF con foto
+        </a>
+        <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-Samar.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+          QR PDF singolo Samar
+        </a>
+        <a class="download single" href="https://giuma2026.github.io/GiuMa/samar/" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+          Pagina singola Samar
         </a>
       </div>
       <p class="meta">Android (.apk) · Windows: programma da installare (.exe) · Guida PDF con foto</p>
     </article>
 
-    <article class="card card-pro" data-cat="lavoro" data-search="samar pro samarpro catalogo articoli foto codice condivisione condividere sincronizzazione sincronizza automatico online modifiche eliminazioni cartelle ordine personale fornitore pdf magazzino windows pc programma installare exe setup arrivi ordine ufficio acquisti codice ufficio invia inviare stampa stampare cancella cancellare credenziali azienda operatore ordine da prima apertura installazione notifica nuovo ordine arrivato guida spiegazione foto svuota bianco cancellarsi torna bianco">
+    <article class="card card-pro" data-cat="lavoro" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova samar pro samarpro catalogo articoli foto codice condivisione condividere sincronizzazione sincronizza automatico online modifiche eliminazioni cartelle ordine personale fornitore pdf magazzino windows pc programma installare exe setup arrivi ordine ufficio acquisti codice ufficio invia inviare stampa stampare cancella cancellare credenziali azienda operatore ordine da prima apertura installazione notifica nuovo ordine arrivato guida spiegazione foto svuota bianco cancellarsi torna bianco">
       <div class="card-top">
         <div class="app-icon icon-samarpro" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="12" height="12" rx="3" fill="#fff"/><rect x="28" y="8" width="12" height="12" rx="3" fill="#fff" opacity=".65"/><rect x="8" y="28" width="12" height="12" rx="3" fill="#fff" opacity=".65"/><path d="M30 34a7 7 0 0 1 11-4M41 24v6h-6M38 36a7 7 0 0 1-11 4M27 44v-6h6" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(-3 -4)"/></svg>
@@ -193,6 +206,7 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       </div>
       <p class="desc">Come Samar, ma con il catalogo condiviso: il primo genera il codice e il catalogo si carica online automaticamente. Chi inserisce lo stesso codice lo riceve subito. Alla prima apertura chiede le credenziali: AZIENDA, OPERATORE e ORDINE DA. Chi crea il codice condivisione genera anche il codice ufficio acquisti: tutti inviano il foglio d'ordine all'ufficio, solo l'ufficio vede Arrivi Ordine e riceve la notifica quando arriva un nuovo ordine. Dopo aver generato il PDF, il foglio d'ordine si svuota e torna bianco; le credenziali restano.</p>
       <ul class="feats">
+        <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
         <li>Prima apertura: schermata credenziali con AZIENDA, OPERATORE e ORDINE DA</li>
         <li>Le credenziali compaiono in alto sul foglio d'ordine e nel PDF</li>
         <li>Il primo tocca «Codice condivisione», genera il codice e il suo catalogo va online da solo</li>
@@ -208,24 +222,32 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
         <li>Ricerca veloce in tutte le cartelle, per codice o descrizione</li>
       </ul>
       <div class="downloads">
-        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro.apk" target="_top">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro.apk" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Android
         </a>
-        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe" target="_top">
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro-Setup.exe" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Windows
         </a>
-        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe">Copia link Windows (SamarPro-Setup.exe)</button>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro-Setup.exe">Copia link Windows (SamarPro-Setup.exe)</button>
         <a class="download guida" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Guida-Samar-e-Samar-Pro.pdf" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6V3z"/><path d="M15 3v5h5"/><circle cx="10" cy="13" r="1.6"/><path d="M7 19l3.5-3.5 2.5 2.5 2-2L18 19"/></svg>
           Scarica guida PDF con foto
+        </a>
+        <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-Samar-Pro.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+          QR PDF singolo Samar Pro
+        </a>
+        <a class="download single" href="https://giuma2026.github.io/GiuMa/samar-pro/" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+          Pagina singola Samar Pro
         </a>
       </div>
       <p class="meta">Android (.apk) · Windows: programma da installare (.exe) · Guida PDF con foto</p>
     </article>
 
-    <article class="card" data-cat="documenti" data-search="lucypdf lucy pdf archivio documenti cartelle ricerca">
+    <article class="card" data-cat="documenti" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova lucypdf lucy pdf archivio documenti cartelle ricerca">
       <div class="card-top">
         <div class="app-icon icon-lucy" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><path d="M14 5h14l8 8v30H14V5z" fill="#fff"/><path d="M28 5v8h8" fill="#bfe3c6"/><path d="M19 24h12M19 30h12M19 36h8" stroke="#2c7a3f" stroke-width="3" stroke-linecap="round"/></svg>
@@ -235,18 +257,29 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       </div>
       <p class="desc">L'archivio dei tuoi PDF, ordinato in cartelle create da te e facile da sfogliare.</p>
       <ul class="feats">
+        <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
         <li>Cartelle tue, con i PDF dentro</li>
         <li>Tasto di ricerca per trovare subito il documento</li>
         <li>Sfoglia e apri i PDF dal telefono</li>
       </ul>
-      <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/LucyPdf.apk" target="_top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Scarica gratis
-      </a>
+      <div class="downloads">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/LucyPdf.apk" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica gratis
+        </a>
+        <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-LucyPdf.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+          QR PDF singolo LucyPdf
+        </a>
+        <a class="download single" href="https://giuma2026.github.io/GiuMa/lucypdf/" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+          Pagina singola LucyPdf
+        </a>
+      </div>
       <p class="meta">File Android (.apk) · Android 8.0+</p>
     </article>
 
-    <article class="card" data-cat="lavoro tecnica" data-search="itpms edit ruote pneumatici sensori tpms cliente matricola assi">
+    <article class="card" data-cat="lavoro tecnica" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova itpms edit ruote pneumatici sensori tpms cliente matricola assi">
       <div class="card-top">
         <div class="app-icon icon-itpms" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="17" stroke="#fff" stroke-width="6"/><circle cx="24" cy="24" r="6.5" fill="#fff"/><path d="M24 13v5M24 30v5M13 24h5M30 24h5M16.2 16.2l3.5 3.5M28.3 28.3l3.5 3.5M31.8 16.2l-3.5 3.5M19.7 28.3l-3.5 3.5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
@@ -256,18 +289,29 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       </div>
       <p class="desc">Fogli ruote con nome cliente e matricola, e i codici dei sensori TPMS ruota per ruota.</p>
       <ul class="feats">
+        <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
         <li>Configurazioni da 1 asse 2 ruote fino a 4 assi doppio 16 ruote</li>
         <li>Schema ruote con identificazione sensore TPMS</li>
         <li>PDF salvati dentro l'app, ritrovabili per cliente e matricola</li>
       </ul>
-      <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/ITpmsEdit.apk" target="_top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Scarica gratis
-      </a>
+      <div class="downloads">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/ITpmsEdit.apk" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica gratis
+        </a>
+        <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-ITpms-Edit.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+          QR PDF singolo ITpms Edit
+        </a>
+        <a class="download single" href="https://giuma2026.github.io/GiuMa/itpms-edit/" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+          Pagina singola ITpms Edit
+        </a>
+      </div>
       <p class="meta">File Android (.apk) · Android 8.0+</p>
     </article>
 
-    <article class="card" data-cat="tecnica" data-search="edit circuit circuito elettrico elettronico simulatore simulazione tasto nomi nome sopra componenti lampadina batteria corrente fusibile ampere foglio ingrandibile tablet valori chiaro massa spostabile windows pc programma installare exe setup connessioni verdi fili verdi ponte automatico linea a ponte incrocio incrociano sopra">
+    <article class="card" data-cat="tecnica" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova edit circuit circuito elettrico elettronico simulatore simulazione tasto nomi nome sopra componenti lampadina batteria corrente fusibile ampere foglio ingrandibile tablet valori chiaro massa spostabile windows pc programma installare exe setup connessioni verdi fili verdi ponte automatico linea a ponte incrocio incrociano sopra">
       <div class="card-top">
         <div class="app-icon icon-circuit" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><path d="M10 38V24h8M30 24h8v14M10 38h28" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="7" fill="#fff"/><path d="M21 21l6 6M27 21l-6 6" stroke="#15906e" stroke-width="2.6" stroke-linecap="round"/><circle cx="10" cy="38" r="3.4" fill="#fff"/><circle cx="38" cy="38" r="3.4" fill="#fff"/></svg>
@@ -277,6 +321,7 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       </div>
       <p class="desc">Disegna circuiti elettrici ed elettronici sul telefono e sul tablet e guardali funzionare, con la corrente animata. Le connessioni sono verdi e, quando un filo passa sopra un altro senza collegarsi, in automatico fa la linea a ponte.</p>
       <ul class="feats">
+        <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
         <li>Connessioni verdi</li>
         <li>Ponte automatico: se un filo passa sopra un altro senza collegarsi, fa da solo la linea a ponte</li>
         <li>Componenti e fili su griglia, a tutto schermo</li>
@@ -292,20 +337,28 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
         <li>Circuiti salvati con nome, esempi già pronti</li>
       </ul>
       <div class="downloads">
-        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.6/EditCircuit.apk" target="_top">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit.apk" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Android
         </a>
-        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.6/EditCircuit-Setup.exe" target="_top">
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit-Setup.exe" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Windows
         </a>
-        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.6/EditCircuit-Setup.exe">Copia link Windows (EditCircuit-Setup.exe)</button>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit-Setup.exe">Copia link Windows (EditCircuit-Setup.exe)</button>
+        <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-Edit-circuit.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+          QR PDF singolo Edit circuit
+        </a>
+        <a class="download single" href="https://giuma2026.github.io/GiuMa/edit-circuit/" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+          Pagina singola Edit circuit
+        </a>
       </div>
       <p class="meta">Android (.apk) · Windows: programma da installare (.exe)</p>
     </article>
 
-    <article class="card" data-cat="tecnica" data-search="sizeline size line cavo dimensione sezione mm2 lunghezza volts volt kw potenza motore fusibile">
+    <article class="card" data-cat="tecnica" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova sizeline size line cavo dimensione sezione mm2 lunghezza volts volt kw potenza motore fusibile">
       <div class="card-top">
         <div class="app-icon icon-sizeline" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="17" stroke="#fff" stroke-width="4"/><circle cx="24" cy="24" r="4.2" fill="#fff"/><circle cx="15.5" cy="19" r="3.4" fill="#fff" opacity=".85"/><circle cx="32.5" cy="19" r="3.4" fill="#fff" opacity=".85"/><circle cx="15.5" cy="29.5" r="3.4" fill="#fff" opacity=".85"/><circle cx="32.5" cy="29.5" r="3.4" fill="#fff" opacity=".85"/><circle cx="24" cy="33.5" r="3.4" fill="#fff" opacity=".85"/><circle cx="24" cy="14.5" r="3.4" fill="#fff" opacity=".85"/></svg>
@@ -315,14 +368,25 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       </div>
       <p class="desc">Inserisci lunghezza, volts e kW del motore: SizeLine ti dice la dimensione del cavo in mm² e il fusibile consigliato, calcolato dall'app.</p>
       <ul class="feats">
+        <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
         <li>Scheda semplice con lunghezza, volts e kW motore</li>
         <li>Risultato chiaro: la sezione del cavo in mm²</li>
         <li>Fusibile consigliato calcolato dall'app, senza doverlo inserire tu</li>
       </ul>
-      <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/SizeLine.apk" target="_top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
-        Scarica gratis
-      </a>
+      <div class="downloads">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SizeLine.apk" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica gratis
+        </a>
+        <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-SizeLine.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
+          QR PDF singolo SizeLine
+        </a>
+        <a class="download single" href="https://giuma2026.github.io/GiuMa/sizeline/" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+          Pagina singola SizeLine
+        </a>
+      </div>
       <p class="meta">File Android (.apk) · Android 8.0+</p>
     </article>
 
@@ -332,7 +396,7 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
 
   <section class="install" aria-label="Come installare">
     <h2>Come installare</h2>
-    <p>Le app di GiuMa si installano direttamente dal file scaricato, senza passare da Google Play. Samar, Samar Pro ed Edit circuit si installano anche su Windows, come programmi normali.</p>
+    <p>Le app di GiuMa si installano direttamente dal file scaricato, senza passare da Google Play. Samar, Samar Pro ed Edit circuit si installano anche su Windows, come programmi normali. Quando esce una versione nuova, ogni app (Android e Windows) ti avvisa e il download parte da solo: alla fine scegli «Installa ora» oppure «Dopo». Con il tasto «QR PDF singolo» scarichi il foglio QR di una sola app: chi lo inquadra apre solo quella app e clicca «Scarica».</p>
     <div class="steps">
       <div class="step">
         <div class="num">1</div>
@@ -355,17 +419,17 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
   <section class="pc-links" aria-label="Scarica per Windows dal PC">
     <h2>Scarica per Windows dal PC</h2>
     <p>Dal computer clicca il tasto «Scarica per Windows» sotto l'app: il file si scarica e GiuMa resta aperta, non diventa bianca. Se il browser blocca il file perché è un programma (.exe), in alto a destra clicca sui tre puntini del download e scegli «Mantieni» / «Conserva comunque». Se ancora non parte, usa il tasto «Copia link Windows» sotto l'app, incolla il link nella barra in alto del browser e premi Invio: oppure clicca uno di questi link scritti qui sotto.</p>
-    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe" target="_top">
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar-Setup.exe" target="_top">
       <strong>Samar per Windows</strong>
-      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe</span>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/Samar-Setup.exe</span>
     </a>
-    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe" target="_top">
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro-Setup.exe" target="_top">
       <strong>Samar Pro per Windows</strong>
-      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe</span>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/SamarPro-Setup.exe</span>
     </a>
-    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.6/EditCircuit-Setup.exe" target="_top">
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit-Setup.exe" target="_top">
       <strong>Edit circuit per Windows</strong>
-      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.6/EditCircuit-Setup.exe</span>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit-Setup.exe</span>
     </a>
   </section>
 
