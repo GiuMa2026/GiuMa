@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.16",
-        "versionCode": 27,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit.apk",
-        "sha256": "b8f9c124fe0c2a13f10f0dfe29bbccdbe729854ab108fda915cff10338d64803",
-        "size": 90792,
-        "note": "Connessioni verdi, ponte automatico e aggiornamento automatico."
+        "versionName": "2.17",
+        "versionCode": 28,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.8/EditCircuit.apk",
+        "sha256": "38269c9ce514a22f704d49963be054c74f67527056129065439f0e15293d9a4d",
+        "size": 94888,
+        "note": "Connessioni + e - separate con giro visibile."
       },
       "windows": {
-        "version": "2.16.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/EditCircuit-Setup.exe",
-        "sha256": "0289353237a7964c3e6848b2bfe05dd6e66bf5b4b082d9acf5b51ecad806ce29",
-        "size": 104577842,
-        "note": "Connessioni verdi, ponte automatico e aggiornamento automatico."
+        "version": "2.17.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.8/EditCircuit-Setup.exe",
+        "sha256": "65b85d2388235ac94a4a297f2aab22d86fd3ad126a70bb12aafffe097fe6339d",
+        "size": 104610322,
+        "note": "Connessioni + e - separate con giro visibile."
       }
     },
     "sizeLine": {
