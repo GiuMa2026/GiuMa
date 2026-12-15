@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GiuMa — Le app di Maurizio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef3ee; --surface:#ffffff; --surface2:#e3ede3; --ink:#14231a; --muted:#5a6d60;
+  --line:#d5e0d5; --brand:#177245; --brand-ink:#ffffff; --chip:#ffffff;
+  --shadow:0 14px 34px rgba(20,60,35,.12);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1510;--surface:#17211a;--surface2:#1e2b21;--ink:#eef6ef;--muted:#a7bca9;--line:#2b3d2f;--brand:#2fae6b;--brand-ink:#07130b;--chip:#17211a;--shadow:0 14px 34px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 56px}
+
+/* Hero */
+.hero{padding:38px 0 8px;text-align:left}
+.logo-row{display:flex;align-items:center;gap:16px}
+.logo-mark{width:68px;height:68px;flex:0 0 auto;border-radius:20px;background:linear-gradient(145deg,#1d9d5f,#0e5c38);display:grid;place-items:center;box-shadow:var(--shadow)}
+.logo-mark svg{width:40px;height:40px}
+h1{font-family:"Bricolage Grotesque",Manrope,sans-serif;font-size:clamp(44px,9vw,72px);line-height:.95;margin:0;letter-spacing:-.02em}
+h1 .ma{color:var(--brand)}
+.tagline{font-size:clamp(18px,4.5vw,23px);font-weight:700;margin:18px 0 6px;max-width:620px;line-height:1.35}
+.sub{color:var(--muted);font-size:16px;line-height:1.55;margin:0;max-width:620px;font-weight:600}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+.badge{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:800}
+.badge .dot{width:9px;height:9px;border-radius:50%;background:#22a35f}
+
+/* Search + filters */
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:18px 0 12px}
+.search{display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:0 16px;min-height:56px}
+.search svg{flex:0 0 auto;opacity:.55}
+.search input{border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:17px;font-weight:600;width:100%;min-height:54px}
+.search input::placeholder{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.filters button{font:inherit;font-weight:800;font-size:15px;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+
+/* App cards */
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:10px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.card-top{display:flex;gap:16px;align-items:flex-start}
+.app-icon{width:76px;height:76px;flex:0 0 auto;border-radius:22px;display:grid;place-items:center}
+.app-icon svg{width:46px;height:46px}
+.icon-samar{background:linear-gradient(145deg,#25a864,#0f6b3c)}
+.icon-samarpro{background:linear-gradient(145deg,#12b76a,#075e33)}
+.card-pro{border:2px solid #1d9d5f}
+.pro-badge{display:inline-flex;align-items:center;background:#0f7a43;color:#fff;font-family:Manrope,sans-serif;font-size:13px;font-weight:800;letter-spacing:.08em;border-radius:999px;padding:5px 10px;vertical-align:middle;margin-left:8px}
+.icon-lucy{background:linear-gradient(145deg,#57b06a,#2c7a3f)}
+.icon-itpms{background:linear-gradient(145deg,#2b7de0,#154a96)}
+.icon-circuit{background:linear-gradient(145deg,#18a06b 20%,#1d9fc4)}
+.icon-sizeline{background:linear-gradient(145deg,#159a5c 25%,#12a5c9)}
+.card h2{font-family:"Bricolage Grotesque",Manrope,sans-serif;font-size:27px;margin:2px 0 2px;line-height:1.1;display:flex;align-items:center;flex-wrap:wrap}
+.cat{color:var(--muted);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.07em}
+.price{margin-left:auto;text-align:right;flex:0 0 auto}
+.price strong{display:block;font-size:19px;color:var(--brand)}
+.price span{font-size:12.5px;color:var(--muted);font-weight:700}
+.desc{font-size:16.5px;line-height:1.55;font-weight:600;margin:16px 0 0}
+.feats{list-style:none;margin:14px 0 20px;padding:0;display:grid;gap:8px}
+.feats li{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:600;color:var(--muted);line-height:1.45}
+.feats li::before{content:"";flex:0 0 auto;width:20px;height:20px;margin-top:1px;border-radius:50%;background:var(--surface2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23177245' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center/12px no-repeat}
+.downloads{margin-top:auto;display:grid;gap:10px}
+.download{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;border-radius:17px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-size:18px;font-weight:800;padding:14px 18px;text-align:center}
+.downloads .download{margin-top:0}
+.download.windows{background:var(--surface2);color:var(--ink);border:1.5px solid var(--line)}
+.download.guida{background:#ffb703;color:#241a00;border:2px solid #c98a00;box-shadow:0 8px 20px rgba(201,138,0,.28)}
+.download:active{transform:scale(.985)}
+.download svg{width:22px;height:22px;flex:0 0 auto}
+.copyrow{display:grid;grid-template-columns:1fr;gap:8px}
+.copybtn{font:inherit;font-weight:800;font-size:15px;min-height:48px;border-radius:14px;border:1.5px dashed var(--brand);background:transparent;color:var(--brand);cursor:pointer;padding:10px 14px}
+.copybtn:active{transform:scale(.985)}
+.dl-status{display:none;position:fixed;left:16px;right:16px;bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));margin:0 auto 14px;max-width:720px;z-index:30;background:#fff4d6;color:#5c4300;border:1.5px solid #e3b505;border-radius:14px;padding:14px 16px;font-size:15px;font-weight:700;line-height:1.5;box-shadow:var(--shadow);cursor:pointer}
+.dl-status.show{display:block}
+@media (prefers-color-scheme:dark){.dl-status{background:#33290a;color:#ffe9a8;border-color:#8a6d00}}
+.meta{text-align:center;color:var(--muted);font-size:13.5px;font-weight:700;margin:10px 0 0}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:22px;padding:34px 22px;text-align:center;font-weight:700;color:var(--muted);font-size:16px;margin-top:10px}
+.empty.show{display:block}
+
+/* Install */
+.install{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:26px 22px}
+.install h2{font-family:"Bricolage Grotesque",Manrope,sans-serif;font-size:28px;margin:0 0 6px}
+.install>p{color:var(--muted);font-weight:600;line-height:1.55;margin:0 0 20px}
+.steps{display:grid;gap:14px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--surface2);border-radius:20px;padding:20px}
+.step .num{width:42px;height:42px;border-radius:14px;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-size:21px;font-weight:800;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:17.5px}
+.step p{margin:0;color:var(--muted);font-weight:600;line-height:1.55;font-size:15px}
+.pc-links{margin-top:16px;background:var(--surface);border:2px solid var(--brand);border-radius:26px;padding:26px 22px}
+.pc-links h2{font-family:"Bricolage Grotesque",Manrope,sans-serif;font-size:28px;margin:0 0 6px}
+.pc-links>p{color:var(--muted);font-weight:600;line-height:1.55;margin:0 0 18px}
+.pc-link{display:block;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:10px;text-decoration:none}
+.pc-link strong{display:block;font-size:17px;margin-bottom:4px}
+.pc-link span{display:block;color:var(--brand);font-weight:700;font-size:14.5px;line-height:1.5;word-break:break-all}
+.note{margin:22px 4px 0;color:var(--muted);font-size:13.5px;line-height:1.6;font-weight:600;text-align:center}
+footer{margin-top:36px;text-align:center;color:var(--muted);font-weight:700;font-size:14px}
+footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font-size:17px}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <div class="logo-row">
+      <div class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none"><path d="M10 16l14-7 14 7v16L24 39 10 32V16z" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/><path d="M10 16l14 7 14-7M24 23v16" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/></svg>
+      </div>
+      <h1>Giu<span class="ma">Ma</span></h1>
+    </div>
+    <p class="tagline">Le app di Maurizio, tutte in un posto solo.</p>
+    <p class="sub">Sei app per il lavoro di ogni giorno: catalogo articoli, catalogo condiviso, archivio PDF, fogli ruote TPMS, circuiti elettrici e dimensione dei cavi. Samar, Samar Pro ed Edit circuit ci sono anche per Windows, come programmi normali da installare sul PC.</p>
+    <div class="badges">
+      <span class="badge"><span class="dot"></span>6 app</span>
+      <span class="badge">Tutte gratis</span>
+      <span class="badge">Android 8.0 o superiore</span>
+      <span class="badge">Samar, Samar Pro ed Edit circuit anche per Windows</span>
+    </div>
+  </header>
+
+  <div class="tools">
+    <label class="search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+      <input id="cerca" type="search" placeholder="Cerca un'app…" aria-label="Cerca un'app">
+    </label>
+    <div class="filters" role="group" aria-label="Filtra per categoria">
+      <button type="button" data-filter="tutte" aria-pressed="true">Tutte</button>
+      <button type="button" data-filter="lavoro" aria-pressed="false">Lavoro</button>
+      <button type="button" data-filter="documenti" aria-pressed="false">Documenti</button>
+      <button type="button" data-filter="tecnica" aria-pressed="false">Tecnica</button>
+    </div>
+  </div>
+
+  <section class="grid" id="griglia" aria-label="Le app di GiuMa">
+
+    <article class="card" data-cat="lavoro" data-search="samar catalogo articoli foto codice cartelle ordine fornitore pdf magazzino windows pc programma installare exe setup credenziali azienda operatore ordine da prima apertura installazione guida spiegazione foto svuota bianco cancellarsi torna bianco">
+      <div class="card-top">
+        <div class="app-icon icon-samar" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="9" y="9" width="13" height="13" rx="3" fill="#fff"/><rect x="26" y="9" width="13" height="13" rx="3" fill="#fff" opacity=".65"/><rect x="9" y="26" width="13" height="13" rx="3" fill="#fff" opacity=".65"/><rect x="26" y="26" width="13" height="13" rx="3" fill="#fff"/></svg>
+        </div>
+        <div><div class="cat">Lavoro</div><h2>Samar</h2></div>
+        <div class="price"><strong>Gratis</strong><span>Android · Windows</span></div>
+      </div>
+      <p class="desc">Il catalogo dei tuoi articoli sempre in tasca: foto, codice e descrizione, organizzati in cartelle tue. Alla prima apertura chiede le credenziali: AZIENDA, OPERATORE e ORDINE DA. Dopo aver generato il PDF, il foglio d'ordine si svuota e torna bianco; le credenziali restano.</p>
+      <ul class="feats">
+        <li>Prima apertura: schermata credenziali con AZIENDA, OPERATORE e ORDINE DA</li>
+        <li>Le credenziali compaiono in alto sul foglio d'ordine e nel PDF</li>
+        <li>Articoli con foto, numero e descrizione in cartelle tue</li>
+        <li>Tocca un articolo, scegli la quantità e va nel foglio d'ordine</li>
+        <li>Foglio d'ordine in PDF con fornitore, descrizione, codice e quantità</li>
+        <li>Dopo il PDF il foglio d'ordine si svuota e torna bianco, le credenziali restano</li>
+        <li>Guida PDF con foto e spiegazione di tutte le varianti, scaricabile qui sotto</li>
+        <li>Ricerca veloce in tutte le cartelle, per codice o descrizione</li>
+        <li>Foto intere anche su tablet</li>
+      </ul>
+      <div class="downloads">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar.apk" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica per Android
+        </a>
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica per Windows
+        </a>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe">Copia link Windows (Samar-Setup.exe)</button>
+        <a class="download guida" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Guida-Samar-e-Samar-Pro.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6V3z"/><path d="M15 3v5h5"/><circle cx="10" cy="13" r="1.6"/><path d="M7 19l3.5-3.5 2.5 2.5 2-2L18 19"/></svg>
+          Scarica guida PDF con foto
+        </a>
+      </div>
+      <p class="meta">Android (.apk) · Windows: programma da installare (.exe) · Guida PDF con foto</p>
+    </article>
+
+    <article class="card card-pro" data-cat="lavoro" data-search="samar pro samarpro catalogo articoli foto codice condivisione condividere sincronizzazione sincronizza automatico online modifiche eliminazioni cartelle ordine personale fornitore pdf magazzino windows pc programma installare exe setup arrivi ordine ufficio acquisti codice ufficio invia inviare stampa stampare cancella cancellare credenziali azienda operatore ordine da prima apertura installazione notifica nuovo ordine arrivato guida spiegazione foto svuota bianco cancellarsi torna bianco">
+      <div class="card-top">
+        <div class="app-icon icon-samarpro" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="12" height="12" rx="3" fill="#fff"/><rect x="28" y="8" width="12" height="12" rx="3" fill="#fff" opacity=".65"/><rect x="8" y="28" width="12" height="12" rx="3" fill="#fff" opacity=".65"/><path d="M30 34a7 7 0 0 1 11-4M41 24v6h-6M38 36a7 7 0 0 1-11 4M27 44v-6h6" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(-3 -4)"/></svg>
+        </div>
+        <div><div class="cat">Lavoro · Condivisione</div><h2>Samar Pro <span class="pro-badge">PRO</span></h2></div>
+        <div class="price"><strong>Gratis</strong><span>Android · Windows</span></div>
+      </div>
+      <p class="desc">Come Samar, ma con il catalogo condiviso: il primo genera il codice e il catalogo si carica online automaticamente. Chi inserisce lo stesso codice lo riceve subito. Alla prima apertura chiede le credenziali: AZIENDA, OPERATORE e ORDINE DA. Chi crea il codice condivisione genera anche il codice ufficio acquisti: tutti inviano il foglio d'ordine all'ufficio, solo l'ufficio vede Arrivi Ordine e riceve la notifica quando arriva un nuovo ordine. Dopo aver generato il PDF, il foglio d'ordine si svuota e torna bianco; le credenziali restano.</p>
+      <ul class="feats">
+        <li>Prima apertura: schermata credenziali con AZIENDA, OPERATORE e ORDINE DA</li>
+        <li>Le credenziali compaiono in alto sul foglio d'ordine e nel PDF</li>
+        <li>Il primo tocca «Codice condivisione», genera il codice e il suo catalogo va online da solo</li>
+        <li>Chi inserisce lo stesso codice riceve il catalogo, con cartelle e foto</li>
+        <li>Nuovi articoli, modifiche ed eliminazioni si sincronizzano automaticamente per tutti</li>
+        <li>Foglio d'ordine personale per ognuno</li>
+        <li>Chi crea il codice condivisione genera anche il codice ufficio acquisti, da dare solo all'ufficio</li>
+        <li>Tutti inviano il foglio d'ordine all'ufficio acquisti</li>
+        <li>Solo l'ufficio acquisti vede «Arrivi Ordine»: stampa il PDF e poi lo cancella</li>
+        <li>Quando l'ufficio acquisti riceve un ordine, Samar Pro lo notifica: «Nuovo ordine arrivato»</li>
+        <li>Dopo il PDF il foglio d'ordine si svuota e torna bianco, le credenziali restano</li>
+        <li>Guida PDF con foto e spiegazione di tutte le varianti, scaricabile qui sotto</li>
+        <li>Ricerca veloce in tutte le cartelle, per codice o descrizione</li>
+      </ul>
+      <div class="downloads">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro.apk" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica per Android
+        </a>
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica per Windows
+        </a>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe">Copia link Windows (SamarPro-Setup.exe)</button>
+        <a class="download guida" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Guida-Samar-e-Samar-Pro.pdf" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6V3z"/><path d="M15 3v5h5"/><circle cx="10" cy="13" r="1.6"/><path d="M7 19l3.5-3.5 2.5 2.5 2-2L18 19"/></svg>
+          Scarica guida PDF con foto
+        </a>
+      </div>
+      <p class="meta">Android (.apk) · Windows: programma da installare (.exe) · Guida PDF con foto</p>
+    </article>
+
+    <article class="card" data-cat="documenti" data-search="lucypdf lucy pdf archivio documenti cartelle ricerca">
+      <div class="card-top">
+        <div class="app-icon icon-lucy" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M14 5h14l8 8v30H14V5z" fill="#fff"/><path d="M28 5v8h8" fill="#bfe3c6"/><path d="M19 24h12M19 30h12M19 36h8" stroke="#2c7a3f" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+        <div><div class="cat">Documenti</div><h2>LucyPdf</h2></div>
+        <div class="price"><strong>Gratis</strong><span>Android</span></div>
+      </div>
+      <p class="desc">L'archivio dei tuoi PDF, ordinato in cartelle create da te e facile da sfogliare.</p>
+      <ul class="feats">
+        <li>Cartelle tue, con i PDF dentro</li>
+        <li>Tasto di ricerca per trovare subito il documento</li>
+        <li>Sfoglia e apri i PDF dal telefono</li>
+      </ul>
+      <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/LucyPdf.apk" target="_top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Scarica gratis
+      </a>
+      <p class="meta">File Android (.apk) · Android 8.0+</p>
+    </article>
+
+    <article class="card" data-cat="lavoro tecnica" data-search="itpms edit ruote pneumatici sensori tpms cliente matricola assi">
+      <div class="card-top">
+        <div class="app-icon icon-itpms" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="17" stroke="#fff" stroke-width="6"/><circle cx="24" cy="24" r="6.5" fill="#fff"/><path d="M24 13v5M24 30v5M13 24h5M30 24h5M16.2 16.2l3.5 3.5M28.3 28.3l3.5 3.5M31.8 16.2l-3.5 3.5M19.7 28.3l-3.5 3.5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+        <div><div class="cat">Lavoro · Tecnica</div><h2>ITpms Edit</h2></div>
+        <div class="price"><strong>Gratis</strong><span>Android</span></div>
+      </div>
+      <p class="desc">Fogli ruote con nome cliente e matricola, e i codici dei sensori TPMS ruota per ruota.</p>
+      <ul class="feats">
+        <li>Configurazioni da 1 asse 2 ruote fino a 4 assi doppio 16 ruote</li>
+        <li>Schema ruote con identificazione sensore TPMS</li>
+        <li>PDF salvati dentro l'app, ritrovabili per cliente e matricola</li>
+      </ul>
+      <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/ITpmsEdit.apk" target="_top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Scarica gratis
+      </a>
+      <p class="meta">File Android (.apk) · Android 8.0+</p>
+    </article>
+
+    <article class="card" data-cat="tecnica" data-search="edit circuit circuito elettrico elettronico simulatore simulazione tasto nomi nome sopra componenti lampadina batteria corrente fusibile ampere foglio ingrandibile tablet valori chiaro massa spostabile windows pc programma installare exe setup">
+      <div class="card-top">
+        <div class="app-icon icon-circuit" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M10 38V24h8M30 24h8v14M10 38h28" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="7" fill="#fff"/><path d="M21 21l6 6M27 21l-6 6" stroke="#15906e" stroke-width="2.6" stroke-linecap="round"/><circle cx="10" cy="38" r="3.4" fill="#fff"/><circle cx="38" cy="38" r="3.4" fill="#fff"/></svg>
+        </div>
+        <div><div class="cat">Tecnica</div><h2>Edit circuit</h2></div>
+        <div class="price"><strong>Gratis</strong><span>Android · Windows</span></div>
+      </div>
+      <p class="desc">Disegna circuiti elettrici ed elettronici sul telefono e sul tablet e guardali funzionare, con la corrente animata.</p>
+      <ul class="feats">
+        <li>Componenti e fili su griglia, a tutto schermo</li>
+        <li>Trascina i componenti e collega da pallino a pallino</li>
+        <li>Massa spostabile trascinandola col dito</li>
+        <li>Tocca una lampadina per aumentare o abbassare il voltaggio</li>
+        <li>Fusibile con ampere regolabili da te</li>
+        <li>Pallini di connessione piccoli e neri, rossi quando colleghi</li>
+        <li>Nome sopra ogni componente, senza valori: schema più chiaro</li>
+        <li>Piccolo tasto Simulazione per avviare il circuito</li>
+        <li>Foglio pulito ogni volta che apri l'app</li>
+        <li>Foglio di lavoro ingrandibile di più, compatibile con tablet</li>
+        <li>Circuiti salvati con nome, esempi già pronti</li>
+      </ul>
+      <div class="downloads">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/EditCircuit.apk" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica per Android
+        </a>
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/EditCircuit-Setup.exe" target="_top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          Scarica per Windows
+        </a>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/EditCircuit-Setup.exe">Copia link Windows (EditCircuit-Setup.exe)</button>
+      </div>
+      <p class="meta">Android (.apk) · Windows: programma da installare (.exe)</p>
+    </article>
+
+    <article class="card" data-cat="tecnica" data-search="sizeline size line cavo dimensione sezione mm2 lunghezza volts volt kw potenza motore fusibile">
+      <div class="card-top">
+        <div class="app-icon icon-sizeline" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="17" stroke="#fff" stroke-width="4"/><circle cx="24" cy="24" r="4.2" fill="#fff"/><circle cx="15.5" cy="19" r="3.4" fill="#fff" opacity=".85"/><circle cx="32.5" cy="19" r="3.4" fill="#fff" opacity=".85"/><circle cx="15.5" cy="29.5" r="3.4" fill="#fff" opacity=".85"/><circle cx="32.5" cy="29.5" r="3.4" fill="#fff" opacity=".85"/><circle cx="24" cy="33.5" r="3.4" fill="#fff" opacity=".85"/><circle cx="24" cy="14.5" r="3.4" fill="#fff" opacity=".85"/></svg>
+        </div>
+        <div><div class="cat">Tecnica</div><h2>SizeLine</h2></div>
+        <div class="price"><strong>Gratis</strong><span>Android</span></div>
+      </div>
+      <p class="desc">Inserisci lunghezza, volts e kW del motore: SizeLine ti dice la dimensione del cavo in mm² e il fusibile consigliato, calcolato dall'app.</p>
+      <ul class="feats">
+        <li>Scheda semplice con lunghezza, volts e kW motore</li>
+        <li>Risultato chiaro: la sezione del cavo in mm²</li>
+        <li>Fusibile consigliato calcolato dall'app, senza doverlo inserire tu</li>
+      </ul>
+      <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/SizeLine.apk" target="_top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Scarica gratis
+      </a>
+      <p class="meta">File Android (.apk) · Android 8.0+</p>
+    </article>
+
+  </section>
+  <div class="dl-status" id="dl-status" role="status" title="Tocca per chiudere"></div>
+  <div class="empty" id="vuoto">Nessuna app trovata. Prova con un altro nome.</div>
+
+  <section class="install" aria-label="Come installare">
+    <h2>Come installare</h2>
+    <p>Le app di GiuMa si installano direttamente dal file scaricato, senza passare da Google Play. Samar, Samar Pro ed Edit circuit si installano anche su Windows, come programmi normali.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Scarica il file</h3>
+        <p>Sotto l'app che vuoi, scegli Android oppure Windows (Samar, Samar Pro ed Edit circuit). Il download parte subito, anche dal PC, e GiuMa resta aperta. Se Edge o Chrome bloccano il file .exe, apri l'elenco download in alto a destra e scegli «Mantieni» / «Conserva comunque».</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Apri il file</h3>
+        <p>Apri il file scaricato, dalla notifica oppure dalla cartella Download.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Installa</h3>
+        <p>Su Android, se chiede il permesso di installare da questa origine, consenti e tocca «Installa» (serve Android 8.0 o superiore). Su Windows segui l'installazione guidata fino alla fine.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pc-links" aria-label="Scarica per Windows dal PC">
+    <h2>Scarica per Windows dal PC</h2>
+    <p>Dal computer clicca il tasto «Scarica per Windows» sotto l'app: il file si scarica e GiuMa resta aperta, non diventa bianca. Se il browser blocca il file perché è un programma (.exe), in alto a destra clicca sui tre puntini del download e scegli «Mantieni» / «Conserva comunque». Se ancora non parte, usa il tasto «Copia link Windows» sotto l'app, incolla il link nella barra in alto del browser e premi Invio: oppure clicca uno di questi link scritti qui sotto.</p>
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe" target="_top">
+      <strong>Samar per Windows</strong>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/Samar-Setup.exe</span>
+    </a>
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe" target="_top">
+      <strong>Samar Pro per Windows</strong>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.5/SamarPro-Setup.exe</span>
+    </a>
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/EditCircuit-Setup.exe" target="_top">
+      <strong>Edit circuit per Windows</strong>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.0/EditCircuit-Setup.exe</span>
+    </a>
+  </section>
+
+  <p class="note">I download sono permanenti su GitHub e non scadono.</p>
+
+  <footer><strong>GiuMa</strong><br>Le app di Maurizio · Gratis per Android · Samar, Samar Pro ed Edit circuit anche per Windows</footer>
+</main>
+
+<script>
+(function(){
+  var input=document.getElementById('cerca');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var empty=document.getElementById('vuoto');
+  var buttons=Array.prototype.slice.call(document.querySelectorAll('.filters button'));
+  var active='tutte';
+  function apply(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var okCat = active==='tutte' || card.getAttribute('data-cat').split(' ').indexOf(active)>-1;
+      var okQ = !q || card.getAttribute('data-search').indexOf(q)>-1 || card.querySelector('h2').textContent.toLowerCase().indexOf(q)>-1;
+      var show=okCat&&okQ;
+      card.hidden=!show;
+      if(show)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  input.addEventListener('input',apply);
+  buttons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      active=btn.getAttribute('data-filter');
+      buttons.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});
+      apply();
+    });
+  });
+  var status=document.getElementById('dl-status');
+  function showStatus(msg){ if(status){status.textContent=msg;status.classList.add('show');} }
+  if(status){status.addEventListener('click',function(){status.classList.remove('show');});}
+  Array.prototype.slice.call(document.querySelectorAll('a.download, a.pc-link')).forEach(function(a){
+    a.addEventListener('click',function(){
+      showStatus('Se il download \u00e8 partito, guarda in alto a destra nel browser o nella cartella Download. Se compare un avviso sul file .exe, clicca i tre puntini e scegli \u00abMantieni\u00bb / \u00abConserva comunque\u00bb. Se non parte niente, usa \u00abCopia link Windows\u00bb sotto l\'app e incolla il link nella barra in alto del browser.');
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-copy');
+      function done(){ btn.textContent='Link copiato: incollalo nella barra in alto e premi Invio'; showStatus('Link copiato. Incollalo nella barra in alto del browser (Ctrl+V) e premi Invio: il download parte subito.'); }
+      function fallback(){
+        var ta=document.createElement('textarea'); ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ showStatus('Copia non riuscita: copia a mano questo link: '+url); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
