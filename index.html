@@ -69,6 +69,11 @@ h1 .ma{color:var(--brand)}
 .price strong{display:block;font-size:19px;color:var(--brand)}
 .price span{font-size:12.5px;color:var(--muted);font-weight:700}
 .desc{font-size:16.5px;line-height:1.55;font-weight:600;margin:16px 0 0}
+.wire-demo{margin:16px 0 2px;background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:14px 16px 10px}
+.wire-demo svg{display:block;width:100%;height:auto}
+.wire-demo figcaption{font-size:14.5px;font-weight:800;line-height:1.45;text-align:center;margin-top:6px}
+.wire-demo figcaption .plus{color:#d92d20}
+.wire-demo figcaption .minus{color:#2563eb}
 .feats{list-style:none;margin:14px 0 20px;padding:0;display:grid;gap:8px}
 .feats li{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:600;color:var(--muted);line-height:1.45}
 .feats li::before{content:"";flex:0 0 auto;width:20px;height:20px;margin-top:1px;border-radius:50%;background:var(--surface2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23177245' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center/12px no-repeat}
@@ -311,7 +316,7 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       <p class="meta">File Android (.apk) · Android 8.0+</p>
     </article>
 
-    <article class="card" data-cat="tecnica" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova edit circuit circuito elettrico elettronico simulatore simulazione tasto nomi nome sopra componenti lampadina batteria corrente fusibile ampere foglio ingrandibile tablet valori chiaro massa spostabile windows pc programma installare exe setup connessioni verdi fili verdi ponte automatico linea a ponte incrocio incrociano sopra piu meno positivo negativo giro separati separato due fili connessioni distinte">
+    <article class="card" data-cat="tecnica" data-search="qr pdf singolo pagina singola aggiornamento automatico download automatico installa ora dopo versione nuova edit circuit circuito elettrico elettronico simulatore simulazione tasto nomi nome sopra componenti lampadina batteria corrente fusibile ampere foglio ingrandibile tablet valori chiaro massa spostabile windows pc programma installare exe setup connessioni verdi fili verdi connessione rossa rosso blu positivo negativo ponte automatico linea a ponte incrocio incrociano sopra piu meno positivo negativo giro separati separato due fili connessioni distinte sopra sotto un solo filo">
       <div class="card-top">
         <div class="app-icon icon-circuit" aria-hidden="true">
           <svg viewBox="0 0 48 48" fill="none"><path d="M10 38V24h8M30 24h8v14M10 38h28" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="7" fill="#fff"/><path d="M21 21l6 6M27 21l-6 6" stroke="#15906e" stroke-width="2.6" stroke-linecap="round"/><circle cx="10" cy="38" r="3.4" fill="#fff"/><circle cx="38" cy="38" r="3.4" fill="#fff"/></svg>
@@ -319,11 +324,32 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
         <div><div class="cat">Tecnica</div><h2>Edit circuit</h2></div>
         <div class="price"><strong>Gratis</strong><span>Android · Windows</span></div>
       </div>
-      <p class="desc">Disegna circuiti elettrici ed elettronici sul telefono e sul tablet e guardali funzionare, con la corrente animata. Le connessioni sono verdi e, quando un filo passa sopra un altro senza collegarsi, in automatico fa la linea a ponte. Il filo + e il filo − fanno un giro separato, così si vedono due connessioni distinte e non sembrano un solo filo.</p>
+      <p class="desc">Disegna circuiti elettrici ed elettronici sul telefono e sul tablet e guardali funzionare, con la corrente animata. La connessione + è rossa e la connessione − è blu, così si distinguono subito; gli altri fili restano verdi. Quando un filo passa sopra un altro senza collegarsi, in automatico fa la linea a ponte. Il filo + e il filo − fanno un giro separato, così si vedono due connessioni distinte e non sembrano un solo filo.</p>
+      <figure class="wire-demo" aria-label="Schema: il filo più rosso gira sopra e il filo meno blu gira sotto, due connessioni separate">
+        <svg viewBox="0 0 320 124" role="img" aria-hidden="true">
+          <!-- filo + rosso: giro sopra -->
+          <path d="M46 48 V20 H262 V40" fill="none" stroke="#d92d20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- filo − blu: giro sotto -->
+          <path d="M46 78 V106 H262 V86" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- batteria -->
+          <rect x="30" y="44" width="32" height="7" rx="2" fill="currentColor"/>
+          <rect x="37" y="74" width="18" height="7" rx="2" fill="currentColor"/>
+          <text x="14" y="42" font-family="Manrope,sans-serif" font-size="20" font-weight="800" fill="#d92d20">+</text>
+          <text x="14" y="96" font-family="Manrope,sans-serif" font-size="20" font-weight="800" fill="#2563eb">−</text>
+          <!-- lampada -->
+          <circle cx="262" cy="63" r="23" fill="var(--surface)" stroke="currentColor" stroke-width="4"/>
+          <path d="M248 49 L276 77 M276 49 L248 77" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="46" cy="48" r="5" fill="#d92d20"/>
+          <circle cx="46" cy="78" r="5" fill="#2563eb"/>
+          <circle cx="262" cy="40" r="5" fill="#d92d20"/>
+          <circle cx="262" cy="86" r="5" fill="#2563eb"/>
+        </svg>
+        <figcaption>Due giri separati: il filo <span class="plus">+ rosso gira sopra</span>, il filo <span class="minus">− blu gira sotto</span></figcaption>
+      </figure>
       <ul class="feats">
         <li>Avviso aggiornamento: quando c'è una versione nuova, il download parte da solo; poi scegli «Installa ora» o «Dopo»</li>
-        <li>Filo + e filo − separati: ognuno fa il suo giro, così le due connessioni si vedono bene</li>
-        <li>Connessioni verdi</li>
+        <li>Filo + e filo − separati: il + gira da una parte e il − dall'altra, così le due connessioni si vedono bene e non sembrano un solo filo</li>
+        <li>Connessione + rossa e connessione − blu: si distinguono subito, gli altri fili restano verdi</li>
         <li>Ponte automatico: se un filo passa sopra un altro senza collegarsi, fa da solo la linea a ponte</li>
         <li>Componenti e fili su griglia, a tutto schermo</li>
         <li>Trascina i componenti e collega da pallino a pallino</li>
@@ -338,15 +364,15 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
         <li>Circuiti salvati con nome, esempi già pronti</li>
       </ul>
       <div class="downloads">
-        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit.apk" target="_top">
+        <a class="download" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit.apk" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Android
         </a>
-        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit-Setup.exe" target="_top">
+        <a class="download windows" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit-Setup.exe" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Scarica per Windows
         </a>
-        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit-Setup.exe">Copia link Windows (EditCircuit-Setup.exe)</button>
+        <button type="button" class="copybtn" data-copy="https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit-Setup.exe">Copia link Windows (EditCircuit-Setup.exe)</button>
         <a class="download qr" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.7/QR-Edit-circuit.pdf" target="_top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg>
           QR PDF singolo Edit circuit
@@ -428,9 +454,9 @@ footer strong{color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font
       <strong>Samar Pro per Windows</strong>
       <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/SamarPro-Setup.exe</span>
     </a>
-    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit-Setup.exe" target="_top">
+    <a class="pc-link" href="https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit-Setup.exe" target="_top">
       <strong>Edit circuit per Windows</strong>
-      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit-Setup.exe</span>
+      <span>https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit-Setup.exe</span>
     </a>
   </section>
 

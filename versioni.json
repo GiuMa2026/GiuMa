@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.18",
-        "versionCode": 29,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit.apk",
-        "sha256": "8f27ec35df244db4d21c9995751311014cac67a3bc06eacab2326e479d255f37",
+        "versionName": "2.19",
+        "versionCode": 30,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit.apk",
+        "sha256": "8b851d291c92ec69da992072380128e5be98d471d7997e416f784fca3914de35",
         "size": 94888,
-        "note": "Controllo aggiornamenti a ogni apertura. Connessioni + e - separate con giro visibile."
+        "note": "Connessione + rossa e - blu. Controllo aggiornamenti a ogni apertura."
       },
       "windows": {
-        "version": "2.18.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/EditCircuit-Setup.exe",
-        "sha256": "ec91f32bc74dc96754adb82b84b9583228eea7e7943b7454a2546c1b380d0b9e",
-        "size": 104611765,
-        "note": "Controllo aggiornamenti a ogni apertura. Connessioni + e - separate con giro visibile."
+        "version": "2.19.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit-Setup.exe",
+        "sha256": "1eeff4252c6a08533ea310e5506aa05db6a1a3f1f7f404137bcd3d01c98f9c17",
+        "size": 104609390,
+        "note": "Connessione + rossa e - blu. Controllo aggiornamenti a ogni apertura."
       }
     },
     "sizeLine": {
