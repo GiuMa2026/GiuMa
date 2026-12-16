@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.21",
-        "versionCode": 32,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.12/EditCircuit.apk",
-        "sha256": "7f702c3b2ab9667e4c2b7a91128b8799d6518d63ca241e561a78846de38ab03d",
-        "size": 115368,
-        "note": "Sensore prossimita NA o NC."
+        "versionName": "2.22",
+        "versionCode": 33,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.13/EditCircuit.apk",
+        "sha256": "aaf65f212ad27df4f4435fbb8f4d282a2d763fbbc56e3f7525f20b1a312ed7ab",
+        "size": 119464,
+        "note": "Motore si ferma subito senza alimentazione."
       },
       "windows": {
-        "version": "2.21.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.12/EditCircuit-Setup.exe",
-        "sha256": "9534fc2425397d098b900b0ac2b575c76df697d2cff01720352fd0a82bfaf009",
-        "size": 104619321,
-        "note": "Sensore prossimita NA o NC."
+        "version": "2.22.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.13/EditCircuit-Setup.exe",
+        "sha256": "2449dbe9ce1859795fda5bcea23723fc9f54e4d3fbb75d82eb1a41609ca92ca2",
+        "size": 104620229,
+        "note": "Motore si ferma subito senza alimentazione."
       }
     },
     "sizeLine": {
