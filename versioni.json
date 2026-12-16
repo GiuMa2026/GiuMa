@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "1.5",
-        "versionCode": 6,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.14/BadaComeParli.apk",
-        "sha256": "812dba8e1054a03dd5f528b30710a46d6b384a3179f98ff8da15072abf388904",
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.15/BadaComeParli.apk",
+        "sha256": "2a91396bcf24c71a58f8f959e94babde868d89ff4f25f5d585f6329c30be4edf",
         "size": 300692,
-        "note": "L'app decide a sorpresa anche chi inizia la partita: primo parlante casuale tra tutti, poi discorso evitando le 6 parole vietate; quando si ferma, dopo circa 2 secondi di silenzio l'app decide a sorpresa chi parla dopo, via via così, mai lo stesso due volte di seguito. Parola vietata: tromba, +1 agli altri e prossimo a sorpresa."
+        "note": "Cambio giocatore solo quando chi parla finisce davvero: 3 secondi pieni di silenzio dopo l'ultimo parlato, ogni nuovo parlato/suono azzera il conto, nessun limite massimo al turno e se il giocatore scelto non parla resta il suo turno. Conto del silenzio visibile. App decide a sorpresa chi inizia e chi parla dopo; parola vietata: tromba, +1 agli altri e prossimo a sorpresa."
       }
     }
   }
