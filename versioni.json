@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "2.1",
-        "versionCode": 12,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.17/BadaComeParli.apk",
-        "sha256": "84ad2832489503e2ee798ce25024a7ca1d38d43445d69b40bd91da15a03d31db",
+        "versionName": "2.2",
+        "versionCode": 13,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.18/BadaComeParli.apk",
+        "sha256": "2636613f6caa2f898b292151b7e0bfa8866f736bd34f1a9bb029c91b1f2e9eb3",
         "size": 1138220,
-        "note": "Correzione 2 giocatori: alternanza obbligatoria a ogni cambio dopo 3 secondi di silenzio, parola vietata o salta; mai stessa persona due volte. Con più di 2 giocatori prossimo a sorpresa diverso da chi ha appena parlato. Avatar vari adulti e bimbi, tromba e +1 agli altri restano."
+        "note": "Countdown 3 2 1 con numeri grandi a pieno schermo, poi avatar e nome di chi risponde."
       }
     }
   }
