@@ -81,6 +81,16 @@
         "size": 33448,
         "note": "Controllo aggiornamenti a ogni apertura."
       }
+    },
+    "badaComeParli": {
+      "android": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.14/BadaComeParli.apk",
+        "sha256": "70c64660b6c5ccf0bd12aa541a72df45752dd6550a40bcbf222c78b9f6d0e631",
+        "size": 296596,
+        "note": "Gioco di società con 6 parole vietate, ascolto e punti automatici."
+      }
     }
   }
 }
