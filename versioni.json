@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.19",
-        "versionCode": 30,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit.apk",
-        "sha256": "8b851d291c92ec69da992072380128e5be98d471d7997e416f784fca3914de35",
-        "size": 94888,
-        "note": "Connessione + rossa e - blu. Controllo aggiornamenti a ogni apertura."
+        "versionName": "2.20",
+        "versionCode": 31,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.11/EditCircuit.apk",
+        "sha256": "b0a70e19ae066b1ef81fed785396396ce21c853318f483041f86c8f3eedea8b7",
+        "size": 115368,
+        "note": "Testo, interruttore NC, colori, sensore prossimita, percorso connessioni manuale, ponte e filo."
       },
       "windows": {
-        "version": "2.19.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.10/EditCircuit-Setup.exe",
-        "sha256": "1eeff4252c6a08533ea310e5506aa05db6a1a3f1f7f404137bcd3d01c98f9c17",
-        "size": 104609390,
-        "note": "Connessione + rossa e - blu. Controllo aggiornamenti a ogni apertura."
+        "version": "2.20.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.11/EditCircuit-Setup.exe",
+        "sha256": "1dfc535acf1b9783098612546ef2ee5414ca814a0f50dd9faec6638a6b777769",
+        "size": 104597206,
+        "note": "Testo, interruttore NC, colori, sensore prossimita, percorso connessioni manuale, ponte e filo."
       }
     },
     "sizeLine": {
