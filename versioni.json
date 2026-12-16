@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "1.1",
-        "versionCode": 2,
+        "versionName": "1.2",
+        "versionCode": 3,
         "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.14/BadaComeParli.apk",
-        "sha256": "4f904b8bdd4aa76578456503739bf96a0e563eb0c7faae112240539958d9270c",
+        "sha256": "99bc7a322cca2cc731cf0e346d258a61bc4d9c7ca2a35f9f4ac28e1d2a67f0a2",
         "size": 300692,
-        "note": "Passaggio automatico domanda-risposta-prossimo turno dopo circa 2 secondi di silenzio."
+        "note": "Catena sequenziale: giocatore 1 domanda al successivo, chi risponde domanda al seguente, dopo l’ultimo ricomincia il primo; passaggi automatici dopo circa 2 secondi di silenzio."
       }
     }
   }
