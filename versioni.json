@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "1.2",
-        "versionCode": 3,
+        "versionName": "1.4",
+        "versionCode": 5,
         "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.14/BadaComeParli.apk",
-        "sha256": "99bc7a322cca2cc731cf0e346d258a61bc4d9c7ca2a35f9f4ac28e1d2a67f0a2",
+        "sha256": "0d4d8f1f51f9a1d5de1d440104aa3b3e3498d2a27b7e179116d63accd32c4aeb",
         "size": 300692,
-        "note": "Catena sequenziale: giocatore 1 domanda al successivo, chi risponde domanda al seguente, dopo l’ultimo ricomincia il primo; passaggi automatici dopo circa 2 secondi di silenzio."
+        "note": "Un solo parlante per turno: inizia il primo giocatore (esempio Luca) e fa il discorso evitando le 6 parole vietate; quando si ferma, dopo circa 2 secondi di silenzio l'app decide a sorpresa chi parla dopo (esempio Gianni) e mostra il nome in grande, via via così, mai lo stesso due volte di seguito. Parola vietata: tromba, +1 agli altri e prossimo a sorpresa."
       }
     }
   }
