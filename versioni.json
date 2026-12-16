@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.20",
-        "versionCode": 31,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.11/EditCircuit.apk",
-        "sha256": "b0a70e19ae066b1ef81fed785396396ce21c853318f483041f86c8f3eedea8b7",
+        "versionName": "2.21",
+        "versionCode": 32,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.12/EditCircuit.apk",
+        "sha256": "7f702c3b2ab9667e4c2b7a91128b8799d6518d63ca241e561a78846de38ab03d",
         "size": 115368,
-        "note": "Testo, interruttore NC, colori, sensore prossimita, percorso connessioni manuale, ponte e filo."
+        "note": "Sensore prossimita NA o NC."
       },
       "windows": {
-        "version": "2.20.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.11/EditCircuit-Setup.exe",
-        "sha256": "1dfc535acf1b9783098612546ef2ee5414ca814a0f50dd9faec6638a6b777769",
-        "size": 104597206,
-        "note": "Testo, interruttore NC, colori, sensore prossimita, percorso connessioni manuale, ponte e filo."
+        "version": "2.21.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.12/EditCircuit-Setup.exe",
+        "sha256": "9534fc2425397d098b900b0ac2b575c76df697d2cff01720352fd0a82bfaf009",
+        "size": 104619321,
+        "note": "Sensore prossimita NA o NC."
       }
     },
     "sizeLine": {
