@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "1.0",
-        "versionCode": 1,
+        "versionName": "1.1",
+        "versionCode": 2,
         "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.14/BadaComeParli.apk",
-        "sha256": "70c64660b6c5ccf0bd12aa541a72df45752dd6550a40bcbf222c78b9f6d0e631",
-        "size": 296596,
-        "note": "Gioco di società con 6 parole vietate, ascolto e punti automatici."
+        "sha256": "4f904b8bdd4aa76578456503739bf96a0e563eb0c7faae112240539958d9270c",
+        "size": 300692,
+        "note": "Passaggio automatico domanda-risposta-prossimo turno dopo circa 2 secondi di silenzio."
       }
     }
   }
