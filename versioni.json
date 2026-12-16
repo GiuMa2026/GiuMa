@@ -3,10 +3,10 @@
   "apps": {
     "samar": {
       "android": {
-        "versionName": "1.19",
-        "versionCode": 20,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/Samar.apk",
-        "sha256": "d8363e2bd6e0d965e96505bee865dcf4d20205bc1987c9c38cbb5c618c860025",
+        "versionName": "1.20",
+        "versionCode": 21,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/Samar.apk",
+        "sha256": "e29ee2b610dbe40ed71dc2725ef0032bf69674052369ddd1849f1cd0022209af",
         "size": 74408,
         "note": "Controllo aggiornamenti a ogni apertura."
       },
@@ -20,10 +20,10 @@
     },
     "samarPro": {
       "android": {
-        "versionName": "1.5",
-        "versionCode": 6,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/SamarPro.apk",
-        "sha256": "e8f2fb0db6412892bdf73cb1d391c7402a4de9599b6e6bba0df140a6a6397a73",
+        "versionName": "1.6",
+        "versionCode": 7,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/SamarPro.apk",
+        "sha256": "43ba670df94cc0e2b80db0322ea311e133d9102dda5449b22629126187be0fa4",
         "size": 103174,
         "note": "Controllo aggiornamenti a ogni apertura."
       },
