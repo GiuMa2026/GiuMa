@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "1.7",
-        "versionCode": 8,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.15/BadaComeParli.apk",
-        "sha256": "2a91396bcf24c71a58f8f959e94babde868d89ff4f25f5d585f6329c30be4edf",
-        "size": 300692,
-        "note": "Cambio giocatore solo quando chi parla finisce davvero: 3 secondi pieni di silenzio dopo l'ultimo parlato, ogni nuovo parlato/suono azzera il conto, nessun limite massimo al turno e se il giocatore scelto non parla resta il suo turno. Conto del silenzio visibile. App decide a sorpresa chi inizia e chi parla dopo; parola vietata: tromba, +1 agli altri e prossimo a sorpresa."
+        "versionName": "2.0",
+        "versionCode": 11,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.16/BadaComeParli.apk",
+        "sha256": "fc73eb81abdd76afe11e9e07bbc35205faff2c1f48388554a0c948c3a2b872b4",
+        "size": 1138220,
+        "note": "24 avatar vari approvati da Maurizio: 12 adulti e 12 bimbi, maschili e femminili, biondi, castani, ricci, lisci, con occhiali, barba, cappello e fiocchi. Galleria grande per scegliere avatar di ogni giocatore, scelta salvata, avatar e nome grandi nel turno, avatar nei punteggi/classifica. Resta il cambio solo dopo 3 secondi pieni di silenzio, app decide a sorpresa chi inizia e chi parla dopo, tromba e +1 agli altri se dice parola vietata."
       }
     }
   }
