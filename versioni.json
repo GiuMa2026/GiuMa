@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "2.5",
-        "versionCode": 16,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.21/BadaComeParli.apk",
-        "sha256": "0fd5b596bebda521f31bf56deb82de0c5278e29aba6df4f20035eb14f51a423b",
+        "versionName": "2.6",
+        "versionCode": 17,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.22/BadaComeParli.apk",
+        "sha256": "d1aee708daea479c0962af5e539521ffc3c50ac4327353e481583edde7c81a5d",
         "size": 1142316,
-        "note": "Correzione dell'alternanza a 2, countdown e foto di chi parla."
+        "note": "Schermo sempre acceso."
       }
     }
   }
