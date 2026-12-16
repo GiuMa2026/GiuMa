@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "2.2",
-        "versionCode": 13,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.18/BadaComeParli.apk",
-        "sha256": "2636613f6caa2f898b292151b7e0bfa8866f736bd34f1a9bb029c91b1f2e9eb3",
-        "size": 1138220,
-        "note": "Countdown 3 2 1 con numeri grandi a pieno schermo, poi avatar e nome di chi risponde."
+        "versionName": "2.4",
+        "versionCode": 15,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.20/BadaComeParli.apk",
+        "sha256": "41b9f2d2a7ca6e68e73921bb9ba1c7e629272505244bd1f7dde978836973bbd0",
+        "size": 1142316,
+        "note": "Vincitore mostrato con nome e avatar grandi. Countdown 3 2 1 con numeri grandi a pieno schermo, poi avatar e nome di chi risponde."
       }
     }
   }
