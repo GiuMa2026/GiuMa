@@ -74,10 +74,10 @@
     },
     "sizeLine": {
       "android": {
-        "versionName": "1.6",
-        "versionCode": 7,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.28/SizeLine.apk",
-        "sha256": "252e10c50443e72511fd4a4393c073a2a2be4427f3c5cb8a0734c01c46b0b9ab",
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
+        "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
         "size": 33448,
         "note": "Caduta regolabile."
       }
