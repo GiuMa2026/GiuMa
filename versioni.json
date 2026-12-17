@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.22",
-        "versionCode": 33,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.13/EditCircuit.apk",
-        "sha256": "aaf65f212ad27df4f4435fbb8f4d282a2d763fbbc56e3f7525f20b1a312ed7ab",
+        "versionName": "2.23",
+        "versionCode": 34,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.25/EditCircuit.apk",
+        "sha256": "dc8e48d4815e568b511c3f22c9f9bd372a61b15508321d86a79804ec81c1be75",
         "size": 119464,
-        "note": "Motore si ferma subito senza alimentazione."
+        "note": "Relè a intermittenza."
       },
       "windows": {
-        "version": "2.22.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.13/EditCircuit-Setup.exe",
-        "sha256": "2449dbe9ce1859795fda5bcea23723fc9f54e4d3fbb75d82eb1a41609ca92ca2",
-        "size": 104620229,
-        "note": "Motore si ferma subito senza alimentazione."
+        "version": "2.23.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.25/EditCircuit-Setup.exe",
+        "sha256": "d541cdd6079e62128b8777a97df386185080ba8a81703356712c0508d7e6a57a",
+        "size": 104629970,
+        "note": "Relè a intermittenza."
       }
     },
     "sizeLine": {
