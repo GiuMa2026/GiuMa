@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.23",
-        "versionCode": 34,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.25/EditCircuit.apk",
-        "sha256": "dc8e48d4815e568b511c3f22c9f9bd372a61b15508321d86a79804ec81c1be75",
-        "size": 119464,
-        "note": "Relè a intermittenza."
+        "versionName": "2.24",
+        "versionCode": 35,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.26/EditCircuit.apk",
+        "sha256": "faae86331c76ca05164086ba8ae774518b72012265d0af76ecc0e54f0e56f5e2",
+        "size": 123560,
+        "note": "Relè a intermittenza regolabile, volt."
       },
       "windows": {
-        "version": "2.23.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.25/EditCircuit-Setup.exe",
-        "sha256": "d541cdd6079e62128b8777a97df386185080ba8a81703356712c0508d7e6a57a",
-        "size": 104629970,
-        "note": "Relè a intermittenza."
+        "version": "2.24.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.26/EditCircuit-Setup.exe",
+        "sha256": "2585eb348c17c1dcc2997d76ad409d457b98311eef88831c3155accaaf22be2a",
+        "size": 104631571,
+        "note": "Relè a intermittenza regolabile, volt."
       }
     },
     "sizeLine": {
