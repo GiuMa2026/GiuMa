@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.26",
-        "versionCode": 37,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.33/EditCircuit.apk",
-        "sha256": "c54405a91438489ff54ebc7ffec6daed466b1faf72fee0f103a6b29909192539",
-        "size": 903483,
-        "note": "Tocca un punto, lascia: il filo si ferma lì. Forme geometriche colorabili, Elettrovalvola NA regolabile in volt, nuova icona."
+        "versionName": "2.28",
+        "versionCode": 39,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.35/EditCircuit.apk",
+        "sha256": "561db412683dc7ad63b726bce85c522091f4b0ec81cbe1010ca11c92f90c44eb",
+        "size": 919867,
+        "note": "Selettore consenso e manipolatori 2 e 4 funzioni: dentini visibili bianco/verde esce/entra, un click gira 90 gradi. Forme vuote e testi colorati."
       },
       "windows": {
-        "version": "2.26.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.33/EditCircuit-Setup.exe",
-        "sha256": "4b5e6391f9a10ea6bc387fa782b3a3933e90677e5204bd4a8df658e4af849c99",
-        "size": 105183487,
-        "note": "Tocca un punto, lascia: il filo si ferma lì. Forme geometriche colorabili, Elettrovalvola NA regolabile in volt, nuova icona."
+        "version": "2.28.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.35/EditCircuit-Setup.exe",
+        "sha256": "0d57aa99da0456f8a21b0127f33d7caddcdfe01dddb9bd6755661ecd8ab5c19b",
+        "size": 105121290,
+        "note": "Selettore consenso e manipolatori 2 e 4 funzioni: dentini visibili bianco/verde esce/entra, un click gira 90 gradi. Forme vuote e testi colorati."
       }
     },
     "sizeLine": {
