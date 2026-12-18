@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.29",
-        "versionCode": 40,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.36/EditCircuit.apk",
-        "sha256": "46f8ad52a1d542165720e39da6e0dcd7c0e1590eec4dbbd078f1cb8669c1f168",
+        "versionName": "2.30",
+        "versionCode": 41,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.37/EditCircuit.apk",
+        "sha256": "265f66e5deebbf58ce7c6da1c9a1c3efb93c9d2b4b2876b6b9c42b118d9c76c5",
         "size": 923963,
-        "note": "Selettore 3 posizioni: sinistra ritorno, centro OFF, destra fisso consenso, resta fermo dove lo metti tu. Zone direzione manipolatore lontane da dentini e connessioni. Le connessioni le richiami tu e decidi tu."
+        "note": "La connessione non esce da sola: la richiami tu. Selettore e manipolatori puliti senza scritte ingombranti, zone grandi invisibili lontane dai pallini."
       },
       "windows": {
-        "version": "2.29.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.36/EditCircuit-Setup.exe",
-        "sha256": "3f67f482a35dd54d9c775ba7ade7c607fa228828482e3dcc300260c7dfbd0ef8",
-        "size": 105140487,
-        "note": "Selettore 3 posizioni: sinistra ritorno, centro OFF, destra fisso consenso, resta fermo dove lo metti tu. Zone direzione manipolatore lontane da dentini e connessioni. Le connessioni le richiami tu e decidi tu."
+        "version": "2.30.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.37/EditCircuit-Setup.exe",
+        "sha256": "94c3b1fae401bc01caf635627e506697f11bf999eeb4b64cb69d0b5d2b0d7b15",
+        "size": 105121421,
+        "note": "La connessione non esce da sola: la richiami tu. Selettore e manipolatori puliti senza scritte ingombranti, zone grandi invisibili lontane dai pallini."
       }
     },
     "sizeLine": {
