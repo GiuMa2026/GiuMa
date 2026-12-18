@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.28",
-        "versionCode": 39,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.35/EditCircuit.apk",
-        "sha256": "561db412683dc7ad63b726bce85c522091f4b0ec81cbe1010ca11c92f90c44eb",
-        "size": 919867,
-        "note": "Selettore consenso e manipolatori 2 e 4 funzioni: dentini visibili bianco/verde esce/entra, un click gira 90 gradi. Forme vuote e testi colorati."
+        "versionName": "2.29",
+        "versionCode": 40,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.36/EditCircuit.apk",
+        "sha256": "46f8ad52a1d542165720e39da6e0dcd7c0e1590eec4dbbd078f1cb8669c1f168",
+        "size": 923963,
+        "note": "Selettore 3 posizioni: sinistra ritorno, centro OFF, destra fisso consenso, resta fermo dove lo metti tu. Zone direzione manipolatore lontane da dentini e connessioni. Le connessioni le richiami tu e decidi tu."
       },
       "windows": {
-        "version": "2.28.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.35/EditCircuit-Setup.exe",
-        "sha256": "0d57aa99da0456f8a21b0127f33d7caddcdfe01dddb9bd6755661ecd8ab5c19b",
-        "size": 105121290,
-        "note": "Selettore consenso e manipolatori 2 e 4 funzioni: dentini visibili bianco/verde esce/entra, un click gira 90 gradi. Forme vuote e testi colorati."
+        "version": "2.29.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.36/EditCircuit-Setup.exe",
+        "sha256": "3f67f482a35dd54d9c775ba7ade7c607fa228828482e3dcc300260c7dfbd0ef8",
+        "size": 105140487,
+        "note": "Selettore 3 posizioni: sinistra ritorno, centro OFF, destra fisso consenso, resta fermo dove lo metti tu. Zone direzione manipolatore lontane da dentini e connessioni. Le connessioni le richiami tu e decidi tu."
       }
     },
     "sizeLine": {
