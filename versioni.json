@@ -57,18 +57,18 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.30",
-        "versionCode": 41,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.37/EditCircuit.apk",
-        "sha256": "265f66e5deebbf58ce7c6da1c9a1c3efb93c9d2b4b2876b6b9c42b118d9c76c5",
-        "size": 923963,
+        "versionName": "2.31",
+        "versionCode": 42,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.38/EditCircuit.apk",
+        "sha256": "cd43a19453eba2b399749a8e4db9f1f53e75dd9e16d0f38e21be29a4acc443f0",
+        "size": 977211,
         "note": "La connessione non esce da sola: la richiami tu. Selettore e manipolatori puliti senza scritte ingombranti, zone grandi invisibili lontane dai pallini."
       },
       "windows": {
-        "version": "2.30.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.37/EditCircuit-Setup.exe",
-        "sha256": "94c3b1fae401bc01caf635627e506697f11bf999eeb4b64cb69d0b5d2b0d7b15",
-        "size": 105121421,
+        "version": "2.31.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.38/EditCircuit-Setup.exe",
+        "sha256": "98de8d32e76a337f033b53ccfc261b98a0908eeaec17aff523fb092cd456eb45",
+        "size": 105207704,
         "note": "La connessione non esce da sola: la richiami tu. Selettore e manipolatori puliti senza scritte ingombranti, zone grandi invisibili lontane dai pallini."
       }
     },
