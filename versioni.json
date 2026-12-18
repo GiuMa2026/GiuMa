@@ -57,19 +57,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.32",
-    "versionCode": 43,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.39/EditCircuit.apk",
-    "sha256": "0f65cbf143ff380a58ce7fce10b07df6d0537d2ec1c431d4a4be328681a76652",
+    "versionName": "2.33",
+    "versionCode": 44,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.40/EditCircuit.apk",
+    "sha256": "d3b69042c1cb527c9defd7a2c342bf7c4f20d3fed94c05bcc208f8f40b3000a6",
     "size": 973115,
-    "note": "Nome dei componenti sotto, giù. Cliccando selettore e manipolatori non escono scritte: spiegazioni solo nel Menu Componenti."
+    "note": "Tasti + e Connessione in basso sotto il circuito, non al centro."
    },
    "windows": {
-    "version": "2.32.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.39/EditCircuit-Setup.exe",
-    "sha256": "cbedd1862e95267c5938facefe5f03948f9bd1676a5d03f78acfb6cc06e6296f",
-    "size": 105205044,
-    "note": "Nome dei componenti sotto, giù. Cliccando selettore e manipolatori non escono scritte: spiegazioni solo nel Menu Componenti."
+    "version": "2.33.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.40/EditCircuit-Setup.exe",
+    "sha256": "21482270ca57c03516c3ab2f6c5796c0d9545cdd9d09bc905f2924f849ba1d41",
+    "size": 105187561,
+    "note": "Tasti + e Connessione in basso sotto il circuito, non al centro."
    }
   },
   "sizeLine": {
