@@ -3,19 +3,19 @@
  "apps": {
   "samar": {
    "android": {
-    "versionName": "1.20",
-    "versionCode": 21,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/Samar.apk",
-    "sha256": "e29ee2b610dbe40ed71dc2725ef0032bf69674052369ddd1849f1cd0022209af",
-    "size": 74408,
-    "note": "Controllo aggiornamenti a ogni apertura."
+    "versionName": "1.21",
+    "versionCode": 22,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar.apk",
+    "sha256": "7602c09d5fa6cde8467f1b5aee2b8c5f4c017fafe77735891132771f16cd6779",
+    "size": 123569,
+    "note": "Nuova icona By Giuma."
    },
    "windows": {
-    "version": "1.5.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/Samar-Setup.exe",
-    "sha256": "a1c97b6e6331fc94fcfee987fcaf598d35bdc1879473541f348f8cb4a107ad7e",
-    "size": 104535013,
-    "note": "Controllo aggiornamenti a ogni apertura."
+    "version": "1.5.1",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar-Setup.exe",
+    "sha256": "0976e737f2de3974f98f3ba1234ab50540628e5b1c8f60992931b3d8444c4424",
+    "size": 105014577,
+    "note": "Nuova icona By Giuma."
    }
   },
   "samarPro": {
