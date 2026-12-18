@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "3.2",
-        "versionCode": 20,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.30/BadaComeParli.apk",
-        "sha256": "e87989163857372d1c3dd4261a5ccb42df5260567851da4b792a696385d566e5",
+        "versionName": "3.3",
+        "versionCode": 21,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.31/BadaComeParli.apk",
+        "sha256": "62113705f04161eaa5750af2b9b86201a6a6202779d2def2bbd6eff2ee6356ff",
         "size": 1187372,
-        "note": "Spiegazioni nel tasto Menu; cambio lingua italiano, inglese, spagnolo, francese, tedesco, albanese e kosovaro, microfono compreso."
+        "note": "Tasto Ferma registrazione quando hai finito di leggere."
       }
     }
   }
