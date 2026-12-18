@@ -1,96 +1,96 @@
 {
-  "version": 1,
-  "apps": {
-    "samar": {
-      "android": {
-        "versionName": "1.20",
-        "versionCode": 21,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/Samar.apk",
-        "sha256": "e29ee2b610dbe40ed71dc2725ef0032bf69674052369ddd1849f1cd0022209af",
-        "size": 74408,
-        "note": "Controllo aggiornamenti a ogni apertura."
-      },
-      "windows": {
-        "version": "1.5.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/Samar-Setup.exe",
-        "sha256": "a1c97b6e6331fc94fcfee987fcaf598d35bdc1879473541f348f8cb4a107ad7e",
-        "size": 104535013,
-        "note": "Controllo aggiornamenti a ogni apertura."
-      }
-    },
-    "samarPro": {
-      "android": {
-        "versionName": "1.6",
-        "versionCode": 7,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/SamarPro.apk",
-        "sha256": "43ba670df94cc0e2b80db0322ea311e133d9102dda5449b22629126187be0fa4",
-        "size": 103174,
-        "note": "Controllo aggiornamenti a ogni apertura."
-      },
-      "windows": {
-        "version": "1.4.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/SamarPro-Setup.exe",
-        "sha256": "57e8050fdb35ad681566a620b2f787f2525f02c8acd1622ca5157af3794b61e8",
-        "size": 104601965,
-        "note": "Controllo aggiornamenti a ogni apertura."
-      }
-    },
-    "lucyPdf": {
-      "android": {
-        "versionName": "1.2",
-        "versionCode": 3,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/LucyPdf.apk",
-        "sha256": "05d0b0dfbee106d50c8c97b369e1f911365d7652786f0775ae6837a60d4d6797",
-        "size": 45736,
-        "note": "Controllo aggiornamenti a ogni apertura."
-      }
-    },
-    "itpmsEdit": {
-      "android": {
-        "versionName": "1.6",
-        "versionCode": 7,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
-        "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
-        "size": 53928,
-        "note": "Controllo aggiornamenti a ogni apertura."
-      }
-    },
-    "editCircuit": {
-      "android": {
-        "versionName": "2.31",
-        "versionCode": 42,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.38/EditCircuit.apk",
-        "sha256": "cd43a19453eba2b399749a8e4db9f1f53e75dd9e16d0f38e21be29a4acc443f0",
-        "size": 977211,
-        "note": "La connessione non esce da sola: la richiami tu. Selettore e manipolatori puliti senza scritte ingombranti, zone grandi invisibili lontane dai pallini."
-      },
-      "windows": {
-        "version": "2.31.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.38/EditCircuit-Setup.exe",
-        "sha256": "98de8d32e76a337f033b53ccfc261b98a0908eeaec17aff523fb092cd456eb45",
-        "size": 105207704,
-        "note": "La connessione non esce da sola: la richiami tu. Selettore e manipolatori puliti senza scritte ingombranti, zone grandi invisibili lontane dai pallini."
-      }
-    },
-    "sizeLine": {
-      "android": {
-        "versionName": "1.7",
-        "versionCode": 8,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
-        "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
-        "size": 33448,
-        "note": "Caduta regolabile."
-      }
-    },
-    "badaComeParli": {
-      "android": {
-        "versionName": "3.3",
-        "versionCode": 21,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.31/BadaComeParli.apk",
-        "sha256": "62113705f04161eaa5750af2b9b86201a6a6202779d2def2bbd6eff2ee6356ff",
-        "size": 1187372,
-        "note": "Tasto Ferma registrazione quando hai finito di leggere."
-      }
-    }
+ "version": 1,
+ "apps": {
+  "samar": {
+   "android": {
+    "versionName": "1.20",
+    "versionCode": 21,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/Samar.apk",
+    "sha256": "e29ee2b610dbe40ed71dc2725ef0032bf69674052369ddd1849f1cd0022209af",
+    "size": 74408,
+    "note": "Controllo aggiornamenti a ogni apertura."
+   },
+   "windows": {
+    "version": "1.5.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/Samar-Setup.exe",
+    "sha256": "a1c97b6e6331fc94fcfee987fcaf598d35bdc1879473541f348f8cb4a107ad7e",
+    "size": 104535013,
+    "note": "Controllo aggiornamenti a ogni apertura."
+   }
+  },
+  "samarPro": {
+   "android": {
+    "versionName": "1.6",
+    "versionCode": 7,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.23/SamarPro.apk",
+    "sha256": "43ba670df94cc0e2b80db0322ea311e133d9102dda5449b22629126187be0fa4",
+    "size": 103174,
+    "note": "Controllo aggiornamenti a ogni apertura."
+   },
+   "windows": {
+    "version": "1.4.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/SamarPro-Setup.exe",
+    "sha256": "57e8050fdb35ad681566a620b2f787f2525f02c8acd1622ca5157af3794b61e8",
+    "size": 104601965,
+    "note": "Controllo aggiornamenti a ogni apertura."
+   }
+  },
+  "lucyPdf": {
+   "android": {
+    "versionName": "1.2",
+    "versionCode": 3,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/LucyPdf.apk",
+    "sha256": "05d0b0dfbee106d50c8c97b369e1f911365d7652786f0775ae6837a60d4d6797",
+    "size": 45736,
+    "note": "Controllo aggiornamenti a ogni apertura."
+   }
+  },
+  "itpmsEdit": {
+   "android": {
+    "versionName": "1.6",
+    "versionCode": 7,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
+    "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
+    "size": 53928,
+    "note": "Controllo aggiornamenti a ogni apertura."
+   }
+  },
+  "editCircuit": {
+   "android": {
+    "versionName": "2.32",
+    "versionCode": 43,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.39/EditCircuit.apk",
+    "sha256": "0f65cbf143ff380a58ce7fce10b07df6d0537d2ec1c431d4a4be328681a76652",
+    "size": 973115,
+    "note": "Nome dei componenti sotto, giù. Cliccando selettore e manipolatori non escono scritte: spiegazioni solo nel Menu Componenti."
+   },
+   "windows": {
+    "version": "2.32.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.39/EditCircuit-Setup.exe",
+    "sha256": "cbedd1862e95267c5938facefe5f03948f9bd1676a5d03f78acfb6cc06e6296f",
+    "size": 105205044,
+    "note": "Nome dei componenti sotto, giù. Cliccando selettore e manipolatori non escono scritte: spiegazioni solo nel Menu Componenti."
+   }
+  },
+  "sizeLine": {
+   "android": {
+    "versionName": "1.7",
+    "versionCode": 8,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
+    "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
+    "size": 33448,
+    "note": "Caduta regolabile."
+   }
+  },
+  "badaComeParli": {
+   "android": {
+    "versionName": "3.3",
+    "versionCode": 21,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.31/BadaComeParli.apk",
+    "sha256": "62113705f04161eaa5750af2b9b86201a6a6202779d2def2bbd6eff2ee6356ff",
+    "size": 1187372,
+    "note": "Tasto Ferma registrazione quando hai finito di leggere."
+   }
   }
+ }
 }
