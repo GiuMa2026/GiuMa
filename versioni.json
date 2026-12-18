@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.25",
-        "versionCode": 36,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.32/EditCircuit.apk",
-        "sha256": "8d983cc65874070510ae8d92a1ab13657dbce38e402714e5671ad8e0edd0cc32",
-        "size": 131752,
-        "note": "Giro fili deciso da te, puntino di connessione sul filo, Copia e Incolla."
+        "versionName": "2.26",
+        "versionCode": 37,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.33/EditCircuit.apk",
+        "sha256": "c54405a91438489ff54ebc7ffec6daed466b1faf72fee0f103a6b29909192539",
+        "size": 903483,
+        "note": "Tocca un punto, lascia: il filo si ferma lì. Forme geometriche colorabili, Elettrovalvola NA regolabile in volt, nuova icona."
       },
       "windows": {
-        "version": "2.25.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.32/EditCircuit-Setup.exe",
-        "sha256": "4285d6c276c3ffaab9d526cbef5d2e5ddd6945a989e5068418ca92f07b672509",
-        "size": 104610481,
-        "note": "Giro fili deciso da te, puntino di connessione sul filo, Copia e Incolla."
+        "version": "2.26.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.33/EditCircuit-Setup.exe",
+        "sha256": "4b5e6391f9a10ea6bc387fa782b3a3933e90677e5204bd4a8df658e4af849c99",
+        "size": 105183487,
+        "note": "Tocca un punto, lascia: il filo si ferma lì. Forme geometriche colorabili, Elettrovalvola NA regolabile in volt, nuova icona."
       }
     },
     "sizeLine": {
