@@ -57,19 +57,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.33",
-    "versionCode": 44,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.40/EditCircuit.apk",
-    "sha256": "d3b69042c1cb527c9defd7a2c342bf7c4f20d3fed94c05bcc208f8f40b3000a6",
-    "size": 973115,
-    "note": "Tasti + e Connessione in basso sotto il circuito, non al centro."
+    "versionName": "2.34",
+    "versionCode": 45,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.42/EditCircuit.apk",
+    "sha256": "47227f75285be337b0a684eae90a5d650f8264b670bd89a2bac966ce8ad60ea7",
+    "size": 985403,
+    "note": "Scritte piu piccole, Circuito spento nel Menu, scritte manipolatori lontane, manipolatore chiude interruttore scelto, luce elettrovalvola colore scelto."
    },
    "windows": {
-    "version": "2.33.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.40/EditCircuit-Setup.exe",
-    "sha256": "21482270ca57c03516c3ab2f6c5796c0d9545cdd9d09bc905f2924f849ba1d41",
-    "size": 105187561,
-    "note": "Tasti + e Connessione in basso sotto il circuito, non al centro."
+    "version": "2.34.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.42/EditCircuit-Setup.exe",
+    "sha256": "b0e70faf7456e68527dc39d32d93ac5a1635e9463faa98ae6b1a8bcd3126704b",
+    "size": 105212302,
+    "note": "Scritte piu piccole, Circuito spento nel Menu, scritte manipolatori lontane, manipolatore chiude interruttore scelto, luce elettrovalvola colore scelto."
    }
   },
   "sizeLine": {
