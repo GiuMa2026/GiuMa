@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.24",
-        "versionCode": 35,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.26/EditCircuit.apk",
-        "sha256": "faae86331c76ca05164086ba8ae774518b72012265d0af76ecc0e54f0e56f5e2",
-        "size": 123560,
-        "note": "Relè a intermittenza regolabile, volt."
+        "versionName": "2.25",
+        "versionCode": 36,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.32/EditCircuit.apk",
+        "sha256": "8d983cc65874070510ae8d92a1ab13657dbce38e402714e5671ad8e0edd0cc32",
+        "size": 131752,
+        "note": "Giro fili deciso da te, puntino di connessione sul filo, Copia e Incolla."
       },
       "windows": {
-        "version": "2.24.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.26/EditCircuit-Setup.exe",
-        "sha256": "2585eb348c17c1dcc2997d76ad409d457b98311eef88831c3155accaaf22be2a",
-        "size": 104631571,
-        "note": "Relè a intermittenza regolabile, volt."
+        "version": "2.25.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.32/EditCircuit-Setup.exe",
+        "sha256": "4285d6c276c3ffaab9d526cbef5d2e5ddd6945a989e5068418ca92f07b672509",
+        "size": 104610481,
+        "note": "Giro fili deciso da te, puntino di connessione sul filo, Copia e Incolla."
       }
     },
     "sizeLine": {
