@@ -65,10 +65,10 @@
         "note": "Rotazione dove ci sono i componenti: tasto Gira 90° sotto, una direzione alla volta; tolta dal Menu. Niente segno gira sul foglio e niente quadrato blu."
       },
       "windows": {
-        "version": "2.38.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.53/EditCircuit-Setup.exe",
-        "sha256": "7c73ce156c01185b852505e3d2d113c14529cae948968f9b9d0bb1eca2dd7e51",
-        "size": 146652001,
+        "version": "2.37.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.51/EditCircuit-Setup.exe",
+        "sha256": "6e79e4c236a0c687e1e95b9155770c4e96b311b8c10b955103b3666587e68274",
+        "size": 105205648,
         "note": "Rotazione dove ci sono i componenti: tasto Gira 90° sotto, una direzione alla volta; tolta dal Menu. Niente segno gira sul foglio e niente quadrato blu."
       }
     },
