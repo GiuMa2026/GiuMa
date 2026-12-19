@@ -111,12 +111,12 @@
     },
     "paramTrailer": {
       "android": {
-        "versionName": "1.1",
-        "versionCode": 2,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.54/ParamTrailer.apk",
-        "sha256": "b58351df4058ab6be2f2f1358f6e53bae42b1b4ef5f576250a2eef6a1c82f76c",
-        "size": 222577,
-        "note": "ParamTrailer 1.1: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note. Cerchio prima, misure solo cerchio. PDF in app e condivisione email."
+        "versionName": "1.3",
+        "versionCode": 4,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.59/ParamTrailer.apk",
+        "sha256": "52661b5f518ac74ea33d1aece7d3dd0892f5e2b6cd303b700f268087cbafe8bf",
+        "size": 534506,
+        "note": "ParamTrailer 1.3: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note. Cerchio prima, misure solo cerchio. PDF in app e condivisione email."
       }
     }
   }
