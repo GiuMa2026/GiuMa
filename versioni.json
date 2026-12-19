@@ -57,10 +57,10 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.38",
-        "versionCode": 49,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.53/EditCircuit.apk",
-        "sha256": "9bf953d0cc6471091e5a22dd2ff50853cee3569a986ad4f021bb5e791ab9f44a",
+        "versionName": "2.39",
+        "versionCode": 50,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.56/EditCircuit.apk",
+        "sha256": "cd68f8f1623a5438431d536913829c477e19d143686e88cdd08831585ef20fcb",
         "size": 989499,
         "note": "Rotazione dove ci sono i componenti: tasto Gira 90° sotto, una direzione alla volta; tolta dal Menu. Niente segno gira sul foglio e niente quadrato blu."
       },
