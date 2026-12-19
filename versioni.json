@@ -94,19 +94,19 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "4.0",
-        "versionCode": 4,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.49/PneusEdit.apk",
-        "sha256": "5642501923529f827960a8dea575f41d5efbb7675acb412dfc00cf1c8b32efce",
-        "size": 955762,
-        "note": "Disegni tecnici professionali dettagliati, forma vera e numeri nelle posizioni reali."
+        "versionName": "5.0",
+        "versionCode": 5,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.50/PneusEdit.apk",
+        "sha256": "1e7cde530fc66920c4d9660e5117f79437310afe60a51f758129bb396b03568c",
+        "size": 1275250,
+        "note": "Raccordi ridisegnati, sospensione sollevatore, livellatrice Knorr senza tubi colorati."
       },
       "windows": {
-        "version": "4.0.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.49/PneusEdit-Setup.exe",
-        "sha256": "d4ecf761fc600aea00e314b3e3d2e72a3a139eec3904fb55a77b29007bd36364",
-        "size": 105578237,
-        "note": "Disegni tecnici professionali dettagliati, forma vera e numeri nelle posizioni reali."
+        "version": "5.0.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.50/PneusEdit-Setup.exe",
+        "sha256": "eea0b21bc9d05c5e8949bb99073ca65d8fdce8d41bba26813a0630e28126edde",
+        "size": 105955690,
+        "note": "Raccordi ridisegnati, sospensione sollevatore, livellatrice Knorr senza tubi colorati."
       }
     }
   }
