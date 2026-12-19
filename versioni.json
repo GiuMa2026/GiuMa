@@ -94,19 +94,19 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "2.0",
-        "versionCode": 2,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.47/PneusEdit.apk",
-        "sha256": "3747c9452ac31b50100cbc86bb9cd2b53eb41cdec9daacc54e0ad493a480df0e",
-        "size": 2458994,
-        "note": "Disegni tecnici: corpo nero, cerchi colorati, ingrandisci/riduci pizzico."
+        "versionName": "3.0",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.48/PneusEdit.apk",
+        "sha256": "9895d6cb4df1662ec9c6f101a255d0249f5ab04b99a141f5959d64505b5f4a1c",
+        "size": 177522,
+        "note": "Veri disegni tecnici vettoriali, niente foto."
       },
       "windows": {
-        "version": "2.0.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.47/PneusEdit-Setup.exe",
-        "sha256": "72dd1e51d270b651db0d1377cc2202be567d1a2f5c7d87345d314b2aa2e9f606",
-        "size": 106756454,
-        "note": "Disegni tecnici: corpo nero, cerchi colorati, ingrandisci/riduci."
+        "version": "3.0.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.48/PneusEdit-Setup.exe",
+        "sha256": "a405f03e61a4d0202fbbcda6dc2351188d1e101a65e0aa16eecd00351e4c6758",
+        "size": 104902662,
+        "note": "Veri disegni tecnici vettoriali, niente foto."
       }
     }
   }
