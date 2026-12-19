@@ -57,19 +57,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.34",
-    "versionCode": 45,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.42/EditCircuit.apk",
-    "sha256": "47227f75285be337b0a684eae90a5d650f8264b670bd89a2bac966ce8ad60ea7",
+    "versionName": "2.35",
+    "versionCode": 46,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.44/EditCircuit.apk",
+    "sha256": "aba9777884c2f84223f3c9c72eabd695b7b121810c9e8978ab72807c563b26fd",
     "size": 985403,
-    "note": "Scritte piu piccole, Circuito spento nel Menu, scritte manipolatori lontane, manipolatore chiude interruttore scelto, luce elettrovalvola colore scelto."
+    "note": "Dentini manipolatore 4 funzioni invertiti: verde esce, bianco entra."
    },
    "windows": {
-    "version": "2.34.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.42/EditCircuit-Setup.exe",
-    "sha256": "b0e70faf7456e68527dc39d32d93ac5a1635e9463faa98ae6b1a8bcd3126704b",
-    "size": 105212302,
-    "note": "Scritte piu piccole, Circuito spento nel Menu, scritte manipolatori lontane, manipolatore chiude interruttore scelto, luce elettrovalvola colore scelto."
+    "version": "2.35.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.44/EditCircuit-Setup.exe",
+    "sha256": "963a4a60125a6974f3e14a29a31660bb5ff40494f1dce3e3a73b8cf9a087d71f",
+    "size": 105206831,
+    "note": "Dentini manipolatore 4 funzioni invertiti: verde esce, bianco entra."
    }
   },
   "sizeLine": {
