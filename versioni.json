@@ -94,12 +94,12 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "5.5",
-        "versionCode": 9,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.55/PneusEdit.apk",
-        "sha256": "2d008443abca1c4c76c5788fe8a8422ece50e4d9e9bc4f4ad708445c6924b62d",
-        "size": 1258866,
-        "note": "Nomi esatti dettati da Maurizio sotto componenti, raccordi e cablaggi (Centralina TPMS)."
+        "versionName": "5.6",
+        "versionCode": 10,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.57/PneusEdit.apk",
+        "sha256": "328acb2bda93cb8f48b3e9943bc6d8c16dcd7b131c499c0f818102f011dd0ba3",
+        "size": 1267058,
+        "note": "Aggiornamento Pneus Edit Android 5.6."
       },
       "windows": {
         "version": "5.2.0",
