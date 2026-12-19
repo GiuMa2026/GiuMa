@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.37",
-        "versionCode": 48,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.51/EditCircuit.apk",
-        "sha256": "33c58956981d84f3233ee5a24544e29111425875bbb15f645ed79c131952782d",
+        "versionName": "2.38",
+        "versionCode": 49,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.53/EditCircuit.apk",
+        "sha256": "9bf953d0cc6471091e5a22dd2ff50853cee3569a986ad4f021bb5e791ab9f44a",
         "size": 989499,
-        "note": "Simbolo rotazione nel Menu: Gira 90° una direzione alla volta; niente segno gira sul foglio e niente riquadro blu toccando il componente."
+        "note": "Rotazione dove ci sono i componenti: tasto Gira 90° sotto, una direzione alla volta; tolta dal Menu. Niente segno gira sul foglio e niente quadrato blu."
       },
       "windows": {
-        "version": "2.37.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.51/EditCircuit-Setup.exe",
-        "sha256": "6e79e4c236a0c687e1e95b9155770c4e96b311b8c10b955103b3666587e68274",
-        "size": 105205648,
-        "note": "Simbolo rotazione nel Menu: Gira 90° una direzione alla volta; niente segno gira sul foglio e niente riquadro blu toccando il componente."
+        "version": "2.38.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.53/EditCircuit-Setup.exe",
+        "sha256": "7c73ce156c01185b852505e3d2d113c14529cae948968f9b9d0bb1eca2dd7e51",
+        "size": 146652001,
+        "note": "Rotazione dove ci sono i componenti: tasto Gira 90° sotto, una direzione alla volta; tolta dal Menu. Niente segno gira sul foglio e niente quadrato blu."
       }
     },
     "sizeLine": {
@@ -94,19 +94,36 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "5.2",
-        "versionCode": 6,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.52/PneusEdit.apk",
-        "sha256": "4df40bb18b49b7c85d918023e8cdcb44a850b5031b33083e7fed3c58173e2737",
+        "versionName": "5.5",
+        "versionCode": 9,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.55/PneusEdit.apk",
+        "sha256": "2d008443abca1c4c76c5788fe8a8422ece50e4d9e9bc4f4ad708445c6924b62d",
         "size": 1258866,
-        "note": "Livellatrice Knorr approvata da Maurizio: numeri 11, 21, 21, 4, 23, 12 e R, senza connessioni e raccordi."
+        "note": "Nomi esatti dettati da Maurizio sotto componenti, raccordi e cablaggi (Centralina TPMS)."
       },
       "windows": {
-        "version": "5.2.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.52/PneusEdit-Setup.exe",
-        "sha256": "0a03098d01f8b08f244b8ecdfbf284b49889aeca6b9e6f335f2a09399475de7e",
-        "size": 105945930,
-        "note": "Livellatrice Knorr approvata da Maurizio: numeri 11, 21, 21, 4, 23, 12 e R, senza connessioni e raccordi."
+        "version": "5.5.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.55/PneusEdit-Setup.exe",
+        "sha256": "40f96a7d4bba0d25beaa5181e1b103f727c263e01399beaafac4cfd7256e8080",
+        "size": 147341187,
+        "note": "Nomi esatti dettati da Maurizio sotto componenti, raccordi e cablaggi (Centralina TPMS)."
+      }
+    },
+    "paramTrailer": {
+      "android": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.54/ParamTrailer.apk",
+        "sha256": "36d12fc84a21492b3fb05a05a6951a8ca4f0022fa69e46067b5abf8207e4ed87",
+        "size": 222577,
+        "note": "Nuova app ParamTrailer 1.0: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note, PDF in app e condivisione email."
+      },
+      "windows": {
+        "version": "1.0.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.54/ParamTrailer-Setup.exe",
+        "sha256": "5660660cbcb03656e8a70d5aa3f128aa8d1de7fbabb242ca0591ba413259d681",
+        "size": 146297555,
+        "note": "Nuova app ParamTrailer 1.0: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note, PDF in app e condivisione email."
       }
     }
   }
