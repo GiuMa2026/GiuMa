@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.36",
-        "versionCode": 47,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit.apk",
-        "sha256": "4a704ce6bd0742b1192e80ba4709187b7bd3f8b42e583de8a71806dbc62975b2",
+        "versionName": "2.37",
+        "versionCode": 48,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.51/EditCircuit.apk",
+        "sha256": "33c58956981d84f3233ee5a24544e29111425875bbb15f645ed79c131952782d",
         "size": 989499,
-        "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
+        "note": "Simbolo rotazione nel Menu: Gira 90° una direzione alla volta; niente segno gira sul foglio e niente riquadro blu toccando il componente."
       },
       "windows": {
-        "version": "2.36.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit-Setup.exe",
-        "sha256": "70683373647cfa98f72b1c82aeedd580d1aaa062d284d66a80410a60fdf39c9e",
-        "size": 105195161,
-        "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
+        "version": "2.37.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.51/EditCircuit-Setup.exe",
+        "sha256": "6e79e4c236a0c687e1e95b9155770c4e96b311b8c10b955103b3666587e68274",
+        "size": 105205648,
+        "note": "Simbolo rotazione nel Menu: Gira 90° una direzione alla volta; niente segno gira sul foglio e niente riquadro blu toccando il componente."
       }
     },
     "sizeLine": {
