@@ -57,19 +57,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.35",
-    "versionCode": 46,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.44/EditCircuit.apk",
-    "sha256": "aba9777884c2f84223f3c9c72eabd695b7b121810c9e8978ab72807c563b26fd",
-    "size": 985403,
-    "note": "Dentini manipolatore 4 funzioni invertiti: verde esce, bianco entra."
+    "versionName": "2.36",
+    "versionCode": 47,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit.apk",
+    "sha256": "4a704ce6bd0742b1192e80ba4709187b7bd3f8b42e583de8a71806dbc62975b2",
+    "size": 989499,
+    "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
    },
    "windows": {
-    "version": "2.35.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.44/EditCircuit-Setup.exe",
-    "sha256": "963a4a60125a6974f3e14a29a31660bb5ff40494f1dce3e3a73b8cf9a087d71f",
-    "size": 105206831,
-    "note": "Dentini manipolatore 4 funzioni invertiti: verde esce, bianco entra."
+    "version": "2.36.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit-Setup.exe",
+    "sha256": "70683373647cfa98f72b1c82aeedd580d1aaa062d284d66a80410a60fdf39c9e",
+    "size": 105195161,
+    "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
    }
   },
   "sizeLine": {
