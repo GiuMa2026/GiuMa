@@ -111,19 +111,12 @@
     },
     "paramTrailer": {
       "android": {
-        "versionName": "1.0",
-        "versionCode": 1,
+        "versionName": "1.1",
+        "versionCode": 2,
         "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.54/ParamTrailer.apk",
-        "sha256": "36d12fc84a21492b3fb05a05a6951a8ca4f0022fa69e46067b5abf8207e4ed87",
+        "sha256": "b58351df4058ab6be2f2f1358f6e53bae42b1b4ef5f576250a2eef6a1c82f76c",
         "size": 222577,
-        "note": "Nuova app ParamTrailer 1.0: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note, PDF in app e condivisione email."
-      },
-      "windows": {
-        "version": "1.0.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.54/ParamTrailer-Setup.exe",
-        "sha256": "5660660cbcb03656e8a70d5aa3f128aa8d1de7fbabb242ca0591ba413259d681",
-        "size": 146297555,
-        "note": "Nuova app ParamTrailer 1.0: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note, PDF in app e condivisione email."
+        "note": "ParamTrailer 1.1: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note. Cerchio prima, misure solo cerchio. PDF in app e condivisione email."
       }
     }
   }
