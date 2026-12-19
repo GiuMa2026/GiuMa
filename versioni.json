@@ -94,19 +94,19 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "5.0",
-        "versionCode": 5,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.50/PneusEdit.apk",
-        "sha256": "1e7cde530fc66920c4d9660e5117f79437310afe60a51f758129bb396b03568c",
-        "size": 1275250,
-        "note": "Raccordi ridisegnati, sospensione sollevatore, livellatrice Knorr senza tubi colorati."
+        "versionName": "5.2",
+        "versionCode": 6,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.52/PneusEdit.apk",
+        "sha256": "4df40bb18b49b7c85d918023e8cdcb44a850b5031b33083e7fed3c58173e2737",
+        "size": 1258866,
+        "note": "Livellatrice Knorr approvata da Maurizio: numeri 11, 21, 21, 4, 23, 12 e R, senza connessioni e raccordi."
       },
       "windows": {
-        "version": "5.0.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.50/PneusEdit-Setup.exe",
-        "sha256": "eea0b21bc9d05c5e8949bb99073ca65d8fdce8d41bba26813a0630e28126edde",
-        "size": 105955690,
-        "note": "Raccordi ridisegnati, sospensione sollevatore, livellatrice Knorr senza tubi colorati."
+        "version": "5.2.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.52/PneusEdit-Setup.exe",
+        "sha256": "0a03098d01f8b08f244b8ecdfbf284b49889aeca6b9e6f335f2a09399475de7e",
+        "size": 105945930,
+        "note": "Livellatrice Knorr approvata da Maurizio: numeri 11, 21, 21, 4, 23, 12 e R, senza connessioni e raccordi."
       }
     }
   }
