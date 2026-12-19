@@ -91,6 +91,23 @@
     "size": 1187372,
     "note": "Tasto Ferma registrazione quando hai finito di leggere."
    }
+  },
+  "pneusEdit": {
+   "android": {
+    "versionName": "1.0",
+    "versionCode": 1,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.46/PneusEdit.apk",
+    "sha256": "3c3ad9a30b8aba9ddd23c99441d6d5091746eec30e221ff30a32c6f417d75ce2",
+    "size": 677234,
+    "note": "Nuova app impianti Knorr: Componenti, Raccordi, Cablaggi, tubi Ø 8/12/16/20."
+   },
+   "windows": {
+    "version": "1.0.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.46/PneusEdit-Setup.exe",
+    "sha256": "549a4c5e932fbb604459067552a7ee06bc086ea3b6f0496286c374e6ac07b6a6",
+    "size": 105295172,
+    "note": "Nuova app impianti Knorr per Windows, installer normale."
+   }
   }
  }
 }
