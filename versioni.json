@@ -1,113 +1,113 @@
 {
- "version": 1,
- "apps": {
-  "samar": {
-   "android": {
-    "versionName": "1.21",
-    "versionCode": 22,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar.apk",
-    "sha256": "7602c09d5fa6cde8467f1b5aee2b8c5f4c017fafe77735891132771f16cd6779",
-    "size": 123569,
-    "note": "Nuova icona By Giuma."
-   },
-   "windows": {
-    "version": "1.5.1",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar-Setup.exe",
-    "sha256": "0976e737f2de3974f98f3ba1234ab50540628e5b1c8f60992931b3d8444c4424",
-    "size": 105014577,
-    "note": "Nuova icona By Giuma."
-   }
-  },
-  "samarPro": {
-   "android": {
-    "versionName": "1.7",
-    "versionCode": 8,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.43/SamarPro.apk",
-    "sha256": "4f7607b7a883dd904be436d67262777db2dbef9ac2e2df720bf0b7d837c2bd02",
-    "size": 144134,
-    "note": "Nuova icona By Giuma con badge PRO."
-   },
-   "windows": {
-    "version": "1.4.1",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.43/SamarPro-Setup.exe",
-    "sha256": "9e6ee640d69e197bb5f0e1b3c500c8f893af2e0ef03274825d1cfdd97b7bdf5f",
-    "size": 105109404,
-    "note": "Nuova icona By Giuma con badge PRO."
-   }
-  },
-  "lucyPdf": {
-   "android": {
-    "versionName": "1.2",
-    "versionCode": 3,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/LucyPdf.apk",
-    "sha256": "05d0b0dfbee106d50c8c97b369e1f911365d7652786f0775ae6837a60d4d6797",
-    "size": 45736,
-    "note": "Controllo aggiornamenti a ogni apertura."
-   }
-  },
-  "itpmsEdit": {
-   "android": {
-    "versionName": "1.6",
-    "versionCode": 7,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
-    "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
-    "size": 53928,
-    "note": "Controllo aggiornamenti a ogni apertura."
-   }
-  },
-  "editCircuit": {
-   "android": {
-    "versionName": "2.36",
-    "versionCode": 47,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit.apk",
-    "sha256": "4a704ce6bd0742b1192e80ba4709187b7bd3f8b42e583de8a71806dbc62975b2",
-    "size": 989499,
-    "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
-   },
-   "windows": {
-    "version": "2.36.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit-Setup.exe",
-    "sha256": "70683373647cfa98f72b1c82aeedd580d1aaa062d284d66a80410a60fdf39c9e",
-    "size": 105195161,
-    "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
-   }
-  },
-  "sizeLine": {
-   "android": {
-    "versionName": "1.7",
-    "versionCode": 8,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
-    "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
-    "size": 33448,
-    "note": "Caduta regolabile."
-   }
-  },
-  "badaComeParli": {
-   "android": {
-    "versionName": "3.3",
-    "versionCode": 21,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.31/BadaComeParli.apk",
-    "sha256": "62113705f04161eaa5750af2b9b86201a6a6202779d2def2bbd6eff2ee6356ff",
-    "size": 1187372,
-    "note": "Tasto Ferma registrazione quando hai finito di leggere."
-   }
-  },
-  "pneusEdit": {
-   "android": {
-    "versionName": "1.0",
-    "versionCode": 1,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.46/PneusEdit.apk",
-    "sha256": "3c3ad9a30b8aba9ddd23c99441d6d5091746eec30e221ff30a32c6f417d75ce2",
-    "size": 677234,
-    "note": "Nuova app impianti Knorr: Componenti, Raccordi, Cablaggi, tubi Ø 8/12/16/20."
-   },
-   "windows": {
-    "version": "1.0.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.46/PneusEdit-Setup.exe",
-    "sha256": "549a4c5e932fbb604459067552a7ee06bc086ea3b6f0496286c374e6ac07b6a6",
-    "size": 105295172,
-    "note": "Nuova app impianti Knorr per Windows, installer normale."
-   }
+  "version": 1,
+  "apps": {
+    "samar": {
+      "android": {
+        "versionName": "1.21",
+        "versionCode": 22,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar.apk",
+        "sha256": "7602c09d5fa6cde8467f1b5aee2b8c5f4c017fafe77735891132771f16cd6779",
+        "size": 123569,
+        "note": "Nuova icona By Giuma."
+      },
+      "windows": {
+        "version": "1.5.1",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar-Setup.exe",
+        "sha256": "0976e737f2de3974f98f3ba1234ab50540628e5b1c8f60992931b3d8444c4424",
+        "size": 105014577,
+        "note": "Nuova icona By Giuma."
+      }
+    },
+    "samarPro": {
+      "android": {
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.43/SamarPro.apk",
+        "sha256": "4f7607b7a883dd904be436d67262777db2dbef9ac2e2df720bf0b7d837c2bd02",
+        "size": 144134,
+        "note": "Nuova icona By Giuma con badge PRO."
+      },
+      "windows": {
+        "version": "1.4.1",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.43/SamarPro-Setup.exe",
+        "sha256": "9e6ee640d69e197bb5f0e1b3c500c8f893af2e0ef03274825d1cfdd97b7bdf5f",
+        "size": 105109404,
+        "note": "Nuova icona By Giuma con badge PRO."
+      }
+    },
+    "lucyPdf": {
+      "android": {
+        "versionName": "1.2",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/LucyPdf.apk",
+        "sha256": "05d0b0dfbee106d50c8c97b369e1f911365d7652786f0775ae6837a60d4d6797",
+        "size": 45736,
+        "note": "Controllo aggiornamenti a ogni apertura."
+      }
+    },
+    "itpmsEdit": {
+      "android": {
+        "versionName": "1.6",
+        "versionCode": 7,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
+        "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
+        "size": 53928,
+        "note": "Controllo aggiornamenti a ogni apertura."
+      }
+    },
+    "editCircuit": {
+      "android": {
+        "versionName": "2.36",
+        "versionCode": 47,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit.apk",
+        "sha256": "4a704ce6bd0742b1192e80ba4709187b7bd3f8b42e583de8a71806dbc62975b2",
+        "size": 989499,
+        "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
+      },
+      "windows": {
+        "version": "2.36.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.45/EditCircuit-Setup.exe",
+        "sha256": "70683373647cfa98f72b1c82aeedd580d1aaa062d284d66a80410a60fdf39c9e",
+        "size": 105195161,
+        "note": "Girando i manipolatori cambia l'ordine delle scritte: Su diventa Destra."
+      }
+    },
+    "sizeLine": {
+      "android": {
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
+        "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
+        "size": 33448,
+        "note": "Caduta regolabile."
+      }
+    },
+    "badaComeParli": {
+      "android": {
+        "versionName": "3.3",
+        "versionCode": 21,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.31/BadaComeParli.apk",
+        "sha256": "62113705f04161eaa5750af2b9b86201a6a6202779d2def2bbd6eff2ee6356ff",
+        "size": 1187372,
+        "note": "Tasto Ferma registrazione quando hai finito di leggere."
+      }
+    },
+    "pneusEdit": {
+      "android": {
+        "versionName": "2.0",
+        "versionCode": 2,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.47/PneusEdit.apk",
+        "sha256": "3747c9452ac31b50100cbc86bb9cd2b53eb41cdec9daacc54e0ad493a480df0e",
+        "size": 2458994,
+        "note": "Disegni tecnici: corpo nero, cerchi colorati, ingrandisci/riduci pizzico."
+      },
+      "windows": {
+        "version": "2.0.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.47/PneusEdit-Setup.exe",
+        "sha256": "72dd1e51d270b651db0d1377cc2202be567d1a2f5c7d87345d314b2aa2e9f606",
+        "size": 106756454,
+        "note": "Disegni tecnici: corpo nero, cerchi colorati, ingrandisci/riduci."
+      }
+    }
   }
- }
 }
