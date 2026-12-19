@@ -102,11 +102,11 @@
         "note": "Nomi esatti dettati da Maurizio sotto componenti, raccordi e cablaggi (Centralina TPMS)."
       },
       "windows": {
-        "version": "5.5.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.55/PneusEdit-Setup.exe",
-        "sha256": "40f96a7d4bba0d25beaa5181e1b103f727c263e01399beaafac4cfd7256e8080",
-        "size": 147341187,
-        "note": "Nomi esatti dettati da Maurizio sotto componenti, raccordi e cablaggi (Centralina TPMS)."
+        "version": "5.2.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.52/PneusEdit-Setup.exe",
+        "sha256": "0a03098d01f8b08f244b8ecdfbf284b49889aeca6b9e6f335f2a09399475de7e",
+        "size": 105945930,
+        "note": "Livellatrice Knorr approvata da Maurizio: numeri 11, 21, 21, 4, 23, 12 e R, senza connessioni e raccordi."
       }
     },
     "paramTrailer": {
