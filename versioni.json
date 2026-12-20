@@ -65,11 +65,11 @@
         "note": "Aggiornamento Edit circuit Android 2.43."
       },
       "windows": {
-        "version": "2.37.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.51/EditCircuit-Setup.exe",
-        "sha256": "6e79e4c236a0c687e1e95b9155770c4e96b311b8c10b955103b3666587e68274",
-        "size": 105205648,
-        "note": "Rotazione dove ci sono i componenti: tasto Gira 90° sotto, una direzione alla volta; tolta dal Menu. Niente segno gira sul foglio e niente quadrato blu."
+        "version": "2.43.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.77/EditCircuit-Setup.exe",
+        "sha256": "07965b977d2195430d4f30382fbef5938e7613030bed5b48ef70310c2f383a06",
+        "size": 105220311,
+        "note": "Aggiornamento Edit circuit Windows 2.43.0."
       }
     },
     "sizeLine": {
