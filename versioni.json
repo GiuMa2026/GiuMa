@@ -94,19 +94,19 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "7.7",
-        "versionCode": 31,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.87/PneusEdit.apk",
-        "sha256": "2d77f2df136b432948a6aafb6d7342b246fc036dd9c0ac4fae06725154120895",
+        "versionName": "7.8",
+        "versionCode": 32,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.88/PneusEdit.apk",
+        "sha256": "5a6f8ee27b433a226e79fb63fc65b7a70741fcc72a0119504e19b471a4ca741a",
         "size": 988530,
-        "note": "Aggiornamento Pneus Edit Android 7.7."
+        "note": "Aggiornamento Pneus Edit Android 7.8."
       },
       "windows": {
-        "version": "7.7.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.87/PneusEdit-Setup.exe",
-        "sha256": "4fda2c65ec2224ad4cc0cfbbbff60443f79d791008e642ba0273d3779c268ab8",
-        "size": 105763762,
-        "note": "Aggiornamento Pneus Edit Windows 7.7.0."
+        "version": "7.8.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.88/PneusEdit-Setup.exe",
+        "sha256": "6fa30c40d26621858867243031325a8625fd4332fee57da3f6ec8462de657b77",
+        "size": 105757150,
+        "note": "Aggiornamento Pneus Edit Windows 7.8.0."
       }
     },
     "paramTrailer": {
