@@ -94,12 +94,12 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "5.7",
-        "versionCode": 11,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.58/PneusEdit.apk",
-        "sha256": "070fa51873eb0e4e110dc1d83116e69a3c3d9003e40ce6b93f9823d27d5704f6",
-        "size": 1381746,
-        "note": "Aggiornamento Pneus Edit Android 5.7."
+        "versionName": "5.9",
+        "versionCode": 13,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.61/PneusEdit.apk",
+        "sha256": "122f3ef46038a4073e6b034d38d4d74a7a0f85f9499c667288e3b81b52f253eb",
+        "size": 894322,
+        "note": "Aggiornamento Pneus Edit Android 5.9."
       },
       "windows": {
         "version": "5.2.0",
@@ -111,12 +111,12 @@
     },
     "paramTrailer": {
       "android": {
-        "versionName": "1.3",
-        "versionCode": 4,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.59/ParamTrailer.apk",
-        "sha256": "52661b5f518ac74ea33d1aece7d3dd0892f5e2b6cd303b700f268087cbafe8bf",
-        "size": 534506,
-        "note": "ParamTrailer 1.3: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note. Cerchio prima, misure solo cerchio. PDF in app e condivisione email."
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.62/ParamTrailer.apk",
+        "sha256": "5a257802dfe8720da725b9b9a1efc948ea10f8241e08a8c7992796a1a28d806f",
+        "size": 550890,
+        "note": "ParamTrailer 1.7: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note. Cerchio prima, misure solo cerchio. PDF in app e condivisione email."
       }
     }
   }
