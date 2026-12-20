@@ -111,12 +111,12 @@
     },
     "paramTrailer": {
       "android": {
-        "versionName": "1.9",
-        "versionCode": 10,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.72/ParamTrailer.apk",
-        "sha256": "212b85bcbba3b82521d07aedda7ef4e5baf749ed5a172be8249e33a520925b1c",
+        "versionName": "1.10",
+        "versionCode": 11,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.75/ParamTrailer.apk",
+        "sha256": "77db83f03639f3189269007e0b9afb1171c213dfd2fe920c2a4a419a463baf5d",
         "size": 550890,
-        "note": "Aggiornamento ParamTrailer Android 1.9."
+        "note": "Aggiornamento ParamTrailer Android 1.10."
       }
     }
   }
