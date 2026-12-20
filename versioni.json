@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.45",
-        "versionCode": 56,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.84/EditCircuit.apk",
-        "sha256": "609f3b7baca453e7d4b88226a1d7b79106b3a7cf79c226465f98fc9cc52bdc7e",
+        "versionName": "2.46",
+        "versionCode": 57,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.89/EditCircuit.apk",
+        "sha256": "295bd59a3ca76f943ded7895847a5891c8831f80519800b5ed7b5ae2fc7f2c37",
         "size": 993595,
-        "note": "Aggiornamento Edit circuit Android 2.45."
+        "note": "Aggiornamento Edit circuit Android 2.46."
       },
       "windows": {
-        "version": "2.45.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.84/EditCircuit-Setup.exe",
-        "sha256": "3b2d6a415fdc21993b63bf1087ff5f709243f853b84af35db0907b3d652c4bff",
-        "size": 106058681,
-        "note": "Aggiornamento Edit circuit Windows 2.45.0."
+        "version": "2.46.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.89/EditCircuit-Setup.exe",
+        "sha256": "275bcc6db0b01b47eed8584302ed1a5fb7551535ed80a62bd0dcc133d77559a0",
+        "size": 106077240,
+        "note": "Aggiornamento Edit circuit Windows 2.46.0."
       }
     },
     "sizeLine": {
