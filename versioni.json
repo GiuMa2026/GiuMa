@@ -94,19 +94,19 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "7.0",
-        "versionCode": 24,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.78/PneusEdit.apk",
-        "sha256": "28329476d70e8259a289da8a7e4fac93c9445535a147234eb6fbf44dbff3d1fa",
+        "versionName": "7.1",
+        "versionCode": 25,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.79/PneusEdit.apk",
+        "sha256": "fed4074843e24735ecdcd4abf61e55919b9171886d60e8f57cb17a2f02c959fe",
         "size": 988530,
-        "note": "Aggiornamento Pneus Edit Android 7.0."
+        "note": "Aggiornamento Pneus Edit Android 7.1."
       },
       "windows": {
-        "version": "5.2.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.52/PneusEdit-Setup.exe",
-        "sha256": "0a03098d01f8b08f244b8ecdfbf284b49889aeca6b9e6f335f2a09399475de7e",
-        "size": 105945930,
-        "note": "Livellatrice Knorr approvata da Maurizio: numeri 11, 21, 21, 4, 23, 12 e R, senza connessioni e raccordi."
+        "version": "7.1.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.79/PneusEdit-Setup.exe",
+        "sha256": "a56d89733039ca3b41a0045916244b292aa9b701615e13828320791328dccff3",
+        "size": 105780426,
+        "note": "Aggiornamento Pneus Edit Windows 7.1.0."
       }
     },
     "paramTrailer": {
