@@ -57,12 +57,12 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.40",
-        "versionCode": 51,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.60/EditCircuit.apk",
-        "sha256": "db8aa41ce0bdf5f9d91646af67f4fd581a52f8c20dbcd2ddd0494dc94eaae9de",
+        "versionName": "2.41",
+        "versionCode": 52,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.66/EditCircuit.apk",
+        "sha256": "07b4a0d47117b542ad564aaa597de2d955e9c718eb396b017195a327e091a184",
         "size": 989499,
-        "note": "Tasto Gira 90° sempre visibile in basso con + e Connessione, dove ci sono i componenti. Prima era nascosto senza selezione."
+        "note": "Aggiornamento Edit circuit Android 2.41."
       },
       "windows": {
         "version": "2.37.0",
