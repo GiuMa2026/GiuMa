@@ -84,12 +84,12 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "3.5",
-        "versionCode": 23,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.91/BadaComeParli.apk",
-        "sha256": "9f21ff8220446c7c1a8a427db684386fdfd76b0be55662429965abfe7c89fe7e",
+        "versionName": "3.6",
+        "versionCode": 24,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.92/BadaComeParli.apk",
+        "sha256": "4a16d3eb433076900f76096fa7011c891a9dc22a6634b10107711de336616aab",
         "size": 1191468,
-        "note": "Tasto Ferma registrazione quando hai finito di leggere."
+        "note": "Aggiornamento Bada come parli 3.6."
       }
     },
     "pneusEdit": {
