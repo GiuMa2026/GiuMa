@@ -111,12 +111,12 @@
     },
     "paramTrailer": {
       "android": {
-        "versionName": "1.7",
-        "versionCode": 8,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.62/ParamTrailer.apk",
-        "sha256": "5a257802dfe8720da725b9b9a1efc948ea10f8241e08a8c7992796a1a28d806f",
+        "versionName": "1.8",
+        "versionCode": 9,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.64/ParamTrailer.apk",
+        "sha256": "f9963185223d9307e46c33c7e11a512c04afcd07cf2edccfe11906c0029e8ba0",
         "size": 550890,
-        "note": "ParamTrailer 1.7: scheda Cliente Veicolo Ruote Usura freni Sollevatore Bloccaggio Porte aux Matricola Passo Note. Cerchio prima, misure solo cerchio. PDF in app e condivisione email."
+        "note": "Aggiornamento ParamTrailer Android 1.8."
       }
     }
   }
