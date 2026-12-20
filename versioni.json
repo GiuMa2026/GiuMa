@@ -57,12 +57,12 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.42",
-        "versionCode": 53,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.67/EditCircuit.apk",
-        "sha256": "5e99fbb5755492d3a06716a919df5c91b6dea57aecc85b553e072f8827267b01",
-        "size": 989499,
-        "note": "Aggiornamento Edit circuit Android 2.42."
+        "versionName": "2.43",
+        "versionCode": 54,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.69/EditCircuit.apk",
+        "sha256": "04bbf9a1892e78a0b71427ea525d73722eec127e4768c2c6ffe8061ce38f61e7",
+        "size": 993595,
+        "note": "Aggiornamento Edit circuit Android 2.43."
       },
       "windows": {
         "version": "2.37.0",
