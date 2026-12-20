@@ -84,11 +84,11 @@
     },
     "badaComeParli": {
       "android": {
-        "versionName": "3.3",
-        "versionCode": 21,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.31/BadaComeParli.apk",
-        "sha256": "62113705f04161eaa5750af2b9b86201a6a6202779d2def2bbd6eff2ee6356ff",
-        "size": 1187372,
+        "versionName": "3.4",
+        "versionCode": 22,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.86/BadaComeParli.apk",
+        "sha256": "bf757da290636f57c7c7cd4e123a507dc0db027938db93d602c8cd355b6a6dfe",
+        "size": 1191468,
         "note": "Tasto Ferma registrazione quando hai finito di leggere."
       }
     },
