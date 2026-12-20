@@ -94,12 +94,12 @@
     },
     "pneusEdit": {
       "android": {
-        "versionName": "6.8",
-        "versionCode": 22,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.74/PneusEdit.apk",
-        "sha256": "9afc75be3259e97a76642954cd037399a06bcc7d243d2ff82c009793b6c6c483",
+        "versionName": "6.9",
+        "versionCode": 23,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.76/PneusEdit.apk",
+        "sha256": "b6c86d2fa0cbf49f6705ba17564b302f2dceb8945504702cc6d3df3f856aa819",
         "size": 984434,
-        "note": "Aggiornamento Pneus Edit Android 6.8."
+        "note": "Aggiornamento Pneus Edit Android 6.9."
       },
       "windows": {
         "version": "5.2.0",
