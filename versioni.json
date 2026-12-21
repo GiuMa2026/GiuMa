@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.54",
-        "versionCode": 64,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.09/EditCircuit.apk",
-        "sha256": "18e68b700e991dcd4f0e7ebab4423ec42ef78db16566cf20bd042d9eed7aa23a",
-        "size": 1001787,
-        "note": "Manipolatori 2 e 4 funzioni: tolti solo puntini numerati, scritte Destra/Sinistra/Su/Giù e 0 Comune nei rettangoli, linee ai pallini come prima, forme sotto invariate; nomi altri componenti tolti tranne manipolatori e selettore consenso; PDF solo numeri e 0 Comune, nessuna scritta direzione."
+        "versionName": "2.56",
+        "versionCode": 66,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.10/EditCircuit.apk",
+        "sha256": "5e892c272aa95a07ef658d4174aef4bc3c5e454124d1c1ea9b43c0195061f882",
+        "size": 1005883,
+        "note": "Manipolatori 2/4: scritte e linee ai pallini, solo puntini tolti, forme sotto invariate. PDF senza scritte automatiche, solo titolo/testi editati da Maurizio e X rossa se bruciato. Componenti con volt impostati (lampade, relè, sensore, intermittenza, elettrovalvola, ronzatore) si bruciano oltre 120% volt con X rossa, triangolo ed errore col perché; toccandoli editi volt giusti e Ripristina/Sostituisci. Sensore volt 6/12/24/48 predefiniti 12."
       },
       "windows": {
-        "version": "2.54.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.09/EditCircuit-Setup.exe",
-        "sha256": "d8a862952e3228a4373c825e69d99f79f9481b5c25482fd5dcb630444644ac46",
-        "size": 106062407,
-        "note": "Manipolatori 2 e 4 funzioni: tolti solo puntini numerati, scritte Destra/Sinistra/Su/Giù e 0 Comune nei rettangoli, linee ai pallini come prima, forme sotto invariate; nomi altri componenti tolti tranne manipolatori e selettore consenso; PDF solo numeri e 0 Comune, nessuna scritta direzione."
+        "version": "2.56.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.10/EditCircuit-Setup.exe",
+        "sha256": "6487f35ede82135335b16598ccf55a6106ed83e3dcaf50d7a068aaa2ed33444c",
+        "size": 106080205,
+        "note": "Manipolatori 2/4: scritte e linee ai pallini, solo puntini tolti, forme sotto invariate. PDF senza scritte automatiche, solo titolo/testi editati da Maurizio e X rossa se bruciato. Componenti con volt impostati (lampade, relè, sensore, intermittenza, elettrovalvola, ronzatore) si bruciano oltre 120% volt con X rossa, triangolo ed errore col perché; toccandoli editi volt giusti e Ripristina/Sostituisci. Sensore volt 6/12/24/48 predefiniti 12."
       }
     },
     "sizeLine": {
