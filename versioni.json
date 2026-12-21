@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.56",
-        "versionCode": 66,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.10/EditCircuit.apk",
-        "sha256": "5e892c272aa95a07ef658d4174aef4bc3c5e454124d1c1ea9b43c0195061f882",
-        "size": 1005883,
-        "note": "Manipolatori 2/4: scritte e linee ai pallini, solo puntini tolti, forme sotto invariate. PDF senza scritte automatiche, solo titolo/testi editati da Maurizio e X rossa se bruciato. Componenti con volt impostati (lampade, relè, sensore, intermittenza, elettrovalvola, ronzatore) si bruciano oltre 120% volt con X rossa, triangolo ed errore col perché; toccandoli editi volt giusti e Ripristina/Sostituisci. Sensore volt 6/12/24/48 predefiniti 12."
+        "versionName": "2.63",
+        "versionCode": 71,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.11/EditCircuit.apk",
+        "sha256": "6c5ce5dfe5e92f39d56845f4013a5fcc993fc03c00b1dfe14ae7dc13100b0c8f",
+        "size": 1014075,
+        "note": "Manipolatori 2/4 connessioni intorno alla base con tratti corti allungati, pallini ed etichette numero+Sx/Dx/Su/Giù e 0 Comune fuori dal corpo anche in PDF; 3 Su a destra separato da 4 Giù, niente linee lunghe/rettangoli lontani; girando cambiano direzione fisica. Piolini uno entra/altro esce. Simboli come prima, PDF con altre scritte automatiche fuori e solo testi Maurizio + X rossa, bruciatura oltre 120% con errore/ripristino."
       },
       "windows": {
-        "version": "2.56.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.10/EditCircuit-Setup.exe",
-        "sha256": "6487f35ede82135335b16598ccf55a6106ed83e3dcaf50d7a068aaa2ed33444c",
-        "size": 106080205,
-        "note": "Manipolatori 2/4: scritte e linee ai pallini, solo puntini tolti, forme sotto invariate. PDF senza scritte automatiche, solo titolo/testi editati da Maurizio e X rossa se bruciato. Componenti con volt impostati (lampade, relè, sensore, intermittenza, elettrovalvola, ronzatore) si bruciano oltre 120% volt con X rossa, triangolo ed errore col perché; toccandoli editi volt giusti e Ripristina/Sostituisci. Sensore volt 6/12/24/48 predefiniti 12."
+        "version": "2.63.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.11/EditCircuit-Setup.exe",
+        "sha256": "8f1e02c9b9777c9ce8cdf060dcd5404225f056ed60a4187326345b625afde5fe",
+        "size": 106103376,
+        "note": "Manipolatori 2/4 connessioni intorno alla base con tratti corti allungati, pallini ed etichette numero+Sx/Dx/Su/Giù e 0 Comune fuori dal corpo anche in PDF; 3 Su a destra separato da 4 Giù, niente linee lunghe/rettangoli lontani; girando cambiano direzione fisica. Piolini uno entra/altro esce. Simboli come prima, PDF con altre scritte automatiche fuori e solo testi Maurizio + X rossa, bruciatura oltre 120% con errore/ripristino."
       }
     },
     "sizeLine": {
