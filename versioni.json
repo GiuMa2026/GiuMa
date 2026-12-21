@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.53",
-        "versionCode": 63,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.07/EditCircuit.apk",
-        "sha256": "f107c63a90f69f9d318ff5fdf336dd4d815c8351b02ff22736b6c49b9a58da18",
-        "size": 997691,
-        "note": "Aggiornamento Edit circuit Android 2.53."
+        "versionName": "2.54",
+        "versionCode": 64,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.09/EditCircuit.apk",
+        "sha256": "18e68b700e991dcd4f0e7ebab4423ec42ef78db16566cf20bd042d9eed7aa23a",
+        "size": 1001787,
+        "note": "Manipolatori 2 e 4 funzioni: tolti solo puntini numerati, scritte Destra/Sinistra/Su/Giù e 0 Comune nei rettangoli, linee ai pallini come prima, forme sotto invariate; nomi altri componenti tolti tranne manipolatori e selettore consenso; PDF solo numeri e 0 Comune, nessuna scritta direzione."
       },
       "windows": {
-        "version": "2.53.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.07/EditCircuit-Setup.exe",
-        "sha256": "4dd74ea704c6a13342c89716e4184c7a34973ad7802c005f316962d82df6c6d7",
-        "size": 106074911,
-        "note": "Aggiornamento Edit circuit Windows 2.53.0."
+        "version": "2.54.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.09/EditCircuit-Setup.exe",
+        "sha256": "d8a862952e3228a4373c825e69d99f79f9481b5c25482fd5dcb630444644ac46",
+        "size": 106062407,
+        "note": "Manipolatori 2 e 4 funzioni: tolti solo puntini numerati, scritte Destra/Sinistra/Su/Giù e 0 Comune nei rettangoli, linee ai pallini come prima, forme sotto invariate; nomi altri componenti tolti tranne manipolatori e selettore consenso; PDF solo numeri e 0 Comune, nessuna scritta direzione."
       }
     },
     "sizeLine": {
