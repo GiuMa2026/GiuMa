@@ -121,18 +121,18 @@
     },
     "paramTrailerPro": {
       "android": {
-        "versionName": "1.0",
-        "versionCode": 1,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.99/ParamTrailerPro.apk",
-        "sha256": "a0c8dbb0890c249c338eb160d0fe8e332fc4b9409add551493ff775bf7a6594a",
+        "versionName": "1.1",
+        "versionCode": 2,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.00/ParamTrailerPro.apk",
+        "sha256": "745ea2a7eb2bb7a5b21ea0c62a04ec48c62474dfe0355a27eb4ccd13a5cdb7c2",
         "size": 579712,
-        "note": "Nuova app ParamTrailer Pro Android 1.0."
+        "note": "Aggiornamento ParamTrailer Pro Android 1.1."
       },
       "windows": {
-        "version": "1.0.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.99/ParamTrailerPro-Setup.exe",
-        "sha256": "0069b3f357036fce6e363ac7b0062411b38a4d60daab523603056cff894c162b",
-        "size": 108712813,
-        "note": "Nuova app ParamTrailer Pro Windows 1.0.0."
+        "version": "1.1.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.00/ParamTrailerPro-Setup.exe",
+        "sha256": "e2c9e301e8795eed06f88c6b9ddb663451ad1ba3e3b78577ee49f7b4f9ab0a4b",
+        "size": 108739273,
+        "note": "Aggiornamento ParamTrailer Pro Windows 1.1.0."
       }
     }  }}
