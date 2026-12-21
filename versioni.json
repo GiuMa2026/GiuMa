@@ -118,6 +118,21 @@
         "size": 550890,
         "note": "Aggiornamento ParamTrailer Android 1.11."
       }
-    }
-  }
-}
+    },
+    "paramTrailerPro": {
+      "android": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.99/ParamTrailerPro.apk",
+        "sha256": "a0c8dbb0890c249c338eb160d0fe8e332fc4b9409add551493ff775bf7a6594a",
+        "size": 579712,
+        "note": "Nuova app ParamTrailer Pro Android 1.0."
+      },
+      "windows": {
+        "version": "1.0.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.99/ParamTrailerPro-Setup.exe",
+        "sha256": "0069b3f357036fce6e363ac7b0062411b38a4d60daab523603056cff894c162b",
+        "size": 108712813,
+        "note": "Nuova app ParamTrailer Pro Windows 1.0.0."
+      }
+    }  }}
