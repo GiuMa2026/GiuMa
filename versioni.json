@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.63",
-        "versionCode": 71,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.11/EditCircuit.apk",
-        "sha256": "6c5ce5dfe5e92f39d56845f4013a5fcc993fc03c00b1dfe14ae7dc13100b0c8f",
+        "versionName": "2.64",
+        "versionCode": 72,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.12/EditCircuit.apk",
+        "sha256": "7d8825371b69b21a4abb72b46ec09d8959e48fe5be67d580db83c1c727199e56",
         "size": 1014075,
-        "note": "Manipolatori 2/4 connessioni intorno alla base con tratti corti allungati, pallini ed etichette numero+Sx/Dx/Su/Giù e 0 Comune fuori dal corpo anche in PDF; 3 Su a destra separato da 4 Giù, niente linee lunghe/rettangoli lontani; girando cambiano direzione fisica. Piolini uno entra/altro esce. Simboli come prima, PDF con altre scritte automatiche fuori e solo testi Maurizio + X rossa, bruciatura oltre 120% con errore/ripristino."
+        "note": "Simboli con forma a soffietto, più belli; connessioni invariate."
       },
       "windows": {
-        "version": "2.63.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.11/EditCircuit-Setup.exe",
-        "sha256": "8f1e02c9b9777c9ce8cdf060dcd5404225f056ed60a4187326345b625afde5fe",
-        "size": 106103376,
-        "note": "Manipolatori 2/4 connessioni intorno alla base con tratti corti allungati, pallini ed etichette numero+Sx/Dx/Su/Giù e 0 Comune fuori dal corpo anche in PDF; 3 Su a destra separato da 4 Giù, niente linee lunghe/rettangoli lontani; girando cambiano direzione fisica. Piolini uno entra/altro esce. Simboli come prima, PDF con altre scritte automatiche fuori e solo testi Maurizio + X rossa, bruciatura oltre 120% con errore/ripristino."
+        "version": "2.64.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.12/EditCircuit-Setup.exe",
+        "sha256": "eaa9e4265ac5e0ff1fdb5b2805faaac85e33fbfb9fc26a34bd531ff1a21f5d98",
+        "size": 106112964,
+        "note": "Simboli con forma a soffietto, più belli; connessioni invariate."
       }
     },
     "sizeLine": {
