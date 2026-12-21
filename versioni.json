@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.64",
-        "versionCode": 72,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.12/EditCircuit.apk",
-        "sha256": "7d8825371b69b21a4abb72b46ec09d8959e48fe5be67d580db83c1c727199e56",
+        "versionName": "2.65",
+        "versionCode": 73,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.13/EditCircuit.apk",
+        "sha256": "e9368be977559ad52c887db44a15d96049a6640eb9a67bfa39f2cd3ab80cf781",
         "size": 1014075,
-        "note": "Simboli con forma a soffietto, più belli; connessioni invariate."
+        "note": "Simboli belli di prima in elenco e sul foglio; manipolatori a soffietto, connessioni invariate."
       },
       "windows": {
-        "version": "2.64.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.12/EditCircuit-Setup.exe",
-        "sha256": "eaa9e4265ac5e0ff1fdb5b2805faaac85e33fbfb9fc26a34bd531ff1a21f5d98",
-        "size": 106112964,
-        "note": "Simboli con forma a soffietto, più belli; connessioni invariate."
+        "version": "2.65.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.13/EditCircuit-Setup.exe",
+        "sha256": "4bb28e27570adeecf6880ff8347fcf6325080c711f9f95c3dacd47909cad76ec",
+        "size": 106072837,
+        "note": "Simboli belli di prima in elenco e sul foglio; manipolatori a soffietto, connessioni invariate."
       }
     },
     "sizeLine": {
