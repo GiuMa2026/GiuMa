@@ -60,9 +60,9 @@ jobs:
           p=pathlib.Path('index.html'); s=p.read_text(encoding='utf-8')
           assert 'check-budget' not in s, 'check-budget gia in home'
           s,n=re.subn(r'\d+ app</span>','12 app</span>',s,count=1); assert n==1,'badge non trovato'
-          filtro='<button class="filter" data-filter="documenti">Documenti</button>'
+          filtro='<button type="button" data-filter="documenti" aria-pressed="false">Documenti</button>'
           assert filtro in s,'filtro documenti non trovato'
-          s=s.replace(filtro,filtro+'\n        <button class="filter" data-filter="finanze">Finanze</button>',1)
+          s=s.replace(filtro,filtro+'\n        <button type="button" data-filter="finanze" aria-pressed="false">Finanze</button>',1)
           scheda=f'''
           <article class="card" data-cat="finanze" data-search="check budget bilancio casa saldo entrate spese mensili finanze personali portafoglio">
             <div class="card-top">
