@@ -1,0 +1,45 @@
+name: Pubblica Dolce Teglia 1.7
+on:
+  push:
+    paths: ['.github/workflows/pubblica-dolce-teglia-17.yml']
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aggiorna web e versioni
+        run: |
+          python3 - <<'PY'
+          import zipfile, re, hashlib, pathlib
+          z=zipfile.ZipFile('web-ios.zip')
+          names=[n for n in z.namelist() if not n.endswith('/')]
+          print('ZIP:', names)
+          for target in ['app.js','app.css','sw.js']:
+              cand=[n for n in names if n.rsplit('/',1)[-1]==target]
+              assert cand, f'manca {target}'
+              cand.sort(key=lambda n:(0 if 'dolce-teglia/app/' in n else 1 if '/app/' in n else 2, len(n)))
+              data=z.read(cand[0])
+              assert data, target
+              pathlib.Path('dolce-teglia/app',target).write_bytes(data)
+              print(target, cand[0], len(data), hashlib.sha256(data).hexdigest())
+          p=pathlib.Path('versioni.json'); s=p.read_text()
+          i=s.index('"dolceTeglia"'); head,tail=s[:i],s[i:]
+          tail=re.sub(r'"versionName": "[^"]+"','"versionName": "1.7"',tail,count=1)
+          tail=re.sub(r'"versionCode": \d+','"versionCode": 8',tail,count=1)
+          tail=tail.replace('releases/download/v2.20/DolceTeglia.apk','releases/download/v2.21/DolceTeglia.apk',1)
+          tail=re.sub(r'"note": "[^"]*"','"note": "Dolce Teglia 1.7 (versionCode 8), APK 783035 byte, SHA-256 18085f474de6915f3a762ad62fdf440024807b6817de4d71534c1bbedc6d7e59. Web iPhone aggiornata (app.js, app.css, sw.js)."',tail,count=1)
+          p.write_text(head+tail)
+          for f in ['index.html','dolce-teglia/index.html']:
+              p=pathlib.Path(f); s=p.read_text()
+              s=s.replace('v2.20','v2.21').replace('Versione 1.6','Versione 1.7').replace('Dolce Teglia 1.6','Dolce Teglia 1.7')
+              s=s.replace('Apri su iPhone (web)','Apri su iPhone').replace('Apri su iPhone','Apri su iPhone (web)')
+              p.write_text(s); print(f,'v2.21' in s,'1.7' in s,'Apri su iPhone (web)' in s)
+          PY
+          rm web-ios.zip .github/workflows/pubblica-dolce-teglia-17.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Dolce Teglia 1.7 (v2.21), web iPhone e pulsante Apri su iPhone (web)'
+          git push
