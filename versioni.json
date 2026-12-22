@@ -139,12 +139,12 @@
 ,
     "dolceTeglia": {
       "android": {
-        "versionName": "1.4",
-        "versionCode": 5,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.18/DolceTeglia.apk",
-        "sha256": "1e596b5259698fa879e853f737fff5cadb855eeb584edd3bc488a8210b3c37e4",
-        "size": 766651,
-        "note": "Dolce Teglia Android 1.4."
+        "versionName": "1.5",
+        "versionCode": 6,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.19/DolceTeglia.apk",
+        "sha256": "f60e019af0a9f584fd410bc0d230fe7d4b76febf674417b72d3313a30817f166",
+        "size": 770747,
+        "note": "Dolce Teglia Android 1.5."
       }
     }
   }
