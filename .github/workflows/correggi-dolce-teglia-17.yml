@@ -1,0 +1,23 @@
+name: Correggi Dolce Teglia 1.7
+on:
+  push:
+    paths: ['.github/workflows/correggi-dolce-teglia-17.yml']
+permissions:
+  contents: write
+jobs:
+  correggi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import re,pathlib,json
+          p=pathlib.Path('versioni.json'); s=p.read_text(); i=s.index('"dolceTeglia"'); h,t=s[:i],s[i:]
+          t=re.sub(r'"sha256": "[0-9a-f]+"','"sha256": "18085f474de6915f3a762ad62fdf440024807b6817de4d71534c1bbedc6d7e59"',t,count=1)
+          t=re.sub(r'"size": \d+','"size": 783035',t,count=1)
+          p.write_text(h+t); d=json.loads(p.read_text())['apps']['dolceTeglia']['android']; print(d); assert d['versionName']=='1.7' and d['versionCode']==8 and d['size']==783035 and d['sha256'].startswith('18085f')
+          PY
+          rm .github/workflows/correggi-dolce-teglia-17.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A && git commit -m 'Dolce Teglia 1.7: SHA-256 e dimensione in versioni.json' && git push
