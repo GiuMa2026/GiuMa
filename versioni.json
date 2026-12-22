@@ -145,6 +145,16 @@
         "size": 946942,
         "note": "Aggiornamento Dolce Teglia 1.16: orari di apertura in Contatti e versione web iPhone con pulsante Apri su iPhone (web)."
       }
+    },
+    "checkBudget": {
+      "android": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.25/CheckBudget.apk",
+        "sha256": "8d97fe07df52b20dc86e225773a036190a89dac3d7a070a0edc85cba76f632fa",
+        "size": 209406,
+        "note": "Prima versione: saldo annuale e mensile, entrate e spese mese corrente/scorso, spese mensili ricorrenti o solo per il mese, totale in tempo reale, dati sul telefono."
+      }
     }
   }
 }
