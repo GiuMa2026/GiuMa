@@ -138,12 +138,12 @@
     },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.6",
-        "versionCode": 7,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.20/DolceTeglia.apk",
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.21/DolceTeglia.apk",
         "sha256": "eaa043fd4d5acca261f789b2785dc26cc595fdbecf0c2e4943092e5cfb8a0749",
         "size": 774843,
-        "note": "Android 1.6 e web per iPhone."
+        "note": "Dolce Teglia 1.7 (versionCode 8), APK 783035 byte, SHA-256 18085f474de6915f3a762ad62fdf440024807b6817de4d71534c1bbedc6d7e59. Web iPhone aggiornata (app.js, app.css, sw.js)."
       }
     }
   }

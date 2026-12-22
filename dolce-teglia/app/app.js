@@ -15,6 +15,19 @@ let menuData=load('menu_central',window.DOLCE_DEFAULT_MENU);
 let newsData=load('news_cache',[]);
 function load(k,f){try{const v=JSON.parse(localStorage.getItem('dolce_'+k));return v??f}catch(e){return f}}
 function save(k,v){try{localStorage.setItem('dolce_'+k,JSON.stringify(v))}catch(e){}}
+function orderData(){const o=load('order',null);return o&&Array.isArray(o.lines)?o:{created_at:0,lines:[]}}
+function saveOrder(o){if(o.lines.length&&!o.created_at)o.created_at=Date.now();if(!o.lines.length)o.created_at=0;save('order',o)}
+function orderCount(){return orderData().lines.reduce((n,l)=>n+(l.qty||1),0)}
+function parsePrice(s){const m=String(s||'').match(/([0-9]+(?:[.,][0-9]{1,2})?)/);return m?parseFloat(m[1].replace(',','.')):-1}
+function fmtMoney(v){return v.toFixed(2).replace('.',',')+'€'}
+function priceOptions(it){const p=(it.price||'').trim();if(!p)return[['','']];
+ const out=p.split('\n').map(x=>x.trim()).filter(Boolean).map(line=>{
+  let label=line.replace(/\s*[0-9]+[.,][0-9]{2}\s*€?\s*$/,'').trim()||'Prezzo';
+  return[label.charAt(0).toUpperCase()+label.slice(1),line];});
+ return out.length?out:[['Prezzo',p]];}
+function ingredientList(it){return String(it.ingredients||'').trim().replace(/^\(|\)$/g,'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>x.charAt(0).toUpperCase()+x.slice(1))}
+function orderDateText(o){return o.created_at?new Date(o.created_at).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).replace(',',' alle'):''}
+function orderIsToday(o){if(!o.created_at)return true;const a=new Date(),b=new Date(o.created_at);return a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate()}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function btn(label,color,href,cls=''){return `<a class="btn ${cls}" style="background:${color}" href="${href}">${label}</a>`}
 function back(){return btn('← Menu','#c8102e','#/home')}
@@ -106,14 +119,14 @@ function home(){
 function menuPage(key){
  const [title,color,note]=MENUS[key]||MENUS.menu1;
  const rows=menuData.filter(x=>x.menu_key===key);
- let html=back(),last='',any=false;
+ let html=back()+'<p class="center muted"><strong>Scorri il menu e tocca il nome per scegliere.</strong></p>',last='',any=false;
  if(key==='creme'){
   html+=`<h2 style="color:${color}">Creme</h2><p class="center"><strong>Decidi la farcia per la tua brioche<br>tra le seguenti proposte:</strong></p><img class="bigimg" src="assets/creme.jpg" alt="Creme Dolce Teglia">`;
  }
  for(const it of rows){
-  any=true;
+  any=true;const idx=menuData.indexOf(it);
   if(key!=='creme'&&it.section!==last){html+=`<h2 style="color:${color}">${esc(it.section||title)}</h2>`;last=it.section;}
-  html+=`<section class="card"><div class="item"><h3>${key==='creme'?'• ':''}${esc(it.name)}</h3>${it.price?`<div class="price" style="color:${color}">${esc(it.price)}</div>`:''}</div>${it.ingredients?`<div class="ing">${esc(it.ingredients)}</div>`:''}</section>`;
+  html+=`<a class="card cardlink" href="#/scheda/${idx}"><div class="item"><h3>${key==='creme'?'• ':''}${esc(it.name)} ›</h3>${it.price?`<div class="price" style="color:${color}">${esc(it.price)}</div>`:''}</div>${it.ingredients?`<div class="ing">${esc(it.ingredients)}</div>`:''}</a>`;
  }
  if(!any)html+=`<h2 style="color:${color}">${esc(title)}</h2><p class="center">Menu in arrivo.</p>`;
  if(note)html+=`<p class="note">SU TUTTE LE NOSTRE PIZZE AGGIUNGIAMO GRANA PADANO<br>OGNI TEGLIA FINO A 4 GUSTI DIVERSI</p>`;
@@ -127,7 +140,90 @@ function contatti(){
 Via Postumia Ovest, 227, 31048 Olmi TV
 Telefono: 376 185 0933</strong></p></section>
  <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>
- <a class="btn" style="background:#c8102e" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${dest}">📍 Indicazioni stradali</a>`;
+ <a class="btn" style="background:#1877f2" href="#/ordine">👀 Visualizza ordine${orderCount()?` (${orderCount()})`:''}</a>
+ <button class="btn" style="background:#c8102e" id="delorder">🗑 Elimina ordine</button>
+ <a class="btn" style="background:#5b4636" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${dest}">📍 Indicazioni stradali</a>`;
+ bindDeleteOrder(()=>contatti());
+}
+function bindDeleteOrder(after){
+ const b=document.getElementById('delorder');if(!b)return;
+ b.onclick=()=>{const o=orderData();
+  if(!o.lines.length){alert('Nessun ordine da eliminare.');return;}
+  if(confirm('Elimina ordine?\nOrdine del '+orderDateText(o)+'. Viene cancellato da questo telefono.')){saveOrder({created_at:0,lines:[]});after();}};
+}
+function lineHtml(l){
+ let h=`<p class="text"><strong>${l.qty||1} × ${esc(l.name)}${l.formato?` (${esc(l.formato)})`:''}</strong>`;
+ if(l.senza&&l.senza.length)h+=`<br>Senza: ${esc(l.senza.join(', '))}`;
+ if(l.aggiungi&&l.aggiungi.length)h+=`<br>Aggiungi: ${esc(l.aggiungi.join(', '))}`;
+ if(l.note)h+=`<br>Nota: ${esc(l.note)}`;
+ if(l.price_each>=0)h+=`<br>${fmtMoney(l.price_each)} × ${l.qty||1} = ${fmtMoney(l.price_each*(l.qty||1))}`;
+ else if(l.price_text)h+=`<br>${esc(l.price_text)}`;
+ return h+'</p>';
+}
+function scheda(idx){
+ const it=menuData[idx];
+ if(!it){home();return;}
+ const color=(MENUS[it.menu_key]||[])[1]||'#c8102e';
+ const opts=priceOptions(it),ings=ingredientList(it);
+ let qty=1,sel=0;const extras=[];
+ app.innerHTML=`<a class="btn" style="background:${color}" href="#/menu/${esc(it.menu_key)}">← Torna al menu</a>
+ <h2 style="color:${color}">${esc(it.name)}</h2>
+ ${it.section?`<p class="center muted"><strong>${esc(it.section)}</strong></p>`:''}
+ ${it.photo?`<img class="bigimg" src="${esc(it.photo)}" alt="Foto ${esc(it.name)}">`:'<section class="card center photoplaceholder">📷<br>Foto in arrivo</section>'}
+ ${it.ingredients?`<p class="center text">${esc(it.ingredients)}</p>`:''}
+ ${opts.length>1?`<h3 class="formh">Formato</h3>`+opts.map((o,i)=>`<label class="checkrow"><input type="radio" name="formato" value="${i}"${i===0?' checked':''}> ${esc(o[0])} — ${fmtMoney(parsePrice(o[1]))}</label>`).join('')
+   :(opts[0][1]?`<p class="center pricebig" style="color:${color}">${esc(opts[0][1])}</p>`:'')}
+ <h3 class="formh">Quantità</h3>
+ <div class="qtyrow"><button class="qtybtn" id="qminus" style="background:#c8102e">−</button><div class="qtyval" id="qval">1</div><button class="qtybtn" id="qplus" style="background:#159947">＋</button></div>
+ ${ings.length?`<h3 class="formh">Ingredienti — togli quelli che non vuoi</h3>`+ings.map(n=>`<label class="checkrow"><input type="checkbox" class="ingcheck" value="${esc(n)}" checked> ${esc(n)}</label>`).join(''):''}
+ <h3 class="formh">Aggiungi ingrediente</h3>
+ <input class="textin" id="extrain" placeholder="Es. funghi, prosciutto crudo…">
+ <button class="btn small" style="background:#159947" id="addextra">＋ Aggiungi</button>
+ <div id="extrabox"></div>
+ <input class="textin" id="notein" placeholder="Nota (facoltativo)">
+ <p class="center totalbig" id="total"></p>
+ <button class="btn" style="background:#159947" id="putorder">🛒 Metti in ordine</button>`;
+ const upd=()=>{const each=parsePrice(opts[sel][1]);document.getElementById('total').textContent=each>=0?'Totale: '+fmtMoney(each*qty):'';document.getElementById('qval').textContent=qty;};
+ document.querySelectorAll('input[name=formato]').forEach(r=>r.onchange=()=>{sel=+r.value;upd();});
+ document.getElementById('qminus').onclick=()=>{if(qty>1)qty--;upd();};
+ document.getElementById('qplus').onclick=()=>{if(qty<99)qty++;upd();};
+ const drawExtras=()=>{document.getElementById('extrabox').innerHTML=extras.map((x,i)=>`<button class="btn small chip" data-i="${i}" style="background:#8a5a2b">＋ ${esc(x)}&nbsp;&nbsp;✕ togli</button>`).join('');
+  document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{extras.splice(+c.dataset.i,1);drawExtras();});};
+ document.getElementById('addextra').onclick=()=>{const inp=document.getElementById('extrain'),v=inp.value.trim();
+  if(!v){alert("Scrivi l'ingrediente da aggiungere.");return;}extras.push(v);inp.value='';drawExtras();};
+ document.getElementById('putorder').onclick=()=>{
+  const senza=[...document.querySelectorAll('.ingcheck')].filter(c=>!c.checked).map(c=>c.value);
+  const line={name:it.name,section:it.section||'',menu_key:it.menu_key,formato:opts.length>1?opts[sel][0]:'',qty,
+   price_text:opts[sel][1],price_each:parsePrice(opts[sel][1]),senza,aggiungi:[...extras],
+   note:document.getElementById('notein').value.trim(),added_at:Date.now()};
+  const o=orderData();o.lines.push(line);saveOrder(o);ordineConferma(line);};
+ upd();
+}
+function ordineConferma(line){
+ const o=orderData();
+ app.innerHTML=`<h2 style="color:#159947">✅ Messo in ordine</h2>
+ <section class="card">${lineHtml(line)}<p class="muted">Ordine del ${esc(orderDateText(o))}</p></section>
+ ${btn('Continua a scegliere','#1877f2','#/home')}
+ ${btn('👀 Visualizza ordine','#1877f2','#/ordine')}
+ <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>`;
+}
+function ordine(){
+ const o=orderData();
+ let html=`<a class="btn" style="background:#5b4636" href="#/contatti">← Contatti</a><h2 style="color:#1877f2">Visualizza ordine</h2>`;
+ if(!o.lines.length){
+  app.innerHTML=html+`<p class="center text">Nessun ordine per ora.<br>Scorri un menu, tocca il nome e metti in ordine.</p>`+btn('Vai al menu','#c8102e','#/home');return;}
+ html+=`<section class="card center"><p class="text"><strong>🗓 Ordine del ${esc(orderDateText(o))}</strong>${orderIsToday(o)?'':'<br><span class="red"><strong>⚠️ Ordine vecchio: controlla la data prima di chiamare.</strong></span>'}</p></section>`;
+ let tot=0,totOk=true;
+ o.lines.forEach((l,i)=>{if(l.price_each>=0)tot+=l.price_each*(l.qty||1);else totOk=false;
+  html+=`<section class="card">${lineHtml(l)}<button class="btn small rmline" data-i="${i}" style="background:#c8102e">🗑 Togli dall'ordine</button></section>`;});
+ if(totOk)html+=`<p class="center totalbig">Totale: ${fmtMoney(tot)}</p>`;
+ html+=`<p class="muted">Quando chiami, leggi questa lista: nome, quantità, senza e aggiungi.</p>
+ <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>
+ ${btn('Continua a scegliere','#1877f2','#/home')}
+ <button class="btn" style="background:#c8102e" id="delorder">🗑 Elimina ordine</button>`;
+ app.innerHTML=html;
+ document.querySelectorAll('.rmline').forEach(b=>b.onclick=()=>{const oo=orderData();oo.lines.splice(+b.dataset.i,1);saveOrder(oo);ordine();});
+ bindDeleteOrder(()=>ordine());
 }
 function newsCard(item){
  return`<section class="card"><div class="kind" style="color:#1877f2">${esc(item.kind_label||kindLabel(item))}</div>
@@ -197,6 +293,8 @@ function route(){
  const h=(location.hash||'#/home').replace(/^#\//,'');
  window.scrollTo(0,0);
  if(h.startsWith('menu/'))menuPage(h.slice(5));
+ else if(h.startsWith('scheda/'))scheda(+h.slice(7));
+ else if(h==='ordine')ordine();
  else if(h==='colazioni')colazioni();
  else if(h==='chi-siamo')chiSiamo();
  else if(h==='contatti')contatti();
