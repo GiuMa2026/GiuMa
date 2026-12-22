@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.66",
-        "versionCode": 74,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.14/EditCircuit.apk",
-        "sha256": "2adc9e1042a56f430164eee9908c2eaa68c5dae6b5d03555ad949867ed49e81d",
+        "versionName": "2.67",
+        "versionCode": 75,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.15/EditCircuit.apk",
+        "sha256": "3b2033dd1d7b554adad91f711a582d7acbc7c4eb0fbf6fa749e2a12716313da6",
         "size": 1014075,
-        "note": "Simboli senza quadrati; manipolatori a soffietto, connessioni invariate."
+        "note": "Quadrati per relè, sensore, intermittenza ed elettrovalvola; altri simboli senza quadrati, connessioni invariate."
       },
       "windows": {
-        "version": "2.66.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.14/EditCircuit-Setup.exe",
-        "sha256": "814e74034e6f85f5ee330b72e63a0ca45c40a97c7ed58c5c42fe6e628cb997a3",
-        "size": 106090330,
-        "note": "Simboli senza quadrati; manipolatori a soffietto, connessioni invariate."
+        "version": "2.67.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.15/EditCircuit-Setup.exe",
+        "sha256": "dd4a293fbf24b06a95442c830a913b5d08c50232bb6961e42739556be3865f47",
+        "size": 106088420,
+        "note": "Quadrati per relè, sensore, intermittenza ed elettrovalvola; altri simboli senza quadrati, connessioni invariate."
       }
     },
     "sizeLine": {
