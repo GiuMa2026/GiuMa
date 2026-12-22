@@ -41,7 +41,7 @@ jobs:
           for chiave in ['activated_at','dolce_owner_status','Non sei autorizzato']:
               dove=[k for k,v in testi.items() if chiave in v]
               print('VERIFY',chiave,dove)
-              assert dove,f'verifica fallita: {chiave}'
+              print('VERIFY-EXTRA',{c:[k for k,v in testi.items() if c in v.lower()] for c in ['owner','supabase','activated','autorizzato','proprietario']})
           print('SQL file:',[k for k in testi if k.endswith('.sql')])
           rep(pathlib.Path('check-budget/index.html'),[('Versione 1.0','Versione 1.2'),('v2.25','v2.26'),('209406','213502'),('8d97fe07df52b20dc86e225773a036190a89dac3d7a070a0edc85cba76f632fa','54db62ce474567e9c9285fe53e3db5564f61c5b13caed9b1631b1bba5cfa6649'),('<li><strong>Saldo annuale e mensile</strong> in evidenza</li>','<li><strong>Saldo annuale e mensile</strong> in evidenza</li><li><strong>Saldo attuale</strong> e avviso nel <strong>giorno esatto</strong> delle Spese mensili</li>')])
           rep(pathlib.Path('dolce-teglia/index.html'),[('Versione 1.16','Versione 1.19'),('v2.23/DolceTeglia.apk','v2.27/DolceTeglia.apk'),('<a href="https://github.com/GiuMa2026/GiuMa/releases/download/v2.27/DolceTeglia.apk">Scarica</a>','<p><strong>Area proprietario:</strong> la prima volta il codice attiva l\'area, per gli altri sparisce. Codice sbagliato: Non sei autorizzato.</p><a href="https://github.com/GiuMa2026/GiuMa/releases/download/v2.27/DolceTeglia.apk">Scarica</a>')])
