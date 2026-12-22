@@ -77,7 +77,7 @@ jobs:
               <a class="download" href="{url}">Scarica per Android</a><p class="meta">Versione 1.0 - Android (.apk) - GiuMa v2.25</p>
             </div>
           </article>'''
-          s,n=re.subn(r'(data-search="dolce teglia".*?</article>)',lambda m:m.group(1)+scheda,s,count=1,flags=re.S)
+          s,n=re.subn(r'(data-search="dolce teglia.*?</article>)',lambda m:m.group(1)+scheda,s,count=1,flags=re.S)
           assert n==1,'scheda dolce teglia non trovata'
           p.write_text(s,encoding='utf-8')
           p=pathlib.Path('versioni.json'); d=json.loads(p.read_text(encoding='utf-8'))
