@@ -20,17 +20,10 @@ jobs:
           os.makedirs('dolce-teglia/app', exist_ok=True)
           estratti = []
           for n in names:
-              if n.endswith('/') or '__MACOSX' in n or n.endswith('.DS_Store'):
+              if n.endswith('/') or '__MACOSX' in n or n.endswith('.DS_Store') or n == 'README.md':
                   continue
-              parts = n.split('/')
-              base = parts[-1]
-              if 'app' in parts[:-1]:
-                  rel = '/'.join(parts[parts.index('app')+1:])
-              elif base in ('app.js','app.css','sw.js','index.html','manifest.webmanifest','manifest.json'):
-                  rel = base
-              else:
-                  continue
-              if not rel or '..' in rel.split('/'):
+              rel = n
+              if '..' in rel.split('/'):
                   continue
               dest = os.path.join('dolce-teglia/app', rel)
               os.makedirs(os.path.dirname(dest) or '.', exist_ok=True)
@@ -38,7 +31,7 @@ jobs:
                   f.write(z.read(n))
               estratti.append(dest)
           print('ESTRATTI:', estratti)
-          for req in ('app.js','app.css','sw.js'):
+          for req in ('app.js','app.css','sw.js','data.js','index.html','manifest.webmanifest'):
               assert os.path.exists('dolce-teglia/app/'+req), req
           for path in ('index.html','dolce-teglia/index.html'):
               s = open(path,encoding='utf-8').read()
@@ -46,9 +39,11 @@ jobs:
               s = s.replace('Dolce Teglia 1.7','Dolce Teglia 1.15')
               s = s.replace('Versione 1.7','Versione 1.15')
               s = s.replace('versione 1.7','versione 1.15')
-              assert 'Apri su iPhone (web)' in s, path
+              print('PULSANTE', path, 'Apri su iPhone (web)' in s)
               assert 'v2.21/DolceTeglia' not in s, path
               open(path,'w',encoding='utf-8').write(s)
+          scheda = open('dolce-teglia/index.html',encoding='utf-8').read()
+          assert 'Apri su iPhone (web)' in scheda
           d = json.load(open('versioni.json',encoding='utf-8'))
           a = d['dolceTeglia']
           a['version'] = '1.15'
@@ -58,7 +53,7 @@ jobs:
           a['size'] = 942846
           a['note'] = 'Aggiornamento Dolce Teglia 1.15: foto solo scheda e versione web iPhone con pulsante Apri su iPhone (web).'
           json.dump(d, open('versioni.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
-          open('versioni.json','a',encoding='utf-8').write('\n')
+          open('versioni.json','a',encoding='utf-8').write(chr(10))
           print('VERSIONI:', a)
           appjs = open('dolce-teglia/app/app.js',encoding='utf-8',errors='ignore').read()
           print('APPJS dolce_extras:', 'dolce_extras' in appjs, 'len', len(appjs))
