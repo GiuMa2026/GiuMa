@@ -148,12 +148,12 @@
     },
     "checkBudget": {
       "android": {
-        "versionName": "1.2",
-        "versionCode": 3,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.26/CheckBudget.apk",
-        "sha256": "54db62ce474567e9c9285fe53e3db5564f61c5b13caed9b1631b1bba5cfa6649",
+        "versionName": "1.3",
+        "versionCode": 4,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.28/CheckBudget.apk",
+        "sha256": "4468e634fe9696bbf174a996d6cdc4d6cd41ed00444939f90a6d2f6c14f9df02",
         "size": 213502,
-        "note": "Avviso nel giorno esatto, Saldo attuale e Spese mensili; saldo annuale/mensile, entrate e spese mese corrente/scorso, totale in tempo reale, dati sul telefono."
+        "note": "Nessun movimento."
       }
     }
   }
