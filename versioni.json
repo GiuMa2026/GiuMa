@@ -135,16 +135,15 @@
         "size": 108857309,
         "note": "Aggiornamento ParamTrailer Pro Windows 1.2.0."
       }
-    }  
-,
+    },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.5",
-        "versionCode": 6,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.19/DolceTeglia.apk",
-        "sha256": "f60e019af0a9f584fd410bc0d230fe7d4b76febf674417b72d3313a30817f166",
-        "size": 770747,
-        "note": "Dolce Teglia Android 1.5."
+        "versionName": "1.6",
+        "versionCode": 7,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.20/DolceTeglia.apk",
+        "sha256": "eaa043fd4d5acca261f789b2785dc26cc595fdbecf0c2e4943092e5cfb8a0749",
+        "size": 774843,
+        "note": "Android 1.6 e web per iPhone."
       }
     }
   }

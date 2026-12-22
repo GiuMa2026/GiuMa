@@ -1,6 +1,6 @@
 # Dolce Teglia web per iPhone (PWA)
 
-Anteprima pronta da pubblicare, non ancora online.
+Pubblicata su GitHub Pages.
 
 ## Cosa contiene
 - Menu 1 azzurro, 2 verde, 3 arancio, 4 rosso, 5 Dolci rosa, 6 Novità, 7 Colazioni (Dolci + Creme), Chi siamo, Contatti, Notifiche.
