@@ -34,8 +34,8 @@ jobs:
               open(path,'w',encoding='utf-8').write(s)
           assert 'Apri su iPhone (web)' in open('dolce-teglia/index.html',encoding='utf-8').read()
           d = json.load(open('versioni.json',encoding='utf-8'))
-          a = d['dolceTeglia']
-          a.update(version='1.15', versionCode=16, url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.22/DolceTeglia.apk', sha256='a0fe542f9bc81ba5897239a4029d795dd5a7d6a32b7c71d2faee488613fdf614', size=942846, note='Aggiornamento Dolce Teglia 1.15: foto solo scheda e versione web iPhone con pulsante Apri su iPhone (web).')
+          a = d['apps']['dolceTeglia']['android']
+          a.update(versionName='1.15', versionCode=16, url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.22/DolceTeglia.apk', sha256='a0fe542f9bc81ba5897239a4029d795dd5a7d6a32b7c71d2faee488613fdf614', size=942846, note='Aggiornamento Dolce Teglia 1.15: foto solo scheda e versione web iPhone con pulsante Apri su iPhone (web).')
           json.dump(d, open('versioni.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
           open('versioni.json','a',encoding='utf-8').write(chr(10))
           print('VERSIONI:', a)
