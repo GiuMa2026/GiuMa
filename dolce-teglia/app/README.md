@@ -10,7 +10,7 @@ Anteprima pronta da pubblicare, non ancora online.
 - Scritte avviso chiare: «Dolce Teglia ha inserito una nuova foto / un nuovo video / una nuova novità», «Dolce Teglia ha aggiornato il menu».
 - Contatti esatti, Chiama e Indicazioni stradali.
 - Installabile su iPhone: Safari → Condividi → Aggiungi alla schermata Home; icona logo, apertura a tutto schermo, cache offline menu/Chi siamo/Contatti/storico.
-- Area proprietario non inclusa nella web clienti: proprietario continua da Android; pubblicazioni/menu arrivano anche qui dal centrale.
+- Area proprietario visibile la prima volta: codice segreto giusto attiva la modalita' proprietario su quel telefono (resta attiva, non lo chiede ogni volta) e la scritta resta solo a lui; agli altri sparisce. Codice sbagliato: Non sei autorizzato e sparisce. Telefono nuovo: tenere premuto logo/titolo e inserire il codice per riattivarla, anche se gia' attiva su un altro. Modifica menu/foto resta da Android.
 
 ## Limiti iOS onesti
 - Serve iPhone con **iOS 16.4 o successivo** per avvisi web; versioni vecchie vedono menu/Novità/Notifiche dentro l'app, senza avviso telefono.

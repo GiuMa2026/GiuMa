@@ -48,3 +48,9 @@ h2{text-align:center;font-size:32px;margin:16px 0 18px}
 .hoursrow{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:8px 10px;font-size:19px;border-radius:10px}
 .hoursrow strong{text-align:right;white-space:nowrap}
 .hoursrow.today{background:#fff0d6;font-weight:800}
+
+.head img,.head h1{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.modalback{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.modal{background:#fff;border-radius:18px;padding:20px;width:100%;max-width:420px;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.modal h3{margin:0 0 8px;font-size:24px}
+textarea.textin{resize:vertical}

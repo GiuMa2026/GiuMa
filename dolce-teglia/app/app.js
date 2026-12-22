@@ -74,9 +74,120 @@ function btn(label,color,href,cls=''){return `<a class="btn ${cls}" style="backg
 function back(){return btn('← Menu','#c8102e','#/home')}
 async function rpc(fn,body){
  const r=await fetch(SUPA+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:SUPA_KEY,'Content-Type':'application/json'},body:JSON.stringify(body||{})});
- if(!r.ok)throw new Error('HTTP '+r.status);
- return r.json();
+ if(!r.ok){let m='HTTP '+r.status;try{const j=await r.json();m=j.message||m}catch(e){}throw new Error(m)}
+ const t=await r.text();return t?JSON.parse(t):null;
 }
+// Area proprietario: visibile la prima volta, finche' il titolare non
+// attiva col codice segreto. Codice giusto: modalita' proprietario
+// attiva su questo telefono (resta anche chiudendo, non lo chiede ogni
+// volta) e la scritta resta solo a lui; agli altri sparisce (stato
+// centrale sul server). Codice sbagliato: Non sei autorizzato e la
+// scritta sparisce da questo telefono. Telefono nuovo (anche se gia'
+// attiva su un altro): tenere premuto logo o titolo e inserire il
+// codice segreto per riattivarla.
+let ownerCode=load('owner_code','')||'';
+function ownerDevice(){return !!load('owner_device',false)&&!!ownerCode}
+function showOwnerButton(){
+ if(ownerDevice())return true;
+ if(load('owner_hidden',false))return false;
+ if(load('owner_server_activated',false))return false;
+ return true;}
+async function refreshOwnerStatus(){
+ try{
+  const r=await rpc('dolce_owner_status',{});
+  const act=!!(r&&r.activated);
+  save('owner_server_activated',act);
+  if(act&&!ownerDevice())save('owner_hidden',true);
+  if(!location.hash||location.hash==='#/home')home();
+ }catch(e){/* RPC non ancora creata/offline: scritta visibile la prima volta */}
+}
+async function ownerVerify(code){
+ try{await rpc('dolce_owner_verify',{p_code:code})}
+ catch(e){
+  if(/dolce_owner_verify|404|schema cache/.test(e.message||'')){
+   const cur=await rpc('dolce_extras_list',{});
+   await rpc('dolce_extras_save',{p_code:code,p_items:Array.isArray(cur)?cur:[]});
+  }else throw e;
+ }
+}
+function ownerGate(){
+ if(ownerDevice()){location.hash='#/proprietario';proprietario();return}
+ const old=document.getElementById('ownermodal');if(old)old.remove();
+ const m=document.createElement('div');m.id='ownermodal';m.className='modalback';
+ m.innerHTML=`<section class="modal"><h3>Area proprietario</h3><p>Inserisci il codice segreto.</p>
+ <input class="textin" id="ownercode" type="password" autocomplete="off" placeholder="Codice segreto">
+ <p class="muted" id="ownererr"></p>
+ <button class="btn" style="background:#c8102e" id="ownergo">Attiva</button>
+ <button class="btn small" style="background:#777" id="ownercancel">Annulla</button></section>`;
+ document.body.appendChild(m);
+ const inp=document.getElementById('ownercode');inp.focus();
+ document.getElementById('ownercancel').onclick=()=>m.remove();
+ const go=async()=>{
+  const code=inp.value.trim(),err=document.getElementById('ownererr');
+  if(!code){err.textContent='Inserisci il codice segreto.';return}
+  err.textContent='Controllo il codice…';
+  try{await ownerVerify(code);ownerCode=code;
+   save('owner_device',true);save('owner_code',code);save('owner_hidden',false);save('owner_server_activated',true);
+   m.remove();alert('Modalità proprietario attivata su questo telefono.');
+   location.hash='#/proprietario';proprietario()}
+  catch(e){
+   if(/sbagliato/.test(e.message||'')){save('owner_hidden',true);err.textContent='Non sei autorizzato.';home();}
+   else err.textContent='Codice non controllato: '+(e.message||e)}
+ };
+ document.getElementById('ownergo').onclick=go;
+ inp.onkeydown=e=>{if(e.key==='Enter')go()};
+}
+function proprietario(){
+ if(!ownerDevice()){home();return}
+ const hours=hoursRows().map(r=>`${r.day} | ${r.hours}`).join('\n');
+ const extras=(Array.isArray(extrasData)?extrasData:[]).join('\n');
+ app.innerHTML=back()+`<h2 style="color:#c8102e">Area proprietario</h2>
+ <section class="card"><h3>📣 Pubblica novità per tutti</h3>
+ <input class="textin" id="owntitle" placeholder="Titolo novità">
+ <textarea class="textin" id="ownbody" rows="3" placeholder="Testo novità"></textarea>
+ <input class="textin" id="ownimage" placeholder="Indirizzo foto https:// (facoltativo)">
+ <input class="textin" id="ownlink" placeholder="Link foto/video Facebook https:// (facoltativo)">
+ <button class="btn" style="background:#159947" id="ownpub">📣 Pubblica e avvisa tutti</button></section>
+ <section class="card"><h3>🕐 Orari di apertura</h3>
+ <p class="muted">Una riga per giorno: Giorno | Orario (oppure CHIUSO).</p>
+ <textarea class="textin" id="ownhours" rows="8">${esc(hours)}</textarea>
+ <button class="btn" style="background:#5b4636" id="ownsavehours">💾 Salva orari per tutti i clienti</button></section>
+ <section class="card"><h3>🧂 Ingredienti da aggiungere</h3>
+ <p class="muted">Un ingrediente per riga, nell'ordine voluto. Vuoto = elenco automatico dal menu.</p>
+ <textarea class="textin" id="ownextras" rows="8">${esc(extras)}</textarea>
+ <button class="btn" style="background:#159947" id="ownsaveextras">💾 Salva elenco per tutti i clienti</button></section>
+ <p class="muted center">Modifica menu e foto: dall'app Android, stessa Area proprietario col codice segreto.</p>
+ <button class="btn" style="background:#c8102e" id="ownlock">Esci dalla modalità proprietario (questo telefono)</button>`;
+ const val=id=>document.getElementById(id).value.trim();
+ document.getElementById('ownpub').onclick=async e=>{
+  if(!val('owntitle')){alert('Scrivi il titolo della novità.');return}
+  e.target.disabled=true;e.target.textContent='Pubblico…';
+  try{await rpc('dolce_news_publish',{p_code:ownerCode,p_title:val('owntitle'),p_body:val('ownbody'),p_image:val('ownimage'),p_link:val('ownlink')});
+   alert('Novità pubblicata: notifica a tutti i clienti.');location.hash='#/novita';novita()}
+  catch(err){e.target.disabled=false;e.target.textContent='📣 Pubblica e avvisa tutti';alert('Non pubblicata: '+(err.message||err))}};
+ document.getElementById('ownsavehours').onclick=async()=>{
+  const items=val('ownhours').split('\n').map(x=>x.trim()).filter(Boolean).map(line=>{
+   const i=line.indexOf('|');return i<0?{day:line,hours:''}:{day:line.slice(0,i).trim(),hours:line.slice(i+1).trim()}});
+  if(!items.length||items.length>14){alert('Orari non validi: da 1 a 14 righe.');return}
+  try{await rpc('dolce_hours_save',{p_code:ownerCode,p_items:items});hoursData=items;save('hours_central',items);
+   alert('Orari salvati per tutti i clienti.')}catch(err){alert('Orari non salvati: '+(err.message||err))}};
+ document.getElementById('ownsaveextras').onclick=async()=>{
+  const items=val('ownextras').split('\n').map(x=>x.trim()).filter(Boolean);
+  if(items.length>60){alert('Elenco troppo lungo: massimo 60 ingredienti.');return}
+  try{await rpc('dolce_extras_save',{p_code:ownerCode,p_items:items});extrasData=items;save('extras_central',items);
+   alert('Elenco salvato per tutti i clienti.')}catch(err){alert('Elenco non salvato: '+(err.message||err))}};
+ document.getElementById('ownlock').onclick=()=>{ownerCode='';save('owner_device',false);save('owner_code','');save('owner_hidden',true);alert('Modalità proprietario disattivata su questo telefono. Per riattivarla tieni premuto il logo e inserisci il codice segreto.');location.hash='#/home';home()};
+}
+(function(){
+ let timer=null;
+ const start=e=>{clearTimeout(timer);timer=setTimeout(ownerGate,900)};
+ const stop=()=>clearTimeout(timer);
+ document.querySelectorAll('.head img,.head h1').forEach(el=>{
+  el.addEventListener('pointerdown',start);
+  ['pointerup','pointerleave','pointercancel'].forEach(ev=>el.addEventListener(ev,stop));
+  el.addEventListener('contextmenu',e=>e.preventDefault());
+ });
+})();
 function kindLabel(item){
  const title=(item.title||'').toLowerCase(),body=(item.body||'').toLowerCase();
  const image=(item.image_url||'').trim(),link=(item.link_url||'').trim().toLowerCase();
@@ -159,7 +270,9 @@ function home(){
  ${btn('7 · Colazioni','#8a5a2b','#/colazioni')}
  ${btn('Chi siamo','#7a3e1d','#/chi-siamo')}
  ${btn('Contatti','#5b4636','#/contatti')}
- ${btn('🔔 Notifiche'+(u?`<span class="badge">${u} nuove</span>`:''),'#6d28d9','#/notifiche')}`;
+ ${btn('🔔 Notifiche'+(u?`<span class="badge">${u} nuove</span>`:''),'#6d28d9','#/notifiche')}
+ ${showOwnerButton()?'<button class="btn" style="background:#222" id="ownerbtn">🔒 Area proprietario</button>':''}`;
+ const ob=document.getElementById('ownerbtn');if(ob)ob.onclick=ownerGate;
 }
 function menuPage(key){
  const [title,color,note]=MENUS[key]||MENUS.menu1;
@@ -187,9 +300,10 @@ Via Postumia Ovest, 227, 31048 Olmi TV
 Telefono: 376 185 0933</strong></p></section>
  ${hoursHtml()}
  <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>
- <a class="btn" style="background:#1877f2" href="#/ordine">👀 Visualizza ordine${orderCount()?` (${orderCount()})`:''}</a>
+ <button class="btn" style="background:#1877f2" id="viewcall">👀📞 Visualizza ordine e chiama${orderCount()?` (${orderCount()})`:''}</button>
  <button class="btn" style="background:#c8102e" id="delorder">🗑 Elimina ordine</button>
  <a class="btn" style="background:#5b4636" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${dest}">📍 Indicazioni stradali</a>`;
+ bindViewCall();
  bindDeleteOrder(()=>contatti());
 }
 function bindDeleteOrder(after){
@@ -250,8 +364,19 @@ function ordineConferma(line){
  app.innerHTML=`<h2 style="color:#159947">✅ Messo in ordine</h2>
  <section class="card">${lineHtml(line)}<p class="muted">Ordine del ${esc(orderDateText(o))}</p></section>
  ${btn('Continua a scegliere','#1877f2','#/home')}
- ${btn('👀 Visualizza ordine','#1877f2','#/ordine')}
+ <button class="btn" style="background:#1877f2" id="viewcall">👀📞 Visualizza ordine e chiama</button>
  <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>`;
+ bindViewCall();
+}
+function bindViewCall(){
+ const b=document.getElementById('viewcall');if(!b)return;
+ b.onclick=()=>{
+  location.hash='#/ordine';
+  ordine();
+  if(orderData().lines.length){
+   setTimeout(()=>{location.href='tel:+393761850933';},700);
+  }
+ };
 }
 function ordine(){
  const o=orderData();
@@ -344,12 +469,13 @@ function route(){
  else if(h==='contatti')contatti();
  else if(h==='novita')novita();
  else if(h==='notifiche')notifiche();
+ else if(h==='proprietario')proprietario();
  else home();
 }
 window.addEventListener('hashchange',route);
 route();
 refreshMenu().then(()=>{if(location.hash.startsWith('#/menu/')||location.hash==='#/contatti')route()}).catch(()=>{});
-refreshNews(true).then(()=>{if(!location.hash||location.hash==='#/home')home()}).catch(()=>{});
+refreshNews(true).then(()=>{if(!location.hash||location.hash==='#/home')home()}).catch(()=>{});refreshOwnerStatus();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshMenu().catch(()=>{});refreshNews(true).then(()=>{if(!location.hash||location.hash==='#/home')home()}).catch(()=>{});}});
 setInterval(()=>{if(!document.hidden)refreshNews(true).catch(()=>{})},5*60*1000);
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));

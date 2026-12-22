@@ -138,22 +138,22 @@
     },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.16",
-        "versionCode": 17,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.23/DolceTeglia.apk",
-        "sha256": "a323dd89cc60be0ae1b9383cca3ea29b396eeaaf1ef861b3414eea36ac18872b",
+        "versionName": "1.19",
+        "versionCode": 20,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.27/DolceTeglia.apk",
+        "sha256": "dfeadbe5ffdbe9511118be6ee234cafea4449e42dbfa8548552bc7f2b874d75b",
         "size": 946942,
-        "note": "Aggiornamento Dolce Teglia 1.16: orari di apertura in Contatti e versione web iPhone con pulsante Apri su iPhone (web)."
+        "note": "Area proprietario: prima volta codice attiva, per gli altri sparisce; codice sbagliato Non sei autorizzato. Web aggiornata: dolce-teglia/app (Apri su iPhone (web))."
       }
     },
     "checkBudget": {
       "android": {
-        "versionName": "1.0",
-        "versionCode": 1,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.25/CheckBudget.apk",
-        "sha256": "8d97fe07df52b20dc86e225773a036190a89dac3d7a070a0edc85cba76f632fa",
-        "size": 209406,
-        "note": "Prima versione: saldo annuale e mensile, entrate e spese mese corrente/scorso, spese mensili ricorrenti o solo per il mese, totale in tempo reale, dati sul telefono."
+        "versionName": "1.2",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.26/CheckBudget.apk",
+        "sha256": "54db62ce474567e9c9285fe53e3db5564f61c5b13caed9b1631b1bba5cfa6649",
+        "size": 213502,
+        "note": "Avviso nel giorno esatto, Saldo attuale e Spese mensili; saldo annuale/mensile, entrate e spese mese corrente/scorso, totale in tempo reale, dati sul telefono."
       }
     }
   }

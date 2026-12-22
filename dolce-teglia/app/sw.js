@@ -1,4 +1,4 @@
-const CACHE='dolce-teglia-web-v11';
+const CACHE='dolce-teglia-web-v14';
 const ASSETS=['./','index.html','app.css','app.js','data.js','manifest.webmanifest','assets/logo.jpg','assets/manifesto.jpg','assets/creme.jpg','assets/margherita.jpg','assets/icon-192.png','assets/icon-512.png','assets/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
