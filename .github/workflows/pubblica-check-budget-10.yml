@@ -59,25 +59,25 @@ jobs:
           (cartella/'index.html').write_text(pagina+'\n',encoding='utf-8')
           p=pathlib.Path('index.html'); s=p.read_text(encoding='utf-8')
           assert 'check-budget' not in s, 'check-budget gia in home'
-          s,n=re.subn(r'\d+ app gratuite','12 app gratuite',s,count=1); assert n==1,'badge non trovato'
-          filtro='<button type="button" data-filter="documenti" aria-pressed="false">Documenti</button>'
+          s,n=re.subn(r'\d+ app</span>','12 app</span>',s,count=1); assert n==1,'badge non trovato'
+          filtro='<button class="filter" data-filter="documenti">Documenti</button>'
           assert filtro in s,'filtro documenti non trovato'
-          s=s.replace(filtro,filtro+'\n        <button type="button" data-filter="finanze" aria-pressed="false">Finanze</button>',1)
+          s=s.replace(filtro,filtro+'\n        <button class="filter" data-filter="finanze">Finanze</button>',1)
           scheda=f'''
-          <article class="card" data-cat="finanze" data-name="check budget bilancio casa saldo entrate spese mensili finanze personali portafoglio">
+          <article class="card" data-cat="finanze" data-search="check budget bilancio casa saldo entrate spese mensili finanze personali portafoglio">
             <div class="card-top">
               <div class="app-icon" style="background:#e7f6ec;overflow:hidden;padding:0"><img src="check-budget/icona.svg" alt="Icona Check Budget" style="width:100%;height:100%;display:block"></div>
-              <div><h2>Check Budget</h2><div class="cat">Finanze personali</div></div>
-              <span class="plat">Android</span>
+              <div><div class="cat">Finanze</div><h2>Check Budget</h2></div>
+              <div class="price"><strong>Gratis</strong><span>Android</span></div>
             </div>
             <p class="desc">Saldo annuale e mensile, entrate e spese del mese corrente e del mese scorso, spese mensili ricorrenti o solo per il mese. Totale in tempo reale, dati sul telefono.</p>
-            <div class="meta"><span>Versione <b>1.0</b></span><span>GiuMa <b>v2.25</b></span><span>Android</span></div>
-            <div class="actions">
-              <a class="btn ghost" href="check-budget/">Dettagli</a>
-              <a class="btn" href="{url}">Scarica APK</a>
+            <ul class="feats"><li>Saldo annuale e mensile</li><li>Spese ricorrenti o solo per il mese</li><li>Dati sul telefono</li></ul>
+            <div class="downloads">
+              <a class="download single" href="check-budget/">Pagina singola</a>
+              <a class="download" href="{url}">Scarica per Android</a><p class="meta">Versione 1.0 - Android (.apk) - GiuMa v2.25</p>
             </div>
           </article>'''
-          s,n=re.subn(r'(data-name="dolce teglia".*?</article>)',lambda m:m.group(1)+scheda,s,count=1,flags=re.S)
+          s,n=re.subn(r'(data-search="dolce teglia".*?</article>)',lambda m:m.group(1)+scheda,s,count=1,flags=re.S)
           assert n==1,'scheda dolce teglia non trovata'
           p.write_text(s,encoding='utf-8')
           p=pathlib.Path('versioni.json'); d=json.loads(p.read_text(encoding='utf-8'))
