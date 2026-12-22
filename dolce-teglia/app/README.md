@@ -1,0 +1,31 @@
+# Dolce Teglia web per iPhone (PWA)
+
+Anteprima pronta da pubblicare, non ancora online.
+
+## Cosa contiene
+- Menu 1 azzurro, 2 verde, 3 arancio, 4 rosso, 5 Dolci rosa, 6 Novità, 7 Colazioni (Dolci + Creme), Chi siamo, Contatti, Notifiche.
+- Menu centrale letto da Supabase `dolce_menu_list`; se centrale vuoto/offline usa menu originale e cache.
+- Novità centrali da `dolce_news_list`, uguali ad Android: foto, video/link, testo.
+- Centro **Notifiche** dentro l'app: storico locale ultime 100, NUOVA, data/ora, Vedi foto/video, Vedi in Novità, Cancella una/tutte. Cancellate non ricompaiono.
+- Scritte avviso chiare: «Dolce Teglia ha inserito una nuova foto / un nuovo video / una nuova novità», «Dolce Teglia ha aggiornato il menu».
+- Contatti esatti, Chiama e Indicazioni stradali.
+- Installabile su iPhone: Safari → Condividi → Aggiungi alla schermata Home; icona logo, apertura a tutto schermo, cache offline menu/Chi siamo/Contatti/storico.
+- Area proprietario non inclusa nella web clienti: proprietario continua da Android; pubblicazioni/menu arrivano anche qui dal centrale.
+
+## Limiti iOS onesti
+- Serve iPhone con **iOS 16.4 o successivo** per avvisi web; versioni vecchie vedono menu/Novità/Notifiche dentro l'app, senza avviso telefono.
+- L'avviso va attivato dall'icona Home (pulsante **Attiva avvisi** in Notifiche), non basta aprire il link in Safari.
+- **Senza server push**, l'avviso telefono arriva solo quando l'app viene aperta/riportata davanti e trova la novità (controllo apertura, ritorno in primo piano e ogni 5 minuti mentre è aperta). App chiusa da ore = nessun avviso finché non la riapre; dentro **Notifiche** però ritrova tutto.
+- Per avviso vero ad app chiusa serve Web Push completo: chiavi VAPID, salvataggio iscrizioni iPhone lato server e invio alla pubblicazione proprietario (es. Supabase tabella iscrizioni + Edge Function). Il service worker è già pronto a ricevere `push`, ma iscrizione/invio server non sono attivi: non prometterlo finché non costruiti e provati su iPhone vero.
+- Foto/video Facebook si aprono nel browser/app Facebook; la web non scarica post Facebook da sola, legge ciò che proprietario pubblica nel centrale.
+- Prima sincronizzazione silenziosa: novità vecchie entrano nello storico senza avviso.
+
+## Pubblicazione consigliata
+Mettere questa cartella in GitHub Pages GiuMa sotto `dolce-teglia/app/`:
+`https://giuma2026.github.io/GiuMa/dolce-teglia/app/`
+Nella pagina singola Dolce Teglia aggiungere per iPhone: «Apri Dolce Teglia su iPhone» + istruzioni Safari/Condividi/Aggiungi alla schermata Home. QR esistente può restare sulla pagina singola che smista Android/iPhone.
+
+## Verifica locale
+- `node --check app.js`, `node --check sw.js`, `node --check data.js`
+- Servire via HTTPS (o localhost) per service worker/notifiche; `file://` non basta.
+- Prova vera richiesta: iPhone Safari → Home → Attiva avvisi → proprietario pubblica da Android → aprire web e controllare Novità/Notifiche; poi valutare server push per app chiusa.
