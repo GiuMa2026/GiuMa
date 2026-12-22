@@ -1,0 +1,65 @@
+name: Pubblica Dolce Teglia 1.16
+on:
+  push:
+    paths:
+      - '.github/workflows/pubblica-116.yml'
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai web e aggiorna versioni
+        run: |
+          python3 <<'PY'
+          import json, os, shutil, zipfile
+          z = zipfile.ZipFile('web-ios.zip')
+          names = [n for n in z.namelist() if not n.endswith('/')]
+          print('ZIP:', names)
+          idx = [n for n in names if n.rsplit('/', 1)[-1] == 'index.html']
+          assert idx, names
+          main_idx = min(idx, key=lambda n: (n.count('/'), len(n)))
+          prefix = main_idx.rsplit('/', 1)[0] + '/' if '/' in main_idx else ''
+          print('PREFIX:', repr(prefix))
+          shutil.rmtree('dolce-teglia/app', ignore_errors=True)
+          os.makedirs('dolce-teglia/app', exist_ok=True)
+          for n in names:
+              if prefix and not n.startswith(prefix):
+                  continue
+              rel = n[len(prefix):]
+              if not rel or rel.startswith('../'):
+                  continue
+              dest = os.path.join('dolce-teglia/app', rel)
+              os.makedirs(os.path.dirname(dest), exist_ok=True)
+              open(dest, 'wb').write(z.read(n))
+          assert os.path.exists('dolce-teglia/app/index.html')
+          testi = ''
+          for radice, _, files in os.walk('dolce-teglia/app'):
+              for f in files:
+                  if f.endswith(('.js', '.html', '.json')):
+                      testi += open(os.path.join(radice, f), encoding='utf-8', errors='ignore').read()
+          print('dolce_hours in web:', 'dolce_hours' in testi)
+          print('orari in web:', 'orari' in testi.lower())
+          for path in ('index.html', 'dolce-teglia/index.html'):
+              s = open(path, encoding='utf-8').read()
+              s = s.replace('releases/download/v2.22/DolceTeglia.apk', 'releases/download/v2.23/DolceTeglia.apk')
+              s = s.replace('v2.22', 'v2.23').replace('1.15', '1.16')
+              open(path, 'w', encoding='utf-8').write(s)
+          assert 'Apri su iPhone (web)' in open('dolce-teglia/index.html', encoding='utf-8').read()
+          d = json.load(open('versioni.json', encoding='utf-8'))
+          a = d['apps']['dolceTeglia']['android']
+          a.update(versionName='1.16', versionCode=17, url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.23/DolceTeglia.apk', sha256='a323dd89cc60be0ae1b9383cca3ea29b396eeaaf1ef861b3414eea36ac18872b', size=946942, note='Aggiornamento Dolce Teglia 1.16: orari di apertura in Contatti e versione web iPhone con pulsante Apri su iPhone (web).')
+          json.dump(d, open('versioni.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+          open('versioni.json', 'a', encoding='utf-8').write(chr(10))
+          print('VERSIONI:', a)
+          os.remove('web-ios.zip')
+          os.remove('.github/workflows/pubblica-116.yml')
+          PY
+      - name: Commit e push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Dolce Teglia 1.16 (v2.23), orari apertura Contatti e web iPhone'
+          git push
