@@ -20,19 +20,19 @@
     },
     "samarPro": {
       "android": {
-        "versionName": "1.7",
-        "versionCode": 8,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.43/SamarPro.apk",
-        "sha256": "4f7607b7a883dd904be436d67262777db2dbef9ac2e2df720bf0b7d837c2bd02",
-        "size": 144134,
-        "note": "Nuova icona By Giuma con badge PRO."
+        "versionName": "1.8",
+        "versionCode": 9,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro.apk",
+        "sha256": "b7389fea472a457ba7f247b1ffbbf6c10c7c30277a6e5823a0cf8dc0d6698db2",
+        "size": 418735,
+        "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
       },
       "windows": {
-        "version": "1.4.1",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.43/SamarPro-Setup.exe",
-        "sha256": "9e6ee640d69e197bb5f0e1b3c500c8f893af2e0ef03274825d1cfdd97b7bdf5f",
-        "size": 105109404,
-        "note": "Nuova icona By Giuma con badge PRO."
+        "version": "1.5.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro-Setup.exe",
+        "sha256": "456c10148e772029e1108b21abc7916c85c87de9cf64c1c6da45ec5207c73631",
+        "size": 105578176,
+        "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
       }
     },
     "lucyPdf": {
@@ -74,8 +74,8 @@
     },
     "sizeLine": {
       "android": {
-        "versionName": "1.7",
-        "versionCode": 8,
+        "versionName": "1.8",
+        "versionCode": 9,
         "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
         "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
         "size": 33448,
