@@ -1,0 +1,72 @@
+name: Pubblica Dolce Teglia 1.15
+on:
+  push:
+    paths:
+      - '.github/workflows/pubblica-dolce-teglia-115.yml'
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai web e aggiorna pagine
+        run: |
+          python3 - <<'PY'
+          import zipfile, os, json
+          z = zipfile.ZipFile('web-ios.zip')
+          names = z.namelist()
+          print('ZIP:', names)
+          os.makedirs('dolce-teglia/app', exist_ok=True)
+          estratti = []
+          for n in names:
+              if n.endswith('/') or '__MACOSX' in n or n.endswith('.DS_Store'):
+                  continue
+              parts = n.split('/')
+              base = parts[-1]
+              if 'app' in parts[:-1]:
+                  rel = '/'.join(parts[parts.index('app')+1:])
+              elif base in ('app.js','app.css','sw.js','index.html','manifest.webmanifest','manifest.json'):
+                  rel = base
+              else:
+                  continue
+              if not rel or '..' in rel.split('/'):
+                  continue
+              dest = os.path.join('dolce-teglia/app', rel)
+              os.makedirs(os.path.dirname(dest) or '.', exist_ok=True)
+              with open(dest,'wb') as f:
+                  f.write(z.read(n))
+              estratti.append(dest)
+          print('ESTRATTI:', estratti)
+          for req in ('app.js','app.css','sw.js'):
+              assert os.path.exists('dolce-teglia/app/'+req), req
+          for path in ('index.html','dolce-teglia/index.html'):
+              s = open(path,encoding='utf-8').read()
+              s = s.replace('releases/download/v2.21/DolceTeglia.apk','releases/download/v2.22/DolceTeglia.apk')
+              s = s.replace('Dolce Teglia 1.7','Dolce Teglia 1.15')
+              s = s.replace('Versione 1.7','Versione 1.15')
+              s = s.replace('versione 1.7','versione 1.15')
+              assert 'Apri su iPhone (web)' in s, path
+              assert 'v2.21/DolceTeglia' not in s, path
+              open(path,'w',encoding='utf-8').write(s)
+          d = json.load(open('versioni.json',encoding='utf-8'))
+          a = d['dolceTeglia']
+          a['version'] = '1.15'
+          a['versionCode'] = 16
+          a['url'] = 'https://github.com/GiuMa2026/GiuMa/releases/download/v2.22/DolceTeglia.apk'
+          a['sha256'] = 'a0fe542f9bc81ba5897239a4029d795dd5a7d6a32b7c71d2faee488613fdf614'
+          a['size'] = 942846
+          a['note'] = 'Aggiornamento Dolce Teglia 1.15: foto solo scheda e versione web iPhone con pulsante Apri su iPhone (web).'
+          json.dump(d, open('versioni.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
+          open('versioni.json','a',encoding='utf-8').write('\n')
+          print('VERSIONI:', a)
+          appjs = open('dolce-teglia/app/app.js',encoding='utf-8',errors='ignore').read()
+          print('APPJS dolce_extras:', 'dolce_extras' in appjs, 'len', len(appjs))
+          PY
+          rm -f web-ios.zip .github/workflows/pubblica-dolce-teglia-115.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Dolce Teglia 1.15 (v2.22), web iPhone foto solo scheda e pulsante Apri su iPhone (web)'
+          git push
