@@ -1,0 +1,31 @@
+name: Estrai Dolce Teglia web iOS
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai zip in dolce-teglia/app
+        run: |
+          set -e
+          rm -rf /tmp/webios dolce-teglia/app
+          mkdir -p /tmp/webios dolce-teglia/app
+          unzip -q dolce-teglia/web-ios.zip -d /tmp/webios
+          SRC=/tmp/webios
+          if [ ! -f "$SRC/index.html" ]; then
+            FOUND=$(find /tmp/webios -name index.html -printf '%h\n' | head -n 1)
+            test -n "$FOUND"
+            SRC="$FOUND"
+          fi
+          cp -a "$SRC"/. dolce-teglia/app/
+          rm dolce-teglia/web-ios.zip
+          ls -R dolce-teglia/app
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dolce-teglia
+          git commit -m "Dolce Teglia: web iOS in app/"
+          git push
