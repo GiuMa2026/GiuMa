@@ -1,6 +1,6 @@
 # Dolce Teglia web per iPhone (PWA)
 
-Pubblicata su GitHub Pages.
+Anteprima pronta da pubblicare, non ancora online.
 
 ## Cosa contiene
 - Menu 1 azzurro, 2 verde, 3 arancio, 4 rosso, 5 Dolci rosa, 6 Novità, 7 Colazioni (Dolci + Creme), Chi siamo, Contatti, Notifiche.
@@ -29,3 +29,6 @@ Nella pagina singola Dolce Teglia aggiungere per iPhone: «Apri Dolce Teglia su 
 - `node --check app.js`, `node --check sw.js`, `node --check data.js`
 - Servire via HTTPS (o localhost) per service worker/notifiche; `file://` non basta.
 - Prova vera richiesta: iPhone Safari → Home → Attiva avvisi → proprietario pubblica da Android → aprire web e controllare Novità/Notifiche; poi valutare server push per app chiusa.
+
+## Ordine (22 dicembre 2026)
+Tocca il nome in qualsiasi menu (1-5, colazioni, creme): scheda con foto (la aggiunge il proprietario da Android: galleria o link https, campo `photo` nel menu centrale), formato trancio/teglia se presente, quantità, ingredienti da togliere (senza), ingrediente da aggiungere, nota, **Metti in ordine**. Ordine solo sul telefono (localStorage), con data/ora di creazione; in **Contatti**: **Chiama**, **Visualizza ordine**, **Elimina ordine**. In Visualizza ordine: data/ora (avviso se vecchio), righe senza/aggiungi, totale, togli singola voce, Chiama, Elimina ordine. L'ordine non viene inviato al locale: il cliente chiama e legge la lista.

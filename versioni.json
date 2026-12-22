@@ -138,12 +138,12 @@
     },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.15",
-        "versionCode": 16,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.22/DolceTeglia.apk",
-        "sha256": "a0fe542f9bc81ba5897239a4029d795dd5a7d6a32b7c71d2faee488613fdf614",
-        "size": 942846,
-        "note": "Aggiornamento Dolce Teglia 1.15: foto solo scheda e versione web iPhone con pulsante Apri su iPhone (web)."
+        "versionName": "1.16",
+        "versionCode": 17,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.23/DolceTeglia.apk",
+        "sha256": "a323dd89cc60be0ae1b9383cca3ea29b396eeaaf1ef861b3414eea36ac18872b",
+        "size": 946942,
+        "note": "Aggiornamento Dolce Teglia 1.16: orari di apertura in Contatti e versione web iPhone con pulsante Apri su iPhone (web)."
       }
     }
   }

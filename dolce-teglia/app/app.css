@@ -43,3 +43,8 @@ h2{text-align:center;font-size:32px;margin:16px 0 18px}
 .extragrid .checkrow{margin:0;padding:12px 10px;font-size:17px}
 .extragrid .checkrow input{accent-color:#159947}
 @media(max-width:380px){.extragrid{grid-template-columns:1fr}}
+
+.hourstitle{text-align:center;color:#c8102e;font-size:23px;margin:2px 0 10px}
+.hoursrow{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:8px 10px;font-size:19px;border-radius:10px}
+.hoursrow strong{text-align:right;white-space:nowrap}
+.hoursrow.today{background:#fff0d6;font-weight:800}

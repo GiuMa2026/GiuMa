@@ -14,6 +14,20 @@ const MENUS={
 let menuData=load('menu_central',window.DOLCE_DEFAULT_MENU);
 let newsData=load('news_cache',[]);
 let extrasData=load('extras_central',[]);
+const ORARI_DEFAULT=[
+ {day:'Lunedì',hours:'CHIUSO'},{day:'Martedì',hours:'CHIUSO'},
+ {day:'Mercoledì',hours:'18:30-22:00'},{day:'Giovedì',hours:'18:30-22:00'},
+ {day:'Venerdì',hours:'18:30-22:00'},{day:'Sabato',hours:'18:30-22:00'},
+ {day:'Domenica',hours:'18:30-22:00'},
+ {day:'Tutte le domeniche · Colazioni',hours:'08:00-12:00'}];
+let hoursData=load('hours_central',[]);
+function hoursRows(){return Array.isArray(hoursData)&&hoursData.length?hoursData:ORARI_DEFAULT}
+function todayName(){return['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'][new Date().getDay()]}
+function hoursHtml(){const today=todayName();
+ return`<section class="card"><h3 class="hourstitle">🕐 Orari di apertura</h3>`+
+ hoursRows().map(r=>{const isToday=String(r.day||'').toLowerCase()===today.toLowerCase();
+  const closed=String(r.hours||'').trim().toUpperCase()==='CHIUSO';
+  return`<div class="hoursrow${isToday?' today':''}"><span>${esc(r.day)}${isToday?' · oggi':''}</span><strong class="${closed?'red':''}">${esc(r.hours)}</strong></div>`}).join('')+`</section>`}
 function load(k,f){try{const v=JSON.parse(localStorage.getItem('dolce_'+k));return v??f}catch(e){return f}}
 function save(k,v){try{localStorage.setItem('dolce_'+k,JSON.stringify(v))}catch(e){}}
 function orderData(){const o=load('order',null);return o&&Array.isArray(o.lines)?o:{created_at:0,lines:[]}}
@@ -123,6 +137,8 @@ async function refreshMenu(){
  if(Array.isArray(a)&&a.length){menuData=a;save('menu_central',a);}
  try{const ex=await rpc('dolce_extras_list',{});
   if(Array.isArray(ex)){extrasData=ex;save('extras_central',ex);}}catch(e){}
+ try{const h=await rpc('dolce_hours_list',{});
+  if(Array.isArray(h)&&h.length){hoursData=h;save('hours_central',h);}}catch(e){}
 }
 function isIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
 function standalone(){return window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
@@ -169,6 +185,7 @@ function contatti(){
  app.innerHTML=back()+`<h2 style="color:#5b4636">Contatti</h2><section class="card center"><p class="text"><strong>DOLCE TEGLIA
 Via Postumia Ovest, 227, 31048 Olmi TV
 Telefono: 376 185 0933</strong></p></section>
+ ${hoursHtml()}
  <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>
  <a class="btn" style="background:#1877f2" href="#/ordine">👀 Visualizza ordine${orderCount()?` (${orderCount()})`:''}</a>
  <button class="btn" style="background:#c8102e" id="delorder">🗑 Elimina ordine</button>
@@ -331,7 +348,7 @@ function route(){
 }
 window.addEventListener('hashchange',route);
 route();
-refreshMenu().then(()=>{if(location.hash.startsWith('#/menu/'))route()}).catch(()=>{});
+refreshMenu().then(()=>{if(location.hash.startsWith('#/menu/')||location.hash==='#/contatti')route()}).catch(()=>{});
 refreshNews(true).then(()=>{if(!location.hash||location.hash==='#/home')home()}).catch(()=>{});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshMenu().catch(()=>{});refreshNews(true).then(()=>{if(!location.hash||location.hash==='#/home')home()}).catch(()=>{});}});
 setInterval(()=>{if(!document.hidden)refreshNews(true).catch(()=>{})},5*60*1000);
