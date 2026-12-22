@@ -1,0 +1,70 @@
+name: Aggiorna Check 1.2 e Dolce 1.19
+on:
+  push:
+    paths:
+      - '.github/workflows/aggiorna-check12-dolce119.yml'
+permissions:
+  contents: write
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai web, aggiorna pagine home versioni, verifica owner
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,re,shutil,zipfile
+          def rep(p,coppie):
+              s=p.read_text(encoding='utf-8')
+              for a,b in coppie:
+                  assert a in s, f'{p}: manca {a[:70]}'
+                  s=s.replace(a,b)
+              p.write_text(s,encoding='utf-8')
+          z=pathlib.Path('web-ios.zip'); assert z.exists() and z.stat().st_size==990989, z.stat().st_size if z.exists() else 'zip assente'
+          with zipfile.ZipFile(z) as f:
+              nomi=[n for n in f.namelist() if not n.endswith('/')]
+              print('ZIP file:',nomi)
+              tmp=pathlib.Path('/tmp/webios'); shutil.rmtree(tmp,ignore_errors=True); tmp.mkdir(parents=True); f.extractall(tmp)
+          radici=[tmp]
+          for cand in [tmp/'dolce-teglia'/'app',tmp/'app',tmp/'web-ios',tmp/'web']:
+              if (cand/'index.html').exists(): radici=[cand]; break
+          else:
+              idx=list(tmp.rglob('index.html'))
+              assert idx,'index.html non trovato nello zip'
+              radici=[min(idx,key=lambda p:len(p.parts)).parent]
+          src=radici[0]; print('Radice web:',src)
+          dest=pathlib.Path('dolce-teglia/app'); shutil.rmtree(dest,ignore_errors=True); shutil.copytree(src,dest)
+          testi={}
+          for p in dest.rglob('*'):
+              if p.is_file() and p.suffix.lower() in {'.html','.js','.css','.json','.sql','.txt','.md'}:
+                  testi[str(p)]=p.read_text(encoding='utf-8',errors='ignore')
+          for chiave in ['activated_at','dolce_owner_status','Non sei autorizzato']:
+              dove=[k for k,v in testi.items() if chiave in v]
+              print('VERIFY',chiave,dove)
+              assert dove,f'verifica fallita: {chiave}'
+          print('SQL file:',[k for k in testi if k.endswith('.sql')])
+          rep(pathlib.Path('check-budget/index.html'),[('Versione 1.0','Versione 1.2'),('v2.25','v2.26'),('209406','213502'),('8d97fe07df52b20dc86e225773a036190a89dac3d7a070a0edc85cba76f632fa','54db62ce474567e9c9285fe53e3db5564f61c5b13caed9b1631b1bba5cfa6649'),('<li><strong>Saldo annuale e mensile</strong> in evidenza</li>','<li><strong>Saldo annuale e mensile</strong> in evidenza</li><li><strong>Saldo attuale</strong> e avviso nel <strong>giorno esatto</strong> delle Spese mensili</li>')])
+          rep(pathlib.Path('dolce-teglia/index.html'),[('Versione 1.16','Versione 1.19'),('v2.23/DolceTeglia.apk','v2.27/DolceTeglia.apk'),('<a href="https://github.com/GiuMa2026/GiuMa/releases/download/v2.27/DolceTeglia.apk">Scarica</a>','<p><strong>Area proprietario:</strong> la prima volta il codice attiva l\'area, per gli altri sparisce. Codice sbagliato: Non sei autorizzato.</p><a href="https://github.com/GiuMa2026/GiuMa/releases/download/v2.27/DolceTeglia.apk">Scarica</a>')])
+          p=pathlib.Path('index.html'); s=p.read_text(encoding='utf-8')
+          for a,b in [('v2.25/CheckBudget.apk','v2.26/CheckBudget.apk'),('GiuMa v2.25','GiuMa v2.26'),('Versione 1.0 - Android','Versione 1.2 - Android'),('v2.23/DolceTeglia.apk','v2.27/DolceTeglia.apk'),('Versione 1.16','Versione 1.19'),('<li>Saldo annuale e mensile</li>','<li>Saldo annuale e mensile, Saldo attuale</li><li>Avviso nel giorno esatto</li>')]:
+              assert a in s,f'home: manca {a}'
+              s=s.replace(a,b)
+          s,n=re.subn(r'(data-search="dolce teglia.*?<ul class="feats">)',r'\1<li>Area proprietario con codice di attivazione</li>',s,count=1,flags=re.S)
+          assert n==1,'feats dolce non trovate'
+          if 'dolce-teglia/app/' not in s:
+              s,n=re.subn(r'(href="dolce-teglia/">Pagina singola</a>)',r'\1<a class="download single" href="dolce-teglia/app/">Apri su iPhone (web)</a>',s,count=1)
+              assert n==1,'link pagina singola dolce non trovato'
+          p.write_text(s,encoding='utf-8')
+          p=pathlib.Path('versioni.json'); d=json.loads(p.read_text(encoding='utf-8'))
+          d['apps']['checkBudget']['android']={'versionName':'1.2','versionCode':3,'url':'https://github.com/GiuMa2026/GiuMa/releases/download/v2.26/CheckBudget.apk','sha256':'54db62ce474567e9c9285fe53e3db5564f61c5b13caed9b1631b1bba5cfa6649','size':213502,'note':'Avviso nel giorno esatto, Saldo attuale e Spese mensili; saldo annuale/mensile, entrate e spese mese corrente/scorso, totale in tempo reale, dati sul telefono.'}
+          d['apps']['dolceTeglia']['android']={'versionName':'1.19','versionCode':20,'url':'https://github.com/GiuMa2026/GiuMa/releases/download/v2.27/DolceTeglia.apk','sha256':'dfeadbe5ffdbe9511118be6ee234cafea4449e42dbfa8548552bc7f2b874d75b','size':946942,'note':'Area proprietario: prima volta codice attiva, per gli altri sparisce; codice sbagliato Non sei autorizzato. Web aggiornata: dolce-teglia/app (Apri su iPhone (web)).'}
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          z.unlink(); pathlib.Path('.github/workflows/aggiorna-check12-dolce119.yml').unlink()
+          print('Aggiornamento completato')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Check Budget 1.2 (v2.26) e Dolce Teglia 1.19 (v2.27) + web app'
+          git pull --rebase origin main
+          git push
