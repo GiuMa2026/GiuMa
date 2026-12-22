@@ -1,0 +1,95 @@
+name: Pubblica Check Budget 1.0
+on:
+  push:
+    paths:
+      - '.github/workflows/pubblica-check-budget-10.yml'
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crea pagina Check Budget, aggiorna home e versioni
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.25/CheckBudget.apk'
+          sha='8d97fe07df52b20dc86e225773a036190a89dac3d7a070a0edc85cba76f632fa'
+          cartella=pathlib.Path('check-budget')
+          assert not (cartella/'index.html').exists(), 'pagina check-budget gia presente'
+          cartella.mkdir(exist_ok=True)
+          icona='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#128a43"/><path d="M256 74 76 226h52v166h108V292h40v100h108V226h52z" fill="#ffffff"/><rect x="150" y="318" width="212" height="112" rx="28" fill="#0b5c2c"/><rect x="150" y="318" width="212" height="34" rx="17" fill="#17a34a"/><circle cx="322" cy="374" r="17" fill="#ffd23f"/><circle cx="196" cy="250" r="34" fill="#ffd23f"/><text x="196" y="266" font-family="Arial,sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#8a5a00">\u20ac</text><circle cx="316" cy="238" r="26" fill="#ffd23f"/><text x="316" y="251" font-family="Arial,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#8a5a00">\u20ac</text></svg>'''
+          (cartella/'icona.svg').write_text(icona+'\n',encoding='utf-8')
+          pagina=f'''<!DOCTYPE html>
+          <html lang="it">
+          <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Check Budget - GiuMa</title>
+          <link rel="icon" href="icona.svg">
+          <style>
+          *{{box-sizing:border-box}}body{{margin:0;font-family:Arial,Helvetica,sans-serif;background:#e9f7ee;color:#12351f}}
+          main{{max-width:680px;margin:0 auto;padding:32px 18px 48px}}
+          .card{{background:#fff;border-radius:28px;padding:34px 26px;text-align:center;box-shadow:0 18px 45px rgba(18,90,45,.16)}}
+          .icona{{width:190px;height:190px;border-radius:42px;box-shadow:0 12px 30px rgba(18,90,45,.25)}}
+          h1{{font-size:42px;margin:24px 0 6px}}.versione{{color:#4c6b58;font-weight:700}}
+          p{{font-size:18px;line-height:1.55}}ul{{text-align:left;font-size:17px;line-height:1.65;max-width:500px;margin:22px auto}}
+          .btn{{display:block;background:#128a43;color:#fff;text-decoration:none;font-size:21px;font-weight:700;padding:17px;border-radius:16px;margin-top:26px}}
+          .btn:active{{background:#0b5c2c}}.dati{{color:#6b8574;font-size:13px;word-break:break-all}}
+          a.home{{color:#128a43;font-weight:700}}
+          </style>
+          </head>
+          <body><main><div class="card">
+          <img class="icona" src="icona.svg" alt="Icona Check Budget: casa, portafoglio e monete">
+          <h1>Check Budget</h1>
+          <div class="versione">Versione 1.0 \u00b7 Android</div>
+          <p>Il bilancio di casa sotto controllo: saldo annuale e mensile, con entrate e spese sempre aggiornate.</p>
+          <ul>
+          <li><strong>Saldo annuale e mensile</strong> in evidenza</li>
+          <li><strong>ENTRATA</strong> e <strong>SPESA</strong> del <strong>MESE CORRENTE</strong> e del <strong>MESE SCORSO</strong></li>
+          <li><strong>SPESE MENSILI</strong> ricorrenti oppure solo per il mese scelto</li>
+          <li>Totale aggiornato in tempo reale</li>
+          <li>I dati restano sul telefono</li>
+          </ul>
+          <a class="btn" href="{url}">Scarica</a>
+          <p class="dati">CheckBudget.apk \u00b7 209406 byte<br>SHA-256: {sha}</p>
+          <p><a class="home" href="../">\u2190 Tutte le app GiuMa</a></p>
+          </div></main></body></html>'''
+          (cartella/'index.html').write_text(pagina+'\n',encoding='utf-8')
+          p=pathlib.Path('index.html'); s=p.read_text(encoding='utf-8')
+          assert 'check-budget' not in s, 'check-budget gia in home'
+          s,n=re.subn(r'\d+ app gratuite','12 app gratuite',s,count=1); assert n==1,'badge non trovato'
+          filtro='<button type="button" data-filter="documenti" aria-pressed="false">Documenti</button>'
+          assert filtro in s,'filtro documenti non trovato'
+          s=s.replace(filtro,filtro+'\n        <button type="button" data-filter="finanze" aria-pressed="false">Finanze</button>',1)
+          scheda=f'''
+          <article class="card" data-cat="finanze" data-name="check budget bilancio casa saldo entrate spese mensili finanze personali portafoglio">
+            <div class="card-top">
+              <div class="app-icon" style="background:#e7f6ec;overflow:hidden;padding:0"><img src="check-budget/icona.svg" alt="Icona Check Budget" style="width:100%;height:100%;display:block"></div>
+              <div><h2>Check Budget</h2><div class="cat">Finanze personali</div></div>
+              <span class="plat">Android</span>
+            </div>
+            <p class="desc">Saldo annuale e mensile, entrate e spese del mese corrente e del mese scorso, spese mensili ricorrenti o solo per il mese. Totale in tempo reale, dati sul telefono.</p>
+            <div class="meta"><span>Versione <b>1.0</b></span><span>GiuMa <b>v2.25</b></span><span>Android</span></div>
+            <div class="actions">
+              <a class="btn ghost" href="check-budget/">Dettagli</a>
+              <a class="btn" href="{url}">Scarica APK</a>
+            </div>
+          </article>'''
+          s,n=re.subn(r'(data-name="dolce teglia".*?</article>)',lambda m:m.group(1)+scheda,s,count=1,flags=re.S)
+          assert n==1,'scheda dolce teglia non trovata'
+          p.write_text(s,encoding='utf-8')
+          p=pathlib.Path('versioni.json'); d=json.loads(p.read_text(encoding='utf-8'))
+          assert 'checkBudget' not in d['apps'],'checkBudget gia in versioni'
+          d['apps']['checkBudget']={'android':{'versionName':'1.0','versionCode':1,'url':url,'sha256':sha,'size':209406,'note':'Prima versione: saldo annuale e mensile, entrate e spese mese corrente/scorso, spese mensili ricorrenti o solo per il mese, totale in tempo reale, dati sul telefono.'}}
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          pathlib.Path('.github/workflows/pubblica-check-budget-10.yml').unlink()
+          print('Check Budget 1.0 pubblicato: pagina, home, versioni')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Pubblica Check Budget 1.0 (vc1, v2.25) - pagina, home e versioni'
+          git pull --rebase origin main
+          git push
