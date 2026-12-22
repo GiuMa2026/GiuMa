@@ -1,0 +1,50 @@
+name: Pubblica Dolce Teglia 1.17
+on:
+  push:
+    paths:
+      - '.github/workflows/pubblica-117.yml'
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aggiorna web e versioni
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, zipfile, shutil
+          app = pathlib.Path('dolce-teglia/app')
+          shutil.rmtree(app, ignore_errors=True)
+          app.mkdir(parents=True)
+          with zipfile.ZipFile('web-ios.zip') as z:
+              z.extractall(app)
+          print(sorted(str(p) for p in app.rglob('*')))
+          testi = ''
+          for p in app.rglob('*'):
+              if p.is_file() and p.suffix.lower() in ('.html','.js','.json','.txt','.css'):
+                  testi += p.read_text(encoding='utf-8', errors='ignore')
+          for frase in ('Visualizza ordine','Chiama'):
+              print(frase, frase in testi)
+          for nome in ('index.html','dolce-teglia/index.html'):
+              p = pathlib.Path(nome)
+              s = p.read_text(encoding='utf-8')
+              s = s.replace('v2.23','v2.24').replace('1.16','1.17')
+              if nome == 'index.html' and 'Apri su iPhone' not in s:
+                  vecchia = "<a class='btn' href='https://github.com/GiuMa2026/GiuMa/releases/download/v2.24/DolceTeglia.apk'>Scarica</a>"
+                  nuova = vecchia + " <a class='btn' href='dolce-teglia/app/'>Apri su iPhone (web)</a>"
+                  assert vecchia in s, 'anchor Dolce Teglia non trovato'
+                  s = s.replace(vecchia, nuova, 1)
+              p.write_text(s, encoding='utf-8')
+          p = pathlib.Path('versioni.json')
+          d = json.loads(p.read_text(encoding='utf-8'))
+          d['dolceTeglia'].update({'versionName':'1.17','versionCode':18,'url':'https://github.com/GiuMa2026/GiuMa/releases/download/v2.24/DolceTeglia.apk','sha256':'6bc9474c252fc64e081adb23022db2659bbaf4c721afe7416049d1b9f568dbfc','size':946942,'note':'Visualizza ordine e chiama'})
+          p.write_text(json.dumps(d, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+          pathlib.Path('web-ios.zip').unlink()
+          pathlib.Path('.github/workflows/pubblica-117.yml').unlink()
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Pubblica Dolce Teglia 1.17 (vc18, v2.24) - Visualizza ordine e chiama'
+          git push
