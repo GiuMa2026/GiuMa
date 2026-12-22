@@ -138,12 +138,12 @@
     },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.7",
-        "versionCode": 8,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.21/DolceTeglia.apk",
-        "sha256": "18085f474de6915f3a762ad62fdf440024807b6817de4d71534c1bbedc6d7e59",
-        "size": 783035,
-        "note": "Dolce Teglia 1.7 (versionCode 8), APK 783035 byte, SHA-256 18085f474de6915f3a762ad62fdf440024807b6817de4d71534c1bbedc6d7e59. Web iPhone aggiornata (app.js, app.css, sw.js)."
+        "versionName": "1.15",
+        "versionCode": 16,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.22/DolceTeglia.apk",
+        "sha256": "a0fe542f9bc81ba5897239a4029d795dd5a7d6a32b7c71d2faee488613fdf614",
+        "size": 942846,
+        "note": "Aggiornamento Dolce Teglia 1.15: foto solo scheda e versione web iPhone con pulsante Apri su iPhone (web)."
       }
     }
   }

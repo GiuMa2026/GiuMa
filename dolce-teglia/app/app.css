@@ -10,7 +10,8 @@ h2{text-align:center;font-size:32px;margin:16px 0 18px}
 .btn:active{transform:scale(.99)}
 .small{min-height:56px;font-size:18px}
 .card{background:#fff;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.07)}
-.item{display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+.item{display:flex;gap:14px;justify-content:space-between;align-items:center}
+.item h3{flex:1}
 .item h3{margin:0;font-size:22px}
 .price{font-weight:800;text-align:right;white-space:pre-line;font-size:18px}
 .ing{color:#66584a;font-size:17px;margin-top:6px;line-height:1.35}
@@ -38,3 +39,7 @@ h2{text-align:center;font-size:32px;margin:16px 0 18px}
 .qtyval{flex:1;text-align:center;font-size:30px;font-weight:800}
 .textin{width:100%;min-height:56px;border:2px solid #e5d9c5;border-radius:14px;padding:12px 14px;font:inherit;font-size:18px;background:#fff;margin:6px 0}
 .totalbig{font-size:25px;font-weight:800;color:#c8102e}
+.extragrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.extragrid .checkrow{margin:0;padding:12px 10px;font-size:17px}
+.extragrid .checkrow input{accent-color:#159947}
+@media(max-width:380px){.extragrid{grid-template-columns:1fr}}

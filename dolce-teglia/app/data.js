@@ -214,7 +214,8 @@ window.DOLCE_DEFAULT_MENU=[
   "section": "Pizze Rosse",
   "name": "Margherita",
   "ingredients": "(Pomodoro, fior di latte, olio evo)",
-  "price": "trancio 2,00€\nteglia 8 PZ 16,00€"
+  "price": "trancio 2,00€\nteglia 8 PZ 16,00€",
+  "photo": "assets/margherita.jpg"
  },
  {
   "menu_key": "menu4",

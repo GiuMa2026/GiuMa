@@ -13,6 +13,7 @@ const MENUS={
 };
 let menuData=load('menu_central',window.DOLCE_DEFAULT_MENU);
 let newsData=load('news_cache',[]);
+let extrasData=load('extras_central',[]);
 function load(k,f){try{const v=JSON.parse(localStorage.getItem('dolce_'+k));return v??f}catch(e){return f}}
 function save(k,v){try{localStorage.setItem('dolce_'+k,JSON.stringify(v))}catch(e){}}
 function orderData(){const o=load('order',null);return o&&Array.isArray(o.lines)?o:{created_at:0,lines:[]}}
@@ -26,8 +27,34 @@ function priceOptions(it){const p=(it.price||'').trim();if(!p)return[['','']];
   return[label.charAt(0).toUpperCase()+label.slice(1),line];});
  return out.length?out:[['Prezzo',p]];}
 function ingredientList(it){return String(it.ingredients||'').trim().replace(/^\(|\)$/g,'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>x.charAt(0).toUpperCase()+x.slice(1))}
+function extraOptions(it){
+ const sweet=['dolci','colazioni_dolci','creme'].includes(it.menu_key);
+ const own=new Set(ingredientList(it).map(x=>x.toLowerCase()));own.add(String(it.name||'').toLowerCase());
+ if(!sweet&&Array.isArray(extrasData)&&extrasData.length){
+  // Elenco scelto dal proprietario (centrale, salvato da Android col
+  // codice): ordine suo, senza riproporre quelli gia' nella pizza.
+  const seen=new Set(),out=[];
+  for(const raw of extrasData){const n=String(raw||'').trim();if(!n)continue;
+   const k=n.toLowerCase();if(own.has(k)||seen.has(k))continue;seen.add(k);out.push(n);}
+  return out;}
+ const count=new Map();
+ const add=(name,n)=>{name=String(name||'').trim();if(!name||name.length>28)return;
+  const cap=name.charAt(0).toUpperCase()+name.slice(1),k=cap.toLowerCase();
+  if(own.has(k)||['base pizza','olio evo'].includes(k))return;
+  count.set(cap,(count.get(cap)||0)+n);};
+ if(sweet){menuData.filter(x=>x.menu_key==='creme').forEach(x=>add(x.name,1));}
+ else{menuData.filter(x=>['menu1','menu2','menu3','menu4'].includes(x.menu_key))
+  .forEach(x=>ingredientList(x).forEach(n=>add(n,1)));
+  // Sempre in testa all'elenco salato (se non già nella pizza scelta).
+  for(const [n,w] of [['Salame',200000],['Salame piccante',100000],['Prosciutto crudo',90000],['Patatine',80000],['Mozzarella',70000],['Mozzarella di bufala',60000]]){if(!own.has(n.toLowerCase()))count.set(n,w);else count.delete(n);}}
+ return[...count.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'it')).slice(0,24).map(x=>x[0]);
+}
 function orderDateText(o){return o.created_at?new Date(o.created_at).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).replace(',',' alle'):''}
 function orderIsToday(o){if(!o.created_at)return true;const a=new Date(),b=new Date(o.created_at);return a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate()}
+function photoFor(it){const ph=String(it.photo||'').trim();if(ph)return ph;
+ // Foto Margherita inserita nella web: resta anche se il menu centrale/cache non ha foto.
+ if(it.menu_key==='menu4'&&String(it.name||'').trim().toLowerCase()==='margherita')return'assets/margherita.jpg';
+ return'';}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function btn(label,color,href,cls=''){return `<a class="btn ${cls}" style="background:${color}" href="${href}">${label}</a>`}
 function back(){return btn('← Menu','#c8102e','#/home')}
@@ -94,6 +121,8 @@ async function refreshNews(notify=true){
 async function refreshMenu(){
  const a=await rpc('dolce_menu_list',{});
  if(Array.isArray(a)&&a.length){menuData=a;save('menu_central',a);}
+ try{const ex=await rpc('dolce_extras_list',{});
+  if(Array.isArray(ex)){extrasData=ex;save('extras_central',ex);}}catch(e){}
 }
 function isIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
 function standalone(){return window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
@@ -126,6 +155,7 @@ function menuPage(key){
  for(const it of rows){
   any=true;const idx=menuData.indexOf(it);
   if(key!=='creme'&&it.section!==last){html+=`<h2 style="color:${color}">${esc(it.section||title)}</h2>`;last=it.section;}
+  // Foto solo nella scheda, non nel menu (richiesta Maurizio).
   html+=`<a class="card cardlink" href="#/scheda/${idx}"><div class="item"><h3>${key==='creme'?'• ':''}${esc(it.name)} ›</h3>${it.price?`<div class="price" style="color:${color}">${esc(it.price)}</div>`:''}</div>${it.ingredients?`<div class="ing">${esc(it.ingredients)}</div>`:''}</a>`;
  }
  if(!any)html+=`<h2 style="color:${color}">${esc(title)}</h2><p class="center">Menu in arrivo.</p>`;
@@ -153,11 +183,9 @@ function bindDeleteOrder(after){
 }
 function lineHtml(l){
  let h=`<p class="text"><strong>${l.qty||1} × ${esc(l.name)}${l.formato?` (${esc(l.formato)})`:''}</strong>`;
- if(l.senza&&l.senza.length)h+=`<br>Senza: ${esc(l.senza.join(', '))}`;
- if(l.aggiungi&&l.aggiungi.length)h+=`<br>Aggiungi: ${esc(l.aggiungi.join(', '))}`;
+ if(l.senza&&l.senza.length)h+=`<br>Ingredienti da togliere: ${esc(l.senza.join(', '))}`;
+ if(l.aggiungi&&l.aggiungi.length)h+=`<br>Ingredienti da aggiungere: ${esc(l.aggiungi.join(', '))}`;
  if(l.note)h+=`<br>Nota: ${esc(l.note)}`;
- if(l.price_each>=0)h+=`<br>${fmtMoney(l.price_each)} × ${l.qty||1} = ${fmtMoney(l.price_each*(l.qty||1))}`;
- else if(l.price_text)h+=`<br>${esc(l.price_text)}`;
  return h+'</p>';
 }
 function scheda(idx){
@@ -169,21 +197,22 @@ function scheda(idx){
  app.innerHTML=`<a class="btn" style="background:${color}" href="#/menu/${esc(it.menu_key)}">← Torna al menu</a>
  <h2 style="color:${color}">${esc(it.name)}</h2>
  ${it.section?`<p class="center muted"><strong>${esc(it.section)}</strong></p>`:''}
- ${it.photo?`<img class="bigimg" src="${esc(it.photo)}" alt="Foto ${esc(it.name)}">`:'<section class="card center photoplaceholder">📷<br>Foto in arrivo</section>'}
+ ${photoFor(it)?`<img class="bigimg" src="${esc(photoFor(it))}" alt="Foto ${esc(it.name)}">`:'<section class="card center photoplaceholder">📷<br>Foto in arrivo</section>'}
  ${it.ingredients?`<p class="center text">${esc(it.ingredients)}</p>`:''}
- ${opts.length>1?`<h3 class="formh">Formato</h3>`+opts.map((o,i)=>`<label class="checkrow"><input type="radio" name="formato" value="${i}"${i===0?' checked':''}> ${esc(o[0])} — ${fmtMoney(parsePrice(o[1]))}</label>`).join('')
-   :(opts[0][1]?`<p class="center pricebig" style="color:${color}">${esc(opts[0][1])}</p>`:'')}
+ ${opts.length>1?`<h3 class="formh">Formato</h3>`+opts.map((o,i)=>`<label class="checkrow"><input type="radio" name="formato" value="${i}"${i===0?' checked':''}> ${esc(o[0])}</label>`).join(''):''}
  <h3 class="formh">Quantità</h3>
  <div class="qtyrow"><button class="qtybtn" id="qminus" style="background:#c8102e">−</button><div class="qtyval" id="qval">1</div><button class="qtybtn" id="qplus" style="background:#159947">＋</button></div>
- ${ings.length?`<h3 class="formh">Ingredienti — togli quelli che non vuoi</h3>`+ings.map(n=>`<label class="checkrow"><input type="checkbox" class="ingcheck" value="${esc(n)}" checked> ${esc(n)}</label>`).join(''):''}
- <h3 class="formh">Aggiungi ingrediente</h3>
- <input class="textin" id="extrain" placeholder="Es. funghi, prosciutto crudo…">
- <button class="btn small" style="background:#159947" id="addextra">＋ Aggiungi</button>
+ ${ings.length?`<h3 class="formh">Ingredienti da togliere</h3><p class="muted">Togli la spunta a quelli che non vuoi.</p>`+ings.map(n=>`<label class="checkrow"><input type="checkbox" class="ingcheck" value="${esc(n)}" checked> ${esc(n)}</label>`).join(''):''}
+ <h3 class="formh">Ingredienti da aggiungere</h3>
+ <p class="muted">Metti la spunta a quelli che vuoi aggiungere.</p>
+ <div class="extragrid">${extraOptions(it).map(n=>`<label class="checkrow extracheckrow"><input type="checkbox" class="extracheck" value="${esc(n)}"> ${esc(n)}</label>`).join('')}</div>
+ <p class="muted"><strong>Oppure scrivilo a mano</strong> se non c’è nell’elenco:</p>
+ <input class="textin" id="extrain" placeholder="Scrivi l’ingrediente…">
+ <button class="btn small" style="background:#159947" id="addextra">＋ Aggiungi quello scritto</button>
  <div id="extrabox"></div>
  <input class="textin" id="notein" placeholder="Nota (facoltativo)">
- <p class="center totalbig" id="total"></p>
  <button class="btn" style="background:#159947" id="putorder">🛒 Metti in ordine</button>`;
- const upd=()=>{const each=parsePrice(opts[sel][1]);document.getElementById('total').textContent=each>=0?'Totale: '+fmtMoney(each*qty):'';document.getElementById('qval').textContent=qty;};
+ const upd=()=>{document.getElementById('qval').textContent=qty;};
  document.querySelectorAll('input[name=formato]').forEach(r=>r.onchange=()=>{sel=+r.value;upd();});
  document.getElementById('qminus').onclick=()=>{if(qty>1)qty--;upd();};
  document.getElementById('qplus').onclick=()=>{if(qty<99)qty++;upd();};
@@ -194,7 +223,7 @@ function scheda(idx){
  document.getElementById('putorder').onclick=()=>{
   const senza=[...document.querySelectorAll('.ingcheck')].filter(c=>!c.checked).map(c=>c.value);
   const line={name:it.name,section:it.section||'',menu_key:it.menu_key,formato:opts.length>1?opts[sel][0]:'',qty,
-   price_text:opts[sel][1],price_each:parsePrice(opts[sel][1]),senza,aggiungi:[...extras],
+   senza,aggiungi:[...new Map([...document.querySelectorAll('.extracheck')].filter(c=>c.checked).map(c=>c.value).concat(extras,[document.getElementById('extrain').value.trim()]).filter(Boolean).map(x=>[x.toLowerCase(),x])).values()],
    note:document.getElementById('notein').value.trim(),added_at:Date.now()};
   const o=orderData();o.lines.push(line);saveOrder(o);ordineConferma(line);};
  upd();
@@ -213,11 +242,9 @@ function ordine(){
  if(!o.lines.length){
   app.innerHTML=html+`<p class="center text">Nessun ordine per ora.<br>Scorri un menu, tocca il nome e metti in ordine.</p>`+btn('Vai al menu','#c8102e','#/home');return;}
  html+=`<section class="card center"><p class="text"><strong>🗓 Ordine del ${esc(orderDateText(o))}</strong>${orderIsToday(o)?'':'<br><span class="red"><strong>⚠️ Ordine vecchio: controlla la data prima di chiamare.</strong></span>'}</p></section>`;
- let tot=0,totOk=true;
- o.lines.forEach((l,i)=>{if(l.price_each>=0)tot+=l.price_each*(l.qty||1);else totOk=false;
+ o.lines.forEach((l,i)=>{
   html+=`<section class="card">${lineHtml(l)}<button class="btn small rmline" data-i="${i}" style="background:#c8102e">🗑 Togli dall'ordine</button></section>`;});
- if(totOk)html+=`<p class="center totalbig">Totale: ${fmtMoney(tot)}</p>`;
- html+=`<p class="muted">Quando chiami, leggi questa lista: nome, quantità, senza e aggiungi.</p>
+ html+=`<p class="muted">Quando chiami, leggi questa lista: nome, quantità, ingredienti da togliere e ingredienti da aggiungere.</p>
  <a class="btn" style="background:#159947" href="tel:+393761850933">📞 Chiama</a>
  ${btn('Continua a scegliere','#1877f2','#/home')}
  <button class="btn" style="background:#c8102e" id="delorder">🗑 Elimina ordine</button>`;
