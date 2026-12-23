@@ -70,7 +70,7 @@ function photoFor(it){const ph=String(it.photo||'').trim();if(ph)return ph;
  if(it.menu_key==='menu4'&&String(it.name||'').trim().toLowerCase()==='margherita')return'assets/margherita.jpg';
  return'';}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function btn(label,color,href,cls=''){return `<a class="btn ${cls}" style="background:${color}" href="${href}">${label}</a>`}
+function btn(label,color,href,cls=''){const pill=cls.includes('pill');return `<a class="btn ${cls}" style="${pill?`--c:${color}`:`background:${color}`}" href="${href}">${label}</a>`}
 function back(){return btn('← Menu','#c8102e','#/home')}
 async function rpc(fn,body){
  const r=await fetch(SUPA+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:SUPA_KEY,'Content-Type':'application/json'},body:JSON.stringify(body||{})});
@@ -296,16 +296,16 @@ function installBox(){
 function home(){
  const u=unread();
  app.innerHTML=`<h2 class="red">Menu</h2>${installBox()}
- ${btn('1 · Pizze Fritte e Panuozzi','#1593c7','#/menu/menu1')}
- ${btn('2 · Pizze Speciali e Ripiene','#159947','#/menu/menu2')}
- ${btn('3 · Pizze Bianche','#f28c13','#/menu/menu3')}
- ${btn('4 · Pizze Rosse','#c8102e','#/menu/menu4')}
- ${btn('5 · Dolci','#b83a7a','#/menu/dolci')}
- ${btn('6 · Novità','#1877f2','#/novita')}
- ${btn('7 · Colazioni','#8a5a2b','#/colazioni')}
- ${btn('Chi siamo','#7a3e1d','#/chi-siamo')}
- ${btn('Contatti','#5b4636','#/contatti')}
- ${btn('🔔 Notifiche'+(u?`<span class="badge">${u} nuove</span>`:''),'#6d28d9','#/notifiche')}
+ ${btn('1 · Pizze Fritte e Panuozzi','#1593c7','#/menu/menu1','pill')}
+ ${btn('2 · Pizze Speciali e Ripiene','#159947','#/menu/menu2','pill')}
+ ${btn('3 · Pizze Bianche','#f28c13','#/menu/menu3','pill')}
+ ${btn('4 · Pizze Rosse','#c8102e','#/menu/menu4','pill')}
+ ${btn('5 · Dolci','#b83a7a','#/menu/dolci','pill')}
+ ${btn('6 · Novità','#1877f2','#/novita','pill')}
+ ${btn('7 · Colazioni','#8a5a2b','#/colazioni','pill')}
+ ${btn('Chi siamo','#7a3e1d','#/chi-siamo','pill')}
+ ${btn('Contatti','#5b4636','#/contatti','pill')}
+ ${btn('Notifiche'+(u?`<span class="badge">${u} nuove</span>`:''),'#6d28d9','#/notifiche','pill')}
  ${showOwnerButton()?'<button class="btn" style="background:#222" id="ownerbtn">🔒 Area proprietario</button>':''}`;
  const ob=document.getElementById('ownerbtn');if(ob)ob.onclick=ownerGate;
 }

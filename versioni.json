@@ -138,12 +138,12 @@
     },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.20",
-        "versionCode": 21,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.31/DolceTeglia.apk",
-        "sha256": "7c14bfacb7036ee4403d6419a8e26b7fc5311b6f2bbc282b4a88fc68360d89eb",
+        "versionName": "1.21",
+        "versionCode": 22,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.32/DolceTeglia.apk",
+        "sha256": "8aad84ff5580e0d3a9d0cfb2dde7ac11a03bf8a46c9c63552a40620ff8a1bdfa",
         "size": 1094477,
-        "note": "Suono notifica StarTAC con voce dolce «nuova novità da Dolce Teglia»; auto-aggiornamento dalla 1.20."
+        "note": "Tasti Menu a pillola 3D in stile Confirm."
       }
     },
     "checkBudget": {
