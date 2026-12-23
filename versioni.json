@@ -57,18 +57,18 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.69",
-        "versionCode": 77,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.36/EditCircuit.apk",
-        "sha256": "e53435f0d1ae1064b0f9167246836909bd9fed390a71ea8471c7d7f8ea270700",
-        "size": 1026363,
+        "versionName": "2.70",
+        "versionCode": 78,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit.apk",
+        "sha256": "5ea7be56da184802ca9d2dc60e3153adcb141feb1d4ffea9d8b461b8b84d6610",
+        "size": 1034555,
         "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
       },
       "windows": {
-        "version": "2.69.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.36/EditCircuit-Setup.exe",
-        "sha256": "3884fa445b23ae1262cc2524853d77cd7031f1b59374c02f8bd920cf6b68b2b9",
-        "size": 106101729,
+        "version": "2.70.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit-Setup.exe",
+        "sha256": "1bd96785806cfa12745ed83f5b4934c5825e87d5bd72224fe9288248efd19e63",
+        "size": 106103697,
         "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
       }
     },
