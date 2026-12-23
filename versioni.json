@@ -148,12 +148,12 @@
     },
     "checkBudget": {
       "android": {
-        "versionName": "1.5",
-        "versionCode": 6,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.30/CheckBudget.apk",
-        "sha256": "e73345cf406f3c860775a20f37b00bc6ead80144ede74f02b85bc4e1b8a56eff",
-        "size": 213502,
-        "note": "Ultima rata diversa, numero rate uguali, mese scelto dall'utente, poi si ferma."
+        "versionName": "1.6",
+        "versionCode": 7,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.35/CheckBudget.apk",
+        "sha256": "4dda7b566eaa92db9bb82cbd5b1a8dbd051a4f249c0b7734e4753f1251b62f48",
+        "size": 217598,
+        "note": "Tasto grande per virgola ed euro."
       }
     }
   }
