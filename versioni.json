@@ -148,12 +148,12 @@
     },
     "checkBudget": {
       "android": {
-        "versionName": "1.4",
-        "versionCode": 5,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.29/CheckBudget.apk",
-        "sha256": "e7f8648d90ea93dad6f5907dfe21a38f4c40a22e0135ce5d94bd8be230da03d0",
+        "versionName": "1.5",
+        "versionCode": 6,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.30/CheckBudget.apk",
+        "sha256": "e73345cf406f3c860775a20f37b00bc6ead80144ede74f02b85bc4e1b8a56eff",
         "size": 213502,
-        "note": "Senza Attiva avvisi."
+        "note": "Ultima rata diversa, numero rate uguali, mese scelto dall'utente, poi si ferma."
       }
     }
   }
