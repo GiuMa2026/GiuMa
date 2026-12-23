@@ -22,7 +22,7 @@ jobs:
           import json
           with open('versioni.json', encoding='utf-8') as f:
               v = json.load(f)
-          d = v['dolceTeglia']
+          d = v['app']['dolceTeglia']
           assert d['versione'] == '1.20' and d['versionCode'] == 21, d
           d.update(versione='1.21', versionCode=22, note='Tasti Menu a pillola 3D in stile Confirm.', url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.32/DolceTeglia.apk')
           with open('versioni.json', 'w', encoding='utf-8') as f:
