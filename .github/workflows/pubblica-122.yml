@@ -34,7 +34,7 @@ jobs:
               ('<strong>Novit\u00e0 1.21:</strong> tasti Menu a pillola 3D in stile Confirm.', '<strong>Novit\u00e0 1.22:</strong> orari di Natale: 24 dicembre 12-17, 25 chiuso, 26 18:30-22, e notifica.'),
           ])
           single = pathlib.Path('dolce-teglia/index.html').read_text(encoding='utf-8')
-          assert '<a class="btn ghost" href="app/">Apri su iPhone (web)</a>' in single
+          assert '<a class="btn" href="app/">Apri su iPhone (web)</a>' in single
           vp = pathlib.Path('versioni.json')
           data = json.loads(vp.read_text(encoding='utf-8'))
           before = copy.deepcopy(data)
