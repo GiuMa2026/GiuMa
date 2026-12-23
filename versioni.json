@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.68",
-        "versionCode": 76,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.34/EditCircuit.apk",
-        "sha256": "32b2f8a9bb29b9d72d4bdc66dfd292c101cd0e84953b37b61d6ad55287a122c1",
-        "size": 1022267,
-        "note": "Relè a tempo Hella con terminali 15, 31, 30, 87 e 87a, ritardo regolabile."
+        "versionName": "2.69",
+        "versionCode": 77,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.36/EditCircuit.apk",
+        "sha256": "e53435f0d1ae1064b0f9167246836909bd9fed390a71ea8471c7d7f8ea270700",
+        "size": 1026363,
+        "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
       },
       "windows": {
-        "version": "2.68.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.34/EditCircuit-Setup.exe",
-        "sha256": "e11ccaa94a3334c99c4e281606f88e0465d30088bdc4ec4619386ec3f62e1992",
-        "size": 106111779,
-        "note": "Relè a tempo Hella con terminali 15, 31, 30, 87 e 87a, ritardo regolabile."
+        "version": "2.69.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.36/EditCircuit-Setup.exe",
+        "sha256": "3884fa445b23ae1262cc2524853d77cd7031f1b59374c02f8bd920cf6b68b2b9",
+        "size": 106101729,
+        "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
       }
     },
     "sizeLine": {
