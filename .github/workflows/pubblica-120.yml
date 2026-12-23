@@ -1,0 +1,64 @@
+name: Pubblica Dolce Teglia 1.20
+on:
+  push:
+    paths:
+      - '.github/workflows/pubblica-120.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai web e aggiorna Dolce Teglia 1.20
+        run: |
+          python3 - <<'PY'
+          import copy, json, os, pathlib, shutil, zipfile
+          app = pathlib.Path('dolce-teglia/app')
+          if app.exists(): shutil.rmtree(app)
+          app.mkdir(parents=True)
+          with zipfile.ZipFile('web-ios.zip') as z:
+              print(z.namelist())
+              z.extractall(app)
+          if not (app / 'index.html').exists():
+              subs = [p for p in app.iterdir() if p.is_dir() and (p / 'index.html').exists()]
+              assert len(subs) == 1, subs
+              for p in list(subs[0].iterdir()): shutil.move(str(p), str(app / p.name))
+              subs[0].rmdir()
+          assert (app / 'index.html').exists()
+          print(sorted(str(p) for p in app.rglob('*') if p.is_file()))
+          vp = pathlib.Path('versioni.json')
+          d = json.loads(vp.read_text(encoding='utf-8'))
+          others = {k: copy.deepcopy(v) for k, v in d.items() if k != 'dolceTeglia'}
+          d['dolceTeglia'].update({
+              'versionName': '1.20', 'versionCode': 21,
+              'apkUrl': 'https://github.com/GiuMa2026/GiuMa/releases/download/v2.31/DolceTeglia.apk',
+              'sizeBytes': 1094477,
+              'sha256': '7c14bfacb7036ee4403d6419a8e26b7fc5311b6f2bbc282b4a88fc68360d89eb',
+              'note': 'Suono notifica StarTAC con voce dolce \u00abnuova novit\u00e0 da Dolce Teglia\u00bb; auto-aggiornamento dalla 1.20.'})
+          assert {k: v for k, v in d.items() if k != 'dolceTeglia'} == others
+          vp.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          def rep(path, pairs):
+              p = pathlib.Path(path); s = p.read_text(encoding='utf-8')
+              for old, new in pairs:
+                  assert s.count(old) == 1, (path, old, s.count(old))
+                  s = s.replace(old, new)
+              assert 'Apri su iPhone (web)' in s, path
+              p.write_text(s, encoding='utf-8')
+          rep('index.html', [
+              ('releases/download/v2.27/DolceTeglia.apk', 'releases/download/v2.31/DolceTeglia.apk'),
+              ('Versione 1.19 \u00b7 Area proprietario', 'Versione 1.20 \u00b7 Area proprietario')])
+          rep('dolce-teglia/index.html', [
+              ('releases/download/v2.27/DolceTeglia.apk', 'releases/download/v2.31/DolceTeglia.apk'),
+              ('Versione 1.19 \u00b7 Android', 'Versione 1.20 \u00b7 Android'),
+              ('<p><strong>Area proprietario:</strong>', '<p><strong>Novit\u00e0 1.20:</strong> suono notifica StarTAC con voce dolce \u00abnuova novit\u00e0 da Dolce Teglia\u00bb; auto-aggiornamento dalla 1.20.</p>\n      <p><strong>Area proprietario:</strong>')])
+          os.remove('web-ios.zip')
+          os.remove('.github/workflows/pubblica-120.yml')
+          PY
+          git config user.name 'GiuMa2026'
+          git config user.email 'GiuMa2026@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Dolce Teglia 1.20 (v2.31) + web app'
+          git push
