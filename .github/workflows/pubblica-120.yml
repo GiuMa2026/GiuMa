@@ -30,14 +30,18 @@ jobs:
           print(sorted(str(p) for p in app.rglob('*') if p.is_file()))
           vp = pathlib.Path('versioni.json')
           d = json.loads(vp.read_text(encoding='utf-8'))
-          others = {k: copy.deepcopy(v) for k, v in d.items() if k != 'dolceTeglia'}
-          d['dolceTeglia'].update({
+          before = copy.deepcopy(d)
+          blk = d['apps']['dolceTeglia']['android']
+          print('prima', blk)
+          blk.update({
               'versionName': '1.20', 'versionCode': 21,
-              'apkUrl': 'https://github.com/GiuMa2026/GiuMa/releases/download/v2.31/DolceTeglia.apk',
-              'sizeBytes': 1094477,
+              'url': 'https://github.com/GiuMa2026/GiuMa/releases/download/v2.31/DolceTeglia.apk',
               'sha256': '7c14bfacb7036ee4403d6419a8e26b7fc5311b6f2bbc282b4a88fc68360d89eb',
+              'size': 1094477,
               'note': 'Suono notifica StarTAC con voce dolce \u00abnuova novit\u00e0 da Dolce Teglia\u00bb; auto-aggiornamento dalla 1.20.'})
-          assert {k: v for k, v in d.items() if k != 'dolceTeglia'} == others
+          for k, v in before['apps'].items():
+              if k != 'dolceTeglia': assert d['apps'][k] == v, k
+          assert {k: v for k, v in d.items() if k != 'apps'} == {k: v for k, v in before.items() if k != 'apps'}
           vp.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           def rep(path, pairs):
               p = pathlib.Path(path); s = p.read_text(encoding='utf-8')
