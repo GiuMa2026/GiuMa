@@ -57,19 +57,19 @@
     },
     "editCircuit": {
       "android": {
-        "versionName": "2.67",
-        "versionCode": 75,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.15/EditCircuit.apk",
-        "sha256": "3b2033dd1d7b554adad91f711a582d7acbc7c4eb0fbf6fa749e2a12716313da6",
-        "size": 1014075,
-        "note": "Quadrati per relè, sensore, intermittenza ed elettrovalvola; altri simboli senza quadrati, connessioni invariate."
+        "versionName": "2.68",
+        "versionCode": 76,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.34/EditCircuit.apk",
+        "sha256": "32b2f8a9bb29b9d72d4bdc66dfd292c101cd0e84953b37b61d6ad55287a122c1",
+        "size": 1022267,
+        "note": "Relè a tempo Hella con terminali 15, 31, 30, 87 e 87a, ritardo regolabile."
       },
       "windows": {
-        "version": "2.67.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.15/EditCircuit-Setup.exe",
-        "sha256": "dd4a293fbf24b06a95442c830a913b5d08c50232bb6961e42739556be3865f47",
-        "size": 106088420,
-        "note": "Quadrati per relè, sensore, intermittenza ed elettrovalvola; altri simboli senza quadrati, connessioni invariate."
+        "version": "2.68.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.34/EditCircuit-Setup.exe",
+        "sha256": "e11ccaa94a3334c99c4e281606f88e0465d30088bdc4ec4619386ec3f62e1992",
+        "size": 106111779,
+        "note": "Relè a tempo Hella con terminali 15, 31, 30, 87 e 87a, ritardo regolabile."
       }
     },
     "sizeLine": {
