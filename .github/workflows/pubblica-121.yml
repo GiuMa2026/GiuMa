@@ -22,9 +22,9 @@ jobs:
           import json
           with open('versioni.json', encoding='utf-8') as f:
               v = json.load(f)
-          d = v['app']['dolceTeglia']
-          assert d['versione'] == '1.20' and d['versionCode'] == 21, d
-          d.update(versione='1.21', versionCode=22, note='Tasti Menu a pillola 3D in stile Confirm.', url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.32/DolceTeglia.apk')
+          d = v['apps']['dolceTeglia']['android']
+          assert d['versionName'] == '1.20' and d['versionCode'] == 21, d
+          d.update(versionName='1.21', versionCode=22, note='Tasti Menu a pillola 3D in stile Confirm.', url='https://github.com/GiuMa2026/GiuMa/releases/download/v2.32/DolceTeglia.apk', sha256='8aad84ff5580e0d3a9d0cfb2dde7ac11a03bf8a46c9c63552a40620ff8a1bdfa', size=1094477)
           with open('versioni.json', 'w', encoding='utf-8') as f:
               json.dump(v, f, ensure_ascii=False, indent=2)
               f.write('\n')
