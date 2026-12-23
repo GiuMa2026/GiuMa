@@ -38,12 +38,12 @@ jobs:
           vp = pathlib.Path('versioni.json')
           data = json.loads(vp.read_text(encoding='utf-8'))
           before = copy.deepcopy(data)
-          d = data['dolceTeglia']
-          assert d['versione'] == '1.21' and d['versionCode'] == 22, d
-          d.update({'versione': '1.22', 'versionCode': 23, 'url': new_url, 'sha256': 'ac00a6cdaa600c6e4b29ff71e094a6a63ebc8548b4ed7894644a4d7bcb909ca2', 'dimensione': 1098573, 'note': nota})
-          for k in data:
+          d = data['apps']['dolceTeglia']['android']
+          assert d['versionName'] == '1.21' and d['versionCode'] == 22, d
+          d.update({'versionName': '1.22', 'versionCode': 23, 'url': new_url, 'sha256': 'ac00a6cdaa600c6e4b29ff71e094a6a63ebc8548b4ed7894644a4d7bcb909ca2', 'size': 1098573, 'note': nota})
+          for k in data['apps']:
               if k != 'dolceTeglia':
-                  assert data[k] == before[k], k
+                  assert data['apps'][k] == before['apps'][k], k
           vp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           zpath = pathlib.Path('dolce-teglia/web-ios.zip')
           assert zpath.stat().st_size == 1114882, zpath.stat().st_size
