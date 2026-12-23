@@ -148,12 +148,12 @@
     },
     "checkBudget": {
       "android": {
-        "versionName": "1.6",
-        "versionCode": 7,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.35/CheckBudget.apk",
-        "sha256": "4dda7b566eaa92db9bb82cbd5b1a8dbd051a4f249c0b7734e4753f1251b62f48",
+        "versionName": "1.7",
+        "versionCode": 8,
+        "url":  "https://github.com/GiuMa2026/GiuMa/releases/download/v2.37/CheckBudget.apk",
+        "sha256": "47c201ebe4edd414402d5be869695184cf0bc503704e97de0aeaf5d3474920f3",
         "size": 217598,
-        "note": "Tasto grande per virgola ed euro."
+        "note": "Il mese della rata diversa lo scegli tu e resta quello scelto."
       }
     }
   }
