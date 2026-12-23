@@ -1,5 +1,5 @@
-const CACHE='dolce-teglia-web-v14';
-const ASSETS=['./','index.html','app.css','app.js','data.js','manifest.webmanifest','assets/logo.jpg','assets/manifesto.jpg','assets/creme.jpg','assets/margherita.jpg','assets/icon-192.png','assets/icon-512.png','assets/apple-touch-icon.png'];
+const CACHE='dolce-teglia-web-v15';
+const ASSETS=['./','index.html','app.css','app.js','data.js','manifest.webmanifest','assets/logo.jpg','assets/manifesto.jpg','assets/creme.jpg','assets/margherita.jpg','assets/icon-192.png','assets/icon-512.png','assets/apple-touch-icon.png','assets/notifica-nuova-novita.mp3'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
@@ -20,7 +20,10 @@ self.addEventListener('notificationclick',e=>{
  }));
 });
 /* Pronto per Web Push futuro: richiede server VAPID + iscrizioni salvate.
-   Senza quel server iOS non consegna avvisi ad app chiusa. */
+   Senza quel server iOS non consegna avvisi ad app chiusa, e il
+   suono con la voce non puo' partire ad app chiusa: suona solo ad
+   app aperta (vedi app.js). Con un push futuro iOS userebbe il
+   suono di sistema, non questo file. */
 self.addEventListener('push',e=>{
  let d={title:'Dolce Teglia ha inserito una nuova novità',body:'Tocca per vederla nell’app.',url:'./#/notifiche'};
  try{Object.assign(d,e.data?e.data.json():{})}catch(_){}

@@ -7,6 +7,7 @@ Anteprima pronta da pubblicare, non ancora online.
 - Menu centrale letto da Supabase `dolce_menu_list`; se centrale vuoto/offline usa menu originale e cache.
 - Novità centrali da `dolce_news_list`, uguali ad Android: foto, video/link, testo.
 - Centro **Notifiche** dentro l'app: storico locale ultime 100, NUOVA, data/ora, Vedi foto/video, Vedi in Novità, Cancella una/tutte. Cancellate non ricompaiono.
+- Suono avviso approvato da Maurizio (23 dicembre 2026): squillo StarTAC suo + voce femminile dolce «nuova novità da Dolce Teglia» (`assets/notifica-nuova-novita.mp3`, identico all'anteprima approvata). Suona una volta sola ad app aperta quando arriva una novità/foto/video/menu aggiornato, dopo il primo tocco nell'app (regola iOS); notifica di sistema muta per non sovrapporre due suoni. Ad app chiusa non suona senza push server.
 - Scritte avviso chiare: «Dolce Teglia ha inserito una nuova foto / un nuovo video / una nuova novità», «Dolce Teglia ha aggiornato il menu».
 - Contatti esatti, Chiama e Indicazioni stradali.
 - Installabile su iPhone: Safari → Condividi → Aggiungi alla schermata Home; icona logo, apertura a tutto schermo, cache offline menu/Chi siamo/Contatti/storico.

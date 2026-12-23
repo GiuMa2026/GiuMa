@@ -211,14 +211,49 @@ function notificationTitle(item){
 }
 function history(){return load('notifications_history',[])}
 function unread(){return history().filter(x=>!x.read).length}
+/* Suono approvato da Maurizio: squillo StarTAC + voce femminile
+   dolce «nuova novità da Dolce Teglia» (file identico all'anteprima).
+   Su iPhone web puo' suonare solo ad app aperta: senza push server
+   niente avviso (e niente suono) ad app chiusa. iOS chiede anche un
+   primo tocco nell'app prima di far partire l'audio: il suono viene
+   sbloccato al primo tocco e, se la novita' arriva prima, parte a
+   quel tocco (entro 10 minuti). Una volta sola anche se arrivano
+   piu' novita' insieme. */
+let notifAudio=null,notifAudioUnlocked=false,pendingNotifSoundAt=0;
+function getNotifAudio(){if(!notifAudio){notifAudio=new Audio('assets/notifica-nuova-novita.mp3');notifAudio.preload='auto';}return notifAudio;}
+function playNotifSound(){
+ const a=getNotifAudio();
+ try{a.currentTime=0;}catch(e){}
+ const pr=a.play();
+ if(pr&&pr.catch)pr.catch(()=>{pendingNotifSoundAt=Date.now();});
+}
+document.addEventListener('pointerdown',()=>{
+ if(pendingNotifSoundAt&&Date.now()-pendingNotifSoundAt<10*60*1000){
+  pendingNotifSoundAt=0;notifAudioUnlocked=true;playNotifSound();return;}
+ if(notifAudioUnlocked)return;
+ const a=getNotifAudio();a.muted=true;
+ const pr=a.play();
+ if(pr&&pr.then)pr.then(()=>{a.pause();try{a.currentTime=0;}catch(e){}a.muted=false;notifAudioUnlocked=true;}).catch(()=>{a.muted=false;});
+ else{a.muted=false;notifAudioUnlocked=true;}
+},{passive:true});
 async function showLocalNotification(item){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
  try{
   const reg=await navigator.serviceWorker.ready;
-  await reg.showNotification(notificationTitle(item),{body:(item.title||'Tocca per vederla nell’app.'),icon:'assets/icon-192.png',badge:'assets/icon-192.png',tag:'dolce-'+item.id,data:{url:'./#/notifiche'}});
+  // silent: il suono lo fa playNotifSound, una volta sola, senza
+  // sovrapporre il suono di sistema dell'iPhone.
+  await reg.showNotification(notificationTitle(item),{body:(item.title||'Tocca per vederla nell’app.'),icon:'assets/icon-192.png',badge:'assets/icon-192.png',tag:'dolce-'+item.id,silent:true,data:{url:'./#/notifiche'}});
  }catch(e){}
 }
-async function refreshNews(notify=true){
+let newsRefreshPromise=null;
+function refreshNews(notify=true){
+ // Controlli insieme (apertura, ritorno in primo piano, timer):
+ // uno solo alla volta, niente notifiche o suoni doppi.
+ if(newsRefreshPromise)return newsRefreshPromise;
+ newsRefreshPromise=refreshNewsInner(notify).finally(()=>{newsRefreshPromise=null;});
+ return newsRefreshPromise;
+}
+async function refreshNewsInner(notify=true){
  const a=await rpc('dolce_news_list',{p_limit:30});
  newsData=Array.isArray(a)?a:[];save('news_cache',newsData);
  const seen=new Set(load('news_seen',[]));
@@ -240,7 +275,7 @@ async function refreshNews(notify=true){
  }
  for(const x of old.values())if(!merged.some(y=>y.id===x.id)&&!deleted.has(x.id))merged.push(x);
  save('notifications_history',merged.slice(0,100));
- if(notify)for(const item of [...fresh].reverse())await showLocalNotification(item);
+ if(notify&&fresh.length){playNotifSound();for(const item of [...fresh].reverse())await showLocalNotification(item);}
  return newsData;
 }
 async function refreshMenu(){
@@ -411,7 +446,7 @@ function fmtDate(item){
 }
 function permissionBox(){
  if(!('Notification'in window))return`<section class="install">Questo browser non mostra avvisi. Le notifiche restano comunque salvate qui dentro quando apri l’app.</section>`;
- if(Notification.permission==='granted')return`<section class="install"><strong>Avvisi attivi.</strong> Quando apri Dolce Teglia e c’è una nuova foto, video, novità o menu, l’iPhone può mostrarti l’avviso. Qui sotto ritrovi tutto in seguito.</section>`;
+ if(Notification.permission==='granted')return`<section class="install"><strong>Avvisi attivi.</strong> Quando apri Dolce Teglia e c’è una nuova foto, video, novità o menu, l’iPhone può mostrarti l’avviso e suona «nuova novità da Dolce Teglia» (dopo il primo tocco nell’app). Ad app chiusa l’avviso non arriva. Qui sotto ritrovi tutto in seguito.</section>`;
  if(Notification.permission==='denied')return`<section class="install"><strong>Avvisi bloccati nelle impostazioni iPhone.</strong> Puoi riattivarli da Impostazioni → Notifiche → Dolce Teglia. Qui sotto ritrovi comunque le novità quando apri l’app.</section>`;
  return`<button class="btn" style="background:#6d28d9" id="allow">🔔 Attiva avvisi</button><p class="muted center">Su iPhone prima aggiungi Dolce Teglia alla schermata Home e aprila dalla sua icona.</p>`;
 }
