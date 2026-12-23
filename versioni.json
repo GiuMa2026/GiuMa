@@ -138,12 +138,12 @@
     },
     "dolceTeglia": {
       "android": {
-        "versionName": "1.21",
-        "versionCode": 22,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.32/DolceTeglia.apk",
-        "sha256": "8aad84ff5580e0d3a9d0cfb2dde7ac11a03bf8a46c9c63552a40620ff8a1bdfa",
-        "size": 1094477,
-        "note": "Tasti Menu a pillola 3D in stile Confirm."
+        "versionName": "1.22",
+        "versionCode": 23,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.33/DolceTeglia.apk",
+        "sha256": "ac00a6cdaa600c6e4b29ff71e094a6a63ebc8548b4ed7894644a4d7bcb909ca2",
+        "size": 1098573,
+        "note": "Orari di Natale: 24 dicembre 12-17, 25 chiuso, 26 18:30-22, e notifica."
       }
     },
     "checkBudget": {

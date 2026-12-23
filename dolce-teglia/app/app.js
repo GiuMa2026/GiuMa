@@ -21,7 +21,11 @@ const ORARI_DEFAULT=[
  {day:'Domenica',hours:'18:30-22:00'},
  {day:'Tutte le domeniche · Colazioni',hours:'08:00-12:00'}];
 let hoursData=load('hours_central',[]);
-function hoursRows(){return Array.isArray(hoursData)&&hoursData.length?hoursData:ORARI_DEFAULT}
+function christmasActive(){const d=new Date();return d.getFullYear()===2026&&d.getMonth()===11&&d.getDate()<=26}
+function hoursRows(){const base=Array.isArray(hoursData)&&hoursData.length?hoursData:ORARI_DEFAULT;
+ if(!christmasActive())return base;
+ const sp=[{day:'🎄 Giovedì 24 dicembre',hours:'12:00-17:00'},{day:'🎄 Venerdì 25 dicembre',hours:'CHIUSO'},{day:'🎄 Sabato 26 dicembre',hours:'18:30-22:00'}];
+ return[...sp,...base.filter(r=>!['giovedì','venerdì','sabato'].includes(String(r.day||'').toLowerCase()))]}
 function todayName(){return['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'][new Date().getDay()]}
 function hoursHtml(){const today=todayName();
  return`<section class="card"><h3 class="hourstitle">🕐 Orari di apertura</h3>`+
@@ -253,8 +257,10 @@ function refreshNews(notify=true){
  newsRefreshPromise=refreshNewsInner(notify).finally(()=>{newsRefreshPromise=null;});
  return newsRefreshPromise;
 }
+const CHRISTMAS_ITEM={id:'orari-natale-2026',title:'Orari di Natale',body:'Orari di Natale Dolce Teglia: 24 dicembre 12:00-17:00, 25 dicembre chiuso, 26 dicembre 18:30-22:00.',image_url:'',link_url:''};
 async function refreshNewsInner(notify=true){
- const a=await rpc('dolce_news_list',{p_limit:30});
+ let a=[];try{a=await rpc('dolce_news_list',{p_limit:30});}catch(e){if(!christmasActive())throw e;}
+ if(christmasActive()&&Array.isArray(a))a=[CHRISTMAS_ITEM,...a.filter(x=>x.id!==CHRISTMAS_ITEM.id)];
  newsData=Array.isArray(a)?a:[];save('news_cache',newsData);
  const seen=new Set(load('news_seen',[]));
  const first=!localStorage.getItem('dolce_news_baseline');
@@ -263,7 +269,7 @@ async function refreshNewsInner(notify=true){
  const fresh=[];
  for(const item of newsData){
   if(!item.id)continue;
-  if(!seen.has(item.id)){seen.add(item.id);if(!first)fresh.push(item);}
+  if(!seen.has(item.id)){seen.add(item.id);if(!first||item.id==='orari-natale-2026')fresh.push(item);}
  }
  save('news_seen',[...seen].slice(-200));localStorage.setItem('dolce_news_baseline','1');
  const freshIds=new Set(fresh.map(x=>x.id));
