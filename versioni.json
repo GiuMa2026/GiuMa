@@ -1,177 +1,177 @@
 {
- "version": 1,
- "apps": {
-  "samar": {
-   "android": {
-    "versionName": "1.21",
-    "versionCode": 22,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar.apk",
-    "sha256": "7602c09d5fa6cde8467f1b5aee2b8c5f4c017fafe77735891132771f16cd6779",
-    "size": 123569,
-    "note": "Nuova icona By Giuma."
-   },
-   "windows": {
-    "version": "1.5.1",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar-Setup.exe",
-    "sha256": "0976e737f2de3974f98f3ba1234ab50540628e5b1c8f60992931b3d8444c4424",
-    "size": 105014577,
-    "note": "Nuova icona By Giuma."
-   }
-  },
-  "samarPro": {
-   "android": {
-    "versionName": "1.8",
-    "versionCode": 9,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro.apk",
-    "sha256": "b7389fea472a457ba7f247b1ffbbf6c10c7c30277a6e5823a0cf8dc0d6698db2",
-    "size": 418735,
-    "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
-   },
-   "windows": {
-    "version": "1.5.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro-Setup.exe",
-    "sha256": "456c10148e772029e1108b21abc7916c85c87de9cf64c1c6da45ec5207c73631",
-    "size": 105578176,
-    "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
-   }
-  },
-  "lucyPdf": {
-   "android": {
-    "versionName": "1.2",
-    "versionCode": 3,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/LucyPdf.apk",
-    "sha256": "05d0b0dfbee106d50c8c97b369e1f911365d7652786f0775ae6837a60d4d6797",
-    "size": 45736,
-    "note": "Controllo aggiornamenti a ogni apertura."
-   }
-  },
-  "itpmsEdit": {
-   "android": {
-    "versionName": "1.6",
-    "versionCode": 7,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
-    "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
-    "size": 53928,
-    "note": "Controllo aggiornamenti a ogni apertura."
-   }
-  },
-  "editCircuit": {
-   "android": {
-    "versionName": "2.70",
-    "versionCode": 78,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit.apk",
-    "sha256": "5ea7be56da184802ca9d2dc60e3153adcb141feb1d4ffea9d8b461b8b84d6610",
-    "size": 1034555,
-    "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
-   },
-   "windows": {
-    "version": "2.70.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit-Setup.exe",
-    "sha256": "1bd96785806cfa12745ed83f5b4934c5825e87d5bd72224fe9288248efd19e63",
-    "size": 106103697,
-    "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
-   }
-  },
-  "sizeLine": {
-   "android": {
-    "versionName": "1.8",
-    "versionCode": 9,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
-    "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
-    "size": 33448,
-    "note": "Caduta regolabile."
-   }
-  },
-  "badaComeParli": {
-   "android": {
-    "versionName": "3.15",
-    "versionCode": 33,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.45/BadaComeParli.apk",
-    "sha256": "cdac2118a88bbdbbc2d133f72042998469be09638cdfddfe0e0d0463d55a7946",
-    "size": 70311953,
-    "note": "Voce gia' esistente: scegli Uomo/Donna/Bambino/Bambina e tocca Salva voce, compare anche in Voci salvate senza registrare di nuovo."
-   }
-  },
-  "pneusEdit": {
-   "android": {
-    "versionName": "7.11",
-    "versionCode": 35,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.98/PneusEdit.apk",
-    "sha256": "670f8bf48adf96ae4da66bdd105e249cb217926f8e0da77e87629258c46e8424",
-    "size": 992626,
-    "note": "Aggiornamento Pneus Edit Android 7.11."
-   },
-   "windows": {
-    "version": "7.11.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.98/PneusEdit-Setup.exe",
-    "sha256": "4120d085a951e84d916d538d39f92063fa3e80367c41789a1e064b74da5ce64e",
-    "size": 105779584,
-    "note": "Aggiornamento Pneus Edit Windows 7.11.0."
-   }
-  },
-  "paramTrailer": {
-   "android": {
-    "versionName": "1.11",
-    "versionCode": 12,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.97/ParamTrailer.apk",
-    "sha256": "861d6c24be34e0bfe982419276c0f25a5ab20869e1ba2cfeaadd1920fc8d871b",
-    "size": 550890,
-    "note": "Aggiornamento ParamTrailer Android 1.11."
-   }
-  },
-  "paramTrailerPro": {
-   "android": {
-    "versionName": "1.2",
-    "versionCode": 3,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.08/ParamTrailerPro.apk",
-    "sha256": "4ec9458a80225d9982e8d5f0282065a1a7440d60ae17c61da171f3a74a2261dd",
-    "size": 727176,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.2."
-   },
-   "windows": {
-    "version": "1.2.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.08/ParamTrailerPro-Setup.exe",
-    "sha256": "41d8ade0f2ba88247e1aaf714da0871d0d236953ee428088b65489608e25104e",
-    "size": 108857309,
-    "note": "Aggiornamento ParamTrailer Pro Windows 1.2.0."
-   }
-  },
-  "dolceTeglia": {
-   "android": {
-    "versionName": "1.22",
-    "versionCode": 23,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.33/DolceTeglia.apk",
-    "sha256": "ac00a6cdaa600c6e4b29ff71e094a6a63ebc8548b4ed7894644a4d7bcb909ca2",
-    "size": 1098573,
-    "note": "Orari di Natale: 24 dicembre 12-17, 25 chiuso, 26 18:30-22, e notifica."
-   }
-  },
-  "checkBudget": {
-   "android": {
-    "versionName": "1.9",
-    "versionCode": 10,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.43/CheckBudget.apk",
-    "sha256": "fb77a3a2849566791365c90860529e546b2c3b17bfe3eeaebda2afb94b156811",
-    "size": 217598,
-    "note": "Spese mensili tipo mutuo: cifra costante per sempre e rata maggiore annuale fissa nel mese scelto finché elimini tu la spesa. Saldo 31 dicembre trasportato al 1 gennaio senza azzerare."
-   }
-  },
-  "timeSend": {
-   "android": {
-    "versionName": "1.2",
-    "versionCode": 3,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.41/TimeSend.apk",
-    "sha256": "f792e8abc34c5443f0006a5a0111b0568813f60f761eb5fb433bd77527323606",
-    "size": 604377,
-    "note": "TimeSend 1.2 ufficio crea commessa."
-   },
-   "windows": {
-    "version": "1.2.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.41/TimeSend-Setup.exe",
-    "sha256": "33ab11eea7621f00843d9eee533a6053eca28ba79e9b740c17553c6643bb000b",
-    "size": 110042799,
-    "note": "TimeSend 1.2.0 ufficio crea commessa."
-   }
+  "version": 1,
+  "apps": {
+    "samar": {
+      "android": {
+        "versionName": "1.21",
+        "versionCode": 22,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar.apk",
+        "sha256": "7602c09d5fa6cde8467f1b5aee2b8c5f4c017fafe77735891132771f16cd6779",
+        "size": 123569,
+        "note": "Nuova icona By Giuma."
+      },
+      "windows": {
+        "version": "1.5.1",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.41/Samar-Setup.exe",
+        "sha256": "0976e737f2de3974f98f3ba1234ab50540628e5b1c8f60992931b3d8444c4424",
+        "size": 105014577,
+        "note": "Nuova icona By Giuma."
+      }
+    },
+    "samarPro": {
+      "android": {
+        "versionName": "1.8",
+        "versionCode": 9,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro.apk",
+        "sha256": "b7389fea472a457ba7f247b1ffbbf6c10c7c30277a6e5823a0cf8dc0d6698db2",
+        "size": 418735,
+        "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
+      },
+      "windows": {
+        "version": "1.5.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro-Setup.exe",
+        "sha256": "456c10148e772029e1108b21abc7916c85c87de9cf64c1c6da45ec5207c73631",
+        "size": 105578176,
+        "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
+      }
+    },
+    "lucyPdf": {
+      "android": {
+        "versionName": "1.2",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/LucyPdf.apk",
+        "sha256": "05d0b0dfbee106d50c8c97b369e1f911365d7652786f0775ae6837a60d4d6797",
+        "size": 45736,
+        "note": "Controllo aggiornamenti a ogni apertura."
+      }
+    },
+    "itpmsEdit": {
+      "android": {
+        "versionName": "1.6",
+        "versionCode": 7,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
+        "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
+        "size": 53928,
+        "note": "Controllo aggiornamenti a ogni apertura."
+      }
+    },
+    "editCircuit": {
+      "android": {
+        "versionName": "2.70",
+        "versionCode": 78,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit.apk",
+        "sha256": "5ea7be56da184802ca9d2dc60e3153adcb141feb1d4ffea9d8b461b8b84d6610",
+        "size": 1034555,
+        "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
+      },
+      "windows": {
+        "version": "2.70.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit-Setup.exe",
+        "sha256": "1bd96785806cfa12745ed83f5b4934c5825e87d5bd72224fe9288248efd19e63",
+        "size": 106103697,
+        "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
+      }
+    },
+    "sizeLine": {
+      "android": {
+        "versionName": "1.8",
+        "versionCode": 9,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
+        "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
+        "size": 33448,
+        "note": "Caduta regolabile."
+      }
+    },
+    "badaComeParli": {
+      "android": {
+        "versionName": "3.15",
+        "versionCode": 33,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.45/BadaComeParli.apk",
+        "sha256": "cdac2118a88bbdbbc2d133f72042998469be09638cdfddfe0e0d0463d55a7946",
+        "size": 70311953,
+        "note": "Voce gia' esistente: scegli Uomo/Donna/Bambino/Bambina e tocca Salva voce, compare anche in Voci salvate senza registrare di nuovo."
+      }
+    },
+    "pneusEdit": {
+      "android": {
+        "versionName": "7.11",
+        "versionCode": 35,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.98/PneusEdit.apk",
+        "sha256": "670f8bf48adf96ae4da66bdd105e249cb217926f8e0da77e87629258c46e8424",
+        "size": 992626,
+        "note": "Aggiornamento Pneus Edit Android 7.11."
+      },
+      "windows": {
+        "version": "7.11.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.98/PneusEdit-Setup.exe",
+        "sha256": "4120d085a951e84d916d538d39f92063fa3e80367c41789a1e064b74da5ce64e",
+        "size": 105779584,
+        "note": "Aggiornamento Pneus Edit Windows 7.11.0."
+      }
+    },
+    "paramTrailer": {
+      "android": {
+        "versionName": "1.11",
+        "versionCode": 12,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.97/ParamTrailer.apk",
+        "sha256": "861d6c24be34e0bfe982419276c0f25a5ab20869e1ba2cfeaadd1920fc8d871b",
+        "size": 550890,
+        "note": "Aggiornamento ParamTrailer Android 1.11."
+      }
+    },
+    "paramTrailerPro": {
+      "android": {
+        "versionName": "1.2",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.08/ParamTrailerPro.apk",
+        "sha256": "4ec9458a80225d9982e8d5f0282065a1a7440d60ae17c61da171f3a74a2261dd",
+        "size": 727176,
+        "note": "Aggiornamento ParamTrailer Pro Android 1.2."
+      },
+      "windows": {
+        "version": "1.2.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.08/ParamTrailerPro-Setup.exe",
+        "sha256": "41d8ade0f2ba88247e1aaf714da0871d0d236953ee428088b65489608e25104e",
+        "size": 108857309,
+        "note": "Aggiornamento ParamTrailer Pro Windows 1.2.0."
+      }
+    },
+    "dolceTeglia": {
+      "android": {
+        "versionName": "1.22",
+        "versionCode": 23,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.33/DolceTeglia.apk",
+        "sha256": "ac00a6cdaa600c6e4b29ff71e094a6a63ebc8548b4ed7894644a4d7bcb909ca2",
+        "size": 1098573,
+        "note": "Orari di Natale: 24 dicembre 12-17, 25 chiuso, 26 18:30-22, e notifica."
+      }
+    },
+    "checkBudget": {
+      "android": {
+        "versionName": "1.9",
+        "versionCode": 10,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.43/CheckBudget.apk",
+        "sha256": "fb77a3a2849566791365c90860529e546b2c3b17bfe3eeaebda2afb94b156811",
+        "size": 217598,
+        "note": "Spese mensili tipo mutuo: cifra costante per sempre e rata maggiore annuale fissa nel mese scelto finché elimini tu la spesa. Saldo 31 dicembre trasportato al 1 gennaio senza azzerare."
+      }
+    },
+    "timeSend": {
+      "android": {
+        "versionName": "1.3",
+        "versionCode": 4,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.46/TimeSend.apk",
+        "sha256": "cdfd7c290d5be6e51875e735c235455917158f93e4f3a84e4cc1b221dda19469",
+        "size": 608473,
+        "note": "TimeSend 1.3 ufficio genera PDF ed Excel commessa chiusa."
+      },
+      "windows": {
+        "version": "1.3.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.46/TimeSend-Setup.exe",
+        "sha256": "099cd5ad4e952e08931384ba76f5b5ed9a386cd8cd3b5ce6bb9f9ef68cfca8fb",
+        "size": 110045969,
+        "note": "TimeSend 1.3 ufficio genera PDF ed Excel commessa chiusa."
+      }
+    }
   }
- }
 }
