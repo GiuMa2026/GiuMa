@@ -158,19 +158,19 @@
     },
     "timeSend": {
       "android": {
-        "versionName": "1.3",
-        "versionCode": 4,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.46/TimeSend.apk",
-        "sha256": "cdfd7c290d5be6e51875e735c235455917158f93e4f3a84e4cc1b221dda19469",
-        "size": 608473,
-        "note": "TimeSend 1.3 ufficio genera PDF ed Excel commessa chiusa."
+        "versionName": "1.4",
+        "versionCode": 5,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.47/TimeSend.apk",
+        "sha256": "631eeb4dc562fafe170f8156be8e5bfe19302c2fa0bfbbe69428fad32b5adb27",
+        "size": 534745,
+        "note": "TimeSend 1.4 operatore fino a 3 mansioni, icona piena nuova."
       },
       "windows": {
-        "version": "1.3.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.46/TimeSend-Setup.exe",
-        "sha256": "724c1fc085a7dda03914e2de390132c086a428da9c16dc7415942f5fda24a662",
-        "size": 110045969,
-        "note": "TimeSend 1.3 ufficio genera PDF ed Excel commessa chiusa."
+        "version": "1.4.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.47/TimeSend-Setup.exe",
+        "sha256": "ee6a1a937614e81e283f86555deb34aba6b69b96b22112833e36adf4d40802ee",
+        "size": 110100360,
+        "note": "TimeSend 1.4 operatore fino a 3 mansioni, icona piena nuova."
       }
     }
   }
