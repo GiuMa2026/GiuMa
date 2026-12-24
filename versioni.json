@@ -158,19 +158,19 @@
     },
     "timeSend": {
       "android": {
-        "versionName": "1.1",
-        "versionCode": 2,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.40/TimeSend.apk",
-        "sha256": "70e4bda6ee500f8220ac60932270d4e90bc0101d3cb0edcabcaec547341a679c",
+        "versionName": "1.2",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.41/TimeSend.apk",
+        "sha256": "f792e8abc34c5443f0006a5a0111b0568813f60f761eb5fb433bd77527323606",
         "size": 604377,
-        "note": "TimeSend 1.1 Note anomalia e Commessa chiusa archiviata."
+        "note": "TimeSend 1.2 ufficio crea commessa."
       },
       "windows": {
-        "version": "1.1.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.40/TimeSend-Setup.exe",
-        "sha256": "d85afad1ed0445b35e8c4865e4242434a3ad1c3358b3a06a2193934049dc2ed3",
-        "size": 110042484,
-        "note": "TimeSend 1.1.0 Note anomalia e Commessa chiusa archiviata."
+        "version": "1.2.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.41/TimeSend-Setup.exe",
+        "sha256": "33ab11eea7621f00843d9eee533a6053eca28ba79e9b740c17553c6643bb000b",
+        "size": 110042799,
+        "note": "TimeSend 1.2.0 ufficio crea commessa."
       }
     }
   }
