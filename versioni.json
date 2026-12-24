@@ -150,10 +150,27 @@
       "android": {
         "versionName": "1.7",
         "versionCode": 8,
-        "url":  "https://github.com/GiuMa2026/GiuMa/releases/download/v2.37/CheckBudget.apk",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.37/CheckBudget.apk",
         "sha256": "47c201ebe4edd414402d5be869695184cf0bc503704e97de0aeaf5d3474920f3",
         "size": 217598,
         "note": "Il mese della rata diversa lo scegli tu e resta quello scelto."
+      }
+    },
+    "timeSend": {
+      "android": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.39/TimeSend.apk",
+        "sha256": "8311658d5f705abded6e71b7015df2f3c24026a89012afbea98bc774e8bf9eba",
+        "size": 604377,
+        "note": "TimeSend 1.0 fogli ore operatori e ufficio."
+      },
+      "windows": {
+        "version": "1.0.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.39/TimeSend-Setup.exe",
+        "sha256": "6ae7a03c5ff2e7cda964e6eb8f4ce51f48cd99cf694bb095f619ffca170fde20",
+        "size": 146910069,
+        "note": "TimeSend 1.0.0 fogli ore operatori e ufficio."
       }
     }
   }
