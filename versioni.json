@@ -158,19 +158,19 @@
     },
     "timeSend": {
       "android": {
-        "versionName": "1.0",
-        "versionCode": 1,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.39/TimeSend.apk",
-        "sha256": "8311658d5f705abded6e71b7015df2f3c24026a89012afbea98bc774e8bf9eba",
+        "versionName": "1.1",
+        "versionCode": 2,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.40/TimeSend.apk",
+        "sha256": "70e4bda6ee500f8220ac60932270d4e90bc0101d3cb0edcabcaec547341a679c",
         "size": 604377,
-        "note": "TimeSend 1.0 fogli ore operatori e ufficio."
+        "note": "TimeSend 1.1 Note anomalia e Commessa chiusa archiviata."
       },
       "windows": {
-        "version": "1.0.0",
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.39/TimeSend-Setup.exe",
-        "sha256": "f82a33fbcafa9adb4d1443fc270aef35ac59ef1b4752b844a3dee99d5c57c4a3",
-        "size": 110041900,
-        "note": "TimeSend 1.0.0 fogli ore operatori e ufficio."
+        "version": "1.1.0",
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.40/TimeSend-Setup.exe",
+        "sha256": "d85afad1ed0445b35e8c4865e4242434a3ad1c3358b3a06a2193934049dc2ed3",
+        "size": 110042484,
+        "note": "TimeSend 1.1.0 Note anomalia e Commessa chiusa archiviata."
       }
     }
   }
