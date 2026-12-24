@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bada come parli Multi</title>
+<meta name="theme-color" content="#0b3d91">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b3d91;color:#fff}
+.wrap{max-width:640px;margin:0 auto;padding:14px 14px 40px}
+header{text-align:center}header img{width:150px;height:150px;object-fit:cover;border-radius:28px;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+h1{margin:8px 0 2px;font-size:30px}.sub{opacity:.9;margin:0 0 14px}
+.card{background:#fff;color:#123;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.card h2{margin:0 0 10px;font-size:21px;color:#0b3d91}
+label{display:block;font-weight:700;margin:10px 0 4px}
+input,select{width:100%;font-size:19px;padding:12px;border:2px solid #b9cdf2;border-radius:12px}
+button{font-size:19px;font-weight:800;border:0;border-radius:14px;padding:15px 16px;margin:6px 0;width:100%;cursor:pointer;background:#1565d8;color:#fff;box-shadow:0 4px 0 #0b3d91}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #0b3d91}
+button.verde{background:#1d9e4b;box-shadow:0 4px 0 #116b31}button.rosso{background:#d92b2b;box-shadow:0 4px 0 #8f1616}
+button.chiaro{background:#e8f0fe;color:#0b3d91;box-shadow:0 4px 0 #b9cdf2}button:disabled{opacity:.45}
+.riga{display:flex;gap:8px}.riga>*{flex:1}
+.avatarScelta{display:flex;flex-wrap:wrap;gap:8px}
+.avatarScelta button{width:58px;height:58px;font-size:32px;padding:0;border-radius:50%;background:#e8f0fe;box-shadow:none;border:3px solid transparent}
+.avatarScelta button.sel{border-color:#1565d8;background:#cfe2ff}
+.codice{font-size:44px;font-weight:900;letter-spacing:6px;text-align:center;color:#0b3d91;background:#e8f0fe;border-radius:14px;padding:10px}
+.giocatore{display:flex;align-items:center;gap:12px;padding:10px;border:2px solid #e3ecfd;border-radius:14px;margin:8px 0}
+.giocatore .faccia{font-size:40px;width:58px;height:58px;border-radius:50%;background:#e8f0fe;display:flex;align-items:center;justify-content:center}
+.giocatore .nome{font-size:21px;font-weight:800;flex:1;word-break:break-word}
+.giocatore .punti{font-size:34px;font-weight:900;color:#0b3d91}
+.parole{display:flex;flex-wrap:wrap;gap:8px}.parole span{background:#ffe1e1;color:#8f1616;font-weight:800;font-size:19px;padding:8px 14px;border-radius:999px}
+.avviso{background:#fff3cd;color:#664d03;border-radius:14px;padding:14px;font-size:19px;font-weight:700;margin:12px 0}
+.evento{background:#d92b2b;color:#fff;text-align:center;border-radius:18px;padding:18px;font-size:26px;font-weight:900;margin:12px 0}
+.vincitore{background:#1d9e4b;color:#fff;text-align:center;border-radius:18px;padding:20px;font-size:30px;font-weight:900;margin:12px 0}
+.piccolo{font-size:15px;opacity:.85}.nascosto{display:none!important}
+#qr{text-align:center}#qr img{width:220px;height:220px;background:#fff;padding:8px;border-radius:14px}
+details{background:#fff;color:#123;border-radius:18px;padding:16px;margin:12px 0}
+summary{font-size:20px;font-weight:800;color:#0b3d91;cursor:pointer}
+.stato{font-size:18px;font-weight:700;text-align:center;padding:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="icon.png" alt="Bada come parli Multi">
+<h1>Bada come parli Multi</h1>
+<p class="sub">Max 4 giocatori, ognuno col suo telefono</p>
+</header>
+
+<div id="invitoRicevuto" class="avviso nascosto"></div>
+<div id="messaggio" class="avviso nascosto"></div>
+
+<section id="schermataHome">
+  <div class="card">
+    <h2>Chi sei?</h2>
+    <label for="nome">Il tuo nome</label>
+    <input id="nome" maxlength="24" placeholder="Scrivi il tuo nome" autocomplete="name">
+    <label>Scegli avatar</label>
+    <div class="avatarScelta" id="avatarScelta"></div>
+  </div>
+
+  <div class="card">
+    <h2>Crea partita</h2>
+    <p class="piccolo">Scrivi le 6 parole vietate e il punteggio per vincere.</p>
+    <div id="paroleInput"></div>
+    <label for="punteggioFine">Punteggio per vincere</label>
+    <input id="punteggioFine" type="number" min="1" max="99" value="5" inputmode="numeric">
+    <button class="verde" id="btnCrea">Crea partita</button>
+  </div>
+
+  <div class="card">
+    <h2>Entra in una partita</h2>
+    <label for="codiceEntra">Codice invito</label>
+    <input id="codiceEntra" maxlength="6" placeholder="Esempio: K7P2QX" style="text-transform:uppercase">
+    <button id="btnEntra">Entra con codice</button>
+  </div>
+
+  <div class="card">
+    <h2>Cerca giocatori</h2>
+    <p class="piccolo">Accendi la ricerca: vedrai chi è online con l'app aperta e potrai invitarlo nella tua partita.</p>
+    <button class="chiaro" id="btnOnline">Cerca giocatori online</button>
+    <div id="listaOnline"></div>
+  </div>
+</section>
+
+<section id="schermataPartita" class="nascosto">
+  <div class="card" id="cardInvito">
+    <h2>Invita i giocatori (max 4)</h2>
+    <div class="codice" id="codicePartita"></div>
+    <p class="piccolo" style="text-align:center">Dì questo codice agli amici, oppure manda il link:</p>
+    <div class="riga">
+      <button class="verde" id="btnWhatsApp">Invita con WhatsApp</button>
+      <button class="chiaro" id="btnCopiaLink">Copia link</button>
+    </div>
+    <div id="qr"></div>
+    <p class="piccolo" style="text-align:center">Chi inquadra il QR entra in questa partita. Android installa l'app, iPhone apre la web.</p>
+  </div>
+
+  <div class="card">
+    <h2>Giocatori <span id="conteggio"></span></h2>
+    <div id="listaGiocatori"></div>
+    <h2 style="margin-top:16px">Parole vietate</h2>
+    <div class="parole" id="listaParole"></div>
+    <p class="piccolo" id="infoFine"></p>
+  </div>
+
+  <div id="zonaEvento"></div>
+
+  <div class="card" id="cardGioco">
+    <div class="stato" id="statoAscolto">Partita non ancora iniziata</div>
+    <button class="verde nascosto" id="btnAvvia">▶ Avvia partita</button>
+    <button id="btnAscolta" class="nascosto">🎤 Ascolta il mio telefono</button>
+    <button class="rosso nascosto" id="btnManuale">📯 Ho detto una parola vietata</button>
+    <p class="piccolo">Ogni telefono ascolta solo il suo giocatore: tieni il telefono vicino a te e parla normale. Se dici una parola vietata suona la tromba su tutti i telefoni e gli altri prendono 1 punto.</p>
+    <button class="chiaro nascosto" id="btnNuova">Nuova partita (stessi giocatori)</button>
+    <button class="chiaro" id="btnEsci">Esci dalla partita</button>
+  </div>
+
+  <div class="card">
+    <h2>Cerca giocatori online</h2>
+    <button class="chiaro" id="btnOnline2">Cerca giocatori online</button>
+    <div id="listaOnline2"></div>
+  </div>
+</section>
+
+<details>
+<summary>☰ Menu — spiegazioni</summary>
+<p><b>Come si gioca:</b> chi crea la partita scrive 6 parole vietate e il punteggio per vincere. Invita fino a 3 amici (max 4 giocatori) con codice, link WhatsApp o QR. Android installano l'app, iPhone aprono il link web in Safari.</p>
+<p><b>Ascolto:</b> ognuno tiene il suo telefono vicino e tocca «Ascolta il mio telefono». Il telefono riconosce la voce del suo giocatore: se dice una parola vietata, suona la tromba su tutti i telefoni, si vede chi l'ha detta e gli altri giocatori prendono 1 punto. Vince chi arriva primo al punteggio scelto.</p>
+<p><b>Cerca giocatori:</b> chi accende la ricerca si vede nella lista online finché tiene l'app aperta. Tocca «Invita» e l'altro riceve l'invito sul suo telefono.</p>
+<p><b>Consigli:</b> ambiente non troppo rumoroso, TV bassa, telefono vicino a chi parla. Se siete nella stessa stanza, ogni telefono deve stare vicino al suo giocatore. Se la parola non viene riconosciuta, il giocatore può toccare «Ho detto una parola vietata».</p>
+<p><b>iPhone web:</b> apri il link in Safari, tocca Condividi → Aggiungi alla schermata Home. Tieni la pagina aperta durante la partita.</p>
+</details>
+</div>
+
+<audio id="tromba" src="tromba.mp3" preload="auto"></audio>
+
+<script>
+"use strict";
+var SUPA="https://jduwtbetmrvrxhvgeecb.supabase.co";
+var SUPA_KEY="sb_publishable_UksaH_UPfj4XyoaZeSJxSg_5N5GArKX";
+var LINK_APP="https://giuma2026.github.io/GiuMa/bada-multi/app/";
+var AVATAR=["🧔","👩","👨","👧","👦","👵","👴","😎"];
+var LOBBY="LOBBY-PUBBLICA-BADA-MULTI";
+
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,10)}
+function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim()}
+
+var mioId=localStorage.getItem("badaMultiId")||uid();
+localStorage.setItem("badaMultiId",mioId);
+var profilo=JSON.parse(localStorage.getItem("badaMultiProfilo")||"{}");
+var mioAvatar=profilo.avatar||AVATAR[0];
+var codice=null, partita=null, giocatori=[], eventi=[];
+var online=false, presenza=[], inviti=[];
+var ascoltando=false, riconoscimento=null, ultimoInvio=0, ultimoEventoVisto=null, timerPartita=null, timerLobby=null, timerPresenza=null;
+
+$("nome").value=profilo.nome||"";
+AVATAR.forEach(function(a){
+  var b=document.createElement("button");b.textContent=a;b.type="button";
+  if(a===mioAvatar)b.className="sel";
+  b.onclick=function(){mioAvatar=a;salvaProfilo();
+    Array.prototype.forEach.call($("avatarScelta").children,function(x){x.className=x.textContent===a?"sel":""})};
+  $("avatarScelta").appendChild(b);
+});
+for(var i=0;i<6;i++){
+  var l=document.createElement("label");l.textContent="Parola vietata "+(i+1);
+  var inp=document.createElement("input");inp.id="parola"+i;inp.maxLength=30;
+  inp.placeholder=["Esempio: allora","Esempio: cioè","Esempio: praticamente","Esempio: diciamo","Esempio: ecco","Esempio: insomma"][i];
+  $("paroleInput").appendChild(l);$("paroleInput").appendChild(inp);
+}
+function salvaProfilo(){localStorage.setItem("badaMultiProfilo",JSON.stringify({nome:$("nome").value.trim(),avatar:mioAvatar}))}
+$("nome").addEventListener("change",salvaProfilo);
+function mioNome(){var n=$("nome").value.trim();if(!n){mostraMessaggio("Scrivi prima il tuo nome.");$("nome").focus();return null}salvaProfilo();return n}
+function mostraMessaggio(t){var m=$("messaggio");m.textContent=t;m.classList.remove("nascosto");setTimeout(function(){m.classList.add("nascosto")},6000)}
+
+/* --- backend condiviso (stesso progetto delle altre app GiuMa) --- */
+function b64(buf){var s="";new Uint8Array(buf).forEach(function(b){s+=String.fromCharCode(b)});return btoa(s)}
+function unb64(s){var bin=atob(s),a=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return a}
+async function shaHex(s){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));
+  return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}
+async function chiave(cod){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("bada-multi-key-v1:"+cod));
+  return crypto.subtle.importKey("raw",b,"AES-GCM",false,["encrypt","decrypt"])}
+async function cifra(cod,obj){var k=await chiave(cod),iv=crypto.getRandomValues(new Uint8Array(12));
+  var ct=await crypto.subtle.encrypt({name:"AES-GCM",iv:iv},k,new TextEncoder().encode(JSON.stringify(obj)));
+  var all=new Uint8Array(12+ct.byteLength);all.set(iv);all.set(new Uint8Array(ct),12);return b64(all)}
+async function decifra(cod,payload){var k=await chiave(cod),all=unb64(payload);
+  var pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:all.slice(0,12)},k,all.slice(12));
+  return JSON.parse(new TextDecoder().decode(pt))}
+async function rpc(fn,body){var r=await fetch(SUPA+"/rest/v1/rpc/"+fn,{method:"POST",
+  headers:{apikey:SUPA_KEY,"Content-Type":"application/json"},body:JSON.stringify(body)});
+  if(!r.ok)throw new Error(fn+" "+r.status);var t=await r.text();return t?JSON.parse(t):null}
+async function push(cod,tipo,obj){var room=await shaHex("bada-multi-room-v1:"+cod);obj.kind=tipo;
+  await rpc("samar_push",{p_room:room,p_type:(tipo==="evento"||tipo==="invito")?"folder":"article",p_id:obj.id,p_updated:obj.updatedAt||Date.now(),
+    p_deleted:!!obj.deleted,p_payload:await cifra(cod,obj)})}
+async function pull(cod){var room=await shaHex("bada-multi-room-v1:"+cod);
+  var rows=await rpc("samar_pull",{p_room:room,p_since:0})||[];var out=[];
+  for(var i=0;i<rows.length;i++){if(rows[i].deleted)continue;
+    try{var o=await decifra(cod,rows[i].payload);o._type=o.kind;out.push(o)}catch(e){}}
+  return out}
+
+/* --- partita --- */
+function nuovoCodice(){var c="ABCDEFGHJKMNPQRSTUVWXYZ23456789",s="";
+  for(var i=0;i<6;i++)s+=c[Math.floor(Math.random()*c.length)];return s}
+function paroleForm(){var p=[];for(var i=0;i<6;i++){var v=$("parola"+i).value.trim();if(v)p.push(v)}return p}
+
+async function creaPartita(){
+  var nome=mioNome();if(!nome)return null;
+  var parole=paroleForm();
+  if(parole.length<6){mostraMessaggio("Scrivi tutte le 6 parole vietate.");return null}
+  var fine=Math.max(1,Math.min(99,parseInt($("punteggioFine").value,10)||5));
+  codice=nuovoCodice();
+  partita={id:"partita",hostId:mioId,parole:parole,punteggioFine:fine,stato:"attesa",round:1,updatedAt:Date.now()};
+  await push(codice,"partita",partita);
+  await entraComeGiocatore(nome);
+  apriPartita();
+  return codice;
+}
+async function entraComeGiocatore(nome){
+  var mio={id:mioId,nome:nome,avatar:mioAvatar,entratoAt:Date.now(),lastSeen:Date.now(),left:false,updatedAt:Date.now()};
+  var esistenti=await pull(codice);
+  var altri=esistenti.filter(function(o){return o._type==="giocatore"&&!o.left&&o.id!==mioId});
+  var gia=esistenti.some(function(o){return o._type==="giocatore"&&o.id===mioId&&!o.left});
+  if(!gia&&altri.length>=4){mostraMessaggio("Partita piena: max 4 giocatori.");codice=null;return false}
+  var vecchio=esistenti.filter(function(o){return o._type==="giocatore"&&o.id===mioId})[0];
+  if(vecchio&&vecchio.entratoAt)mio.entratoAt=vecchio.entratoAt;
+  await push(codice,"giocatore",mio);
+  return true;
+}
+async function entraConCodice(cod){
+  var nome=mioNome();if(!nome)return;
+  cod=String(cod||"").trim().toUpperCase();
+  if(cod.length!==6){mostraMessaggio("Codice non valido: servono 6 lettere/numeri.");return}
+  codice=cod;
+  var dati=await pull(codice);
+  if(!dati.some(function(o){return o._type==="partita"})){mostraMessaggio("Partita non trovata. Controlla il codice.");codice=null;return}
+  if(await entraComeGiocatore(nome))apriPartita();
+}
+function apriPartita(){
+  $("schermataHome").classList.add("nascosto");
+  $("schermataPartita").classList.remove("nascosto");
+  $("codicePartita").textContent=codice;
+  var link=LINK_APP+"?codice="+codice;
+  $("qr").innerHTML='<img alt="QR invito partita" src="https://api.qrserver.com/v1/create-qr-code/?size=440x440&margin=0&data='+
+    encodeURIComponent(link)+'">';
+  aggiornaPartita();
+  clearInterval(timerPartita);timerPartita=setInterval(aggiornaPartita,2000);
+  clearInterval(timerPresenza);
+  timerPresenza=setInterval(async function(){
+    if(!codice)return;
+    try{await push(codice,"giocatore",{id:mioId,nome:$("nome").value.trim()||"Giocatore",avatar:mioAvatar,
+      entratoAt:(giocatori.filter(function(g){return g.id===mioId})[0]||{}).entratoAt||Date.now(),
+      lastSeen:Date.now(),left:false,updatedAt:Date.now()})}catch(e){}
+  },15000);
+}
+function punteggi(){
+  var p={};giocatori.forEach(function(g){p[g.id]=0});
+  var vincitore=null;
+  eventi.slice().sort(function(a,b){return a.ts-b.ts}).forEach(function(ev){
+    if(!(ev.giocatoreId in p))return;
+    giocatori.forEach(function(g){if(g.id!==ev.giocatoreId)p[g.id]++});
+    if(!vincitore&&partita){var w=giocatori.filter(function(g){return p[g.id]>=partita.punteggioFine})[0];
+      if(w)vincitore=w}
+  });
+  return {punti:p,vincitore:vincitore};
+}
+async function aggiornaPartita(){
+  if(!codice)return;
+  var dati;try{dati=await pull(codice)}catch(e){return}
+  partita=dati.filter(function(o){return o._type==="partita"})[0]||partita;
+  giocatori=dati.filter(function(o){return o._type==="giocatore"&&!o.left})
+    .sort(function(a,b){return (a.entratoAt||0)-(b.entratoAt||0)});
+  eventi=dati.filter(function(o){return o._type==="evento"&&(!partita||o.round===(partita.round||1))});
+  disegnaPartita();
+}
+function hostEffettivo(){
+  if(!partita||!giocatori.length)return null;
+  var h=giocatori.filter(function(g){return g.id===partita.hostId})[0];
+  return h?h.id:giocatori[0].id;
+}
+function disegnaPartita(){
+  if(!partita)return;
+  var res=punteggi();
+  $("conteggio").textContent="("+giocatori.length+"/4)";
+  $("listaGiocatori").innerHTML=giocatori.map(function(g){
+    var stale=Date.now()-(g.lastSeen||0)>70000;
+    return '<div class="giocatore"><div class="faccia">'+esc(g.avatar||"🙂")+'</div>'+
+      '<div class="nome">'+esc(g.nome)+(g.id===mioId?" (tu)":"")+(g.id===hostEffettivo()?" ⭐":"")+
+      (stale?'<div class="piccolo">telefono non visto da un po\'</div>':"")+'</div>'+
+      '<div class="punti">'+(res.punti[g.id]||0)+'</div></div>'}).join("");
+  $("listaParole").innerHTML=partita.parole.map(function(p){return "<span>"+esc(p)+"</span>"}).join("");
+  $("infoFine").textContent="Vince chi arriva a "+partita.punteggioFine+" punti. Chi dice una parola vietata fa prendere 1 punto a tutti gli altri.";
+  var inGioco=partita.stato==="gioco"&&!res.vincitore;
+  $("btnAvvia").classList.toggle("nascosto",!(partita.stato==="attesa"&&hostEffettivo()===mioId));
+  $("btnAvvia").disabled=giocatori.length<2;
+  $("btnAvvia").textContent=giocatori.length<2?"▶ Avvia partita (servono almeno 2 giocatori)":"▶ Avvia partita";
+  $("btnAscolta").classList.toggle("nascosto",!inGioco);
+  $("btnManuale").classList.toggle("nascosto",!inGioco);
+  $("btnNuova").classList.toggle("nascosto",!(res.vincitore&&hostEffettivo()===mioId));
+  if(res.vincitore){
+    $("statoAscolto").textContent="Partita finita";
+    if(ascoltando)fermaAscolto();
+  }else if(partita.stato==="attesa"){
+    $("statoAscolto").textContent=hostEffettivo()===mioId?
+      "Invita i giocatori, poi tocca Avvia partita":"Aspetta che chi ha creato la partita la avvii…";
+  }else if(!ascoltando){
+    $("statoAscolto").textContent="Partita iniziata! Tocca «Ascolta il mio telefono»";
+  }
+  var ultimo=eventi.slice().sort(function(a,b){return b.ts-a.ts})[0];
+  var zona="";
+  if(res.vincitore)zona='<div class="vincitore">🏆 Vince '+esc(res.vincitore.avatar||"")+" "+esc(res.vincitore.nome)+"!</div>";
+  else if(ultimo){var g=giocatori.filter(function(x){return x.id===ultimo.giocatoreId})[0];
+    zona='<div class="evento">📯 '+(g?esc(g.avatar||"")+" "+esc(g.nome):"Un giocatore")+
+      ' ha detto «'+esc(ultimo.parola)+'»!<br><span style="font-size:19px">+1 punto agli altri</span></div>'}
+  $("zonaEvento").innerHTML=zona;
+  if(ultimo&&ultimo.id!==ultimoEventoVisto){
+    if(ultimoEventoVisto!==null)suonaTromba();
+    ultimoEventoVisto=ultimo.id;
+  }
+}
+function suonaTromba(){try{var a=$("tromba");a.currentTime=0;a.play()}catch(e){}}
+async function registraParola(parola){
+  if(!codice||!partita||partita.stato!=="gioco")return;
+  var ora=Date.now();
+  if(ora-ultimoInvio<5000)return;
+  var ultimo=eventi.slice().sort(function(a,b){return b.ts-a.ts})[0];
+  if(ultimo&&ora-ultimo.ts<4000&&norm(ultimo.parola)===norm(parola))return;
+  ultimoInvio=ora;
+  var ev={id:uid(),giocatoreId:mioId,parola:parola,round:partita.round||1,ts:ora,updatedAt:ora};
+  eventi.push(ev);disegnaPartita();
+  try{await push(codice,"evento",ev);aggiornaPartita()}catch(e){mostraMessaggio("Errore di rete: punto non inviato.")}
+}
+
+/* --- ascolto voce proprio telefono --- */
+function controllaTesto(testo){
+  if(!partita||partita.stato!=="gioco")return;
+  var t=" "+norm(testo)+" ";
+  for(var i=0;i<partita.parole.length;i++){
+    var p=norm(partita.parole[i]);
+    if(p&&t.indexOf(" "+p+" ")>=0){registraParola(partita.parole[i]);return}
+  }
+}
+window.__badaTranscript=function(t){controllaTesto(t)};
+window.__badaListenState=function(s){
+  if(s==="error"){$("statoAscolto").textContent="Microfono non disponibile: controlla il permesso microfono.";ascoltando=false;aggiornaBottoneAscolto()}
+};
+function aggiornaBottoneAscolto(){
+  $("btnAscolta").textContent=ascoltando?"⏹ Ferma ascolto":"🎤 Ascolta il mio telefono";
+  $("btnAscolta").className=ascoltando?"rosso":"verde";
+  if(ascoltando)$("statoAscolto").textContent="🎤 Sto ascoltando te… parla normale";
+}
+function avviaAscolto(){
+  suonaTromba; /* sblocca audio con gesto utente */
+  try{var a=$("tromba");a.play().then(function(){a.pause();a.currentTime=0}).catch(function(){})}catch(e){}
+  if(window.AndroidBridge&&window.AndroidBridge.startListening){
+    window.AndroidBridge.startListening();ascoltando=true;aggiornaBottoneAscolto();return;
+  }
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){mostraMessaggio("Questo telefono/browser non riconosce la voce. Usa il tasto rosso quando dici la parola.");return}
+  riconoscimento=new SR();riconoscimento.lang="it-IT";riconoscimento.continuous=true;riconoscimento.interimResults=true;
+  riconoscimento.onresult=function(e){
+    for(var i=e.resultIndex;i<e.results.length;i++)controllaTesto(e.results[i][0].transcript);
+  };
+  riconoscimento.onend=function(){if(ascoltando){try{riconoscimento.start()}catch(e){}}};
+  riconoscimento.onerror=function(e){
+    if(e.error==="not-allowed"){$("statoAscolto").textContent="Permesso microfono negato: attivalo nelle impostazioni del browser.";ascoltando=false;aggiornaBottoneAscolto()}
+  };
+  try{riconoscimento.start();ascoltando=true;aggiornaBottoneAscolto()}catch(e){}
+}
+function fermaAscolto(){
+  ascoltando=false;
+  if(window.AndroidBridge&&window.AndroidBridge.stopListening)window.AndroidBridge.stopListening();
+  if(riconoscimento){try{riconoscimento.stop()}catch(e){}riconoscimento=null}
+  aggiornaBottoneAscolto();
+}
+
+/* --- cerca giocatori online + inviti --- */
+async function heartbeatLobby(){
+  if(!online)return;
+  try{await push(LOBBY,"presenza",{id:mioId,nome:$("nome").value.trim()||"Giocatore",avatar:mioAvatar,
+    lastSeen:Date.now(),updatedAt:Date.now()})}catch(e){}
+}
+async function aggiornaLobby(){
+  if(!online)return;
+  var dati;try{dati=await pull(LOBBY)}catch(e){return}
+  presenza=dati.filter(function(o){return o._type==="presenza"&&o.id!==mioId&&Date.now()-(o.lastSeen||0)<40000});
+  inviti=dati.filter(function(o){return o._type==="invito"&&o.a===mioId&&Date.now()-o.ts<10*60*1000});
+  disegnaOnline();disegnaInvito();
+}
+function disegnaOnline(){
+  var html=presenza.length?presenza.map(function(p){
+    return '<div class="giocatore"><div class="faccia">'+esc(p.avatar||"🙂")+'</div>'+
+      '<div class="nome">'+esc(p.nome)+'</div>'+
+      '<button style="width:auto;padding:12px 18px" onclick="invitaGiocatore(\''+p.id+'\',\''+esc(p.nome).replace(/'/g,"")+'\')">Invita</button></div>'
+  }).join(""):'<p class="piccolo">Nessun giocatore online adesso. Fai aprire l\'app ai tuoi amici e fagli toccare «Cerca giocatori online».</p>';
+  $("listaOnline").innerHTML=html;$("listaOnline2").innerHTML=html;
+}
+function disegnaInvito(){
+  var box=$("invitoRicevuto");
+  var inv=inviti[inviti.length-1];
+  if(!inv||codice===inv.codice){box.classList.add("nascosto");return}
+  box.classList.remove("nascosto");
+  box.innerHTML="📩 <b>"+esc(inv.daNome)+"</b> ti invita a giocare a Bada come parli Multi!"+
+    '<div class="riga" style="margin-top:10px"><button class="verde" onclick="accettaInvito(\''+inv.codice+'\')">Accetta e entra</button>'+
+    '<button class="chiaro" onclick="rifiutaInvito()">Rifiuta</button></div>';
+}
+window.accettaInvito=function(cod){$("invitoRicevuto").classList.add("nascosto");entraConCodice(cod)};
+window.rifiutaInvito=function(){inviti=[];$("invitoRicevuto").classList.add("nascosto")};
+window.invitaGiocatore=async function(id,nome){
+  if(!mioNome())return;
+  if(!codice){
+    var c=await creaPartita();
+    if(!c){mostraMessaggio("Prima crea la partita con le 6 parole, poi invita.");return}
+  }
+  try{
+    await push(LOBBY,"invito",{id:uid(),a:id,da:mioId,daNome:$("nome").value.trim(),codice:codice,ts:Date.now(),updatedAt:Date.now()});
+    mostraMessaggio("Invito mandato a "+nome+"! Deve accettare sul suo telefono.");
+  }catch(e){mostraMessaggio("Invito non mandato: errore di rete.")}
+};
+function accendiOnline(){
+  if(!mioNome())return;
+  online=true;
+  $("btnOnline").textContent="🟢 Sei online — cerca giocatori";
+  $("btnOnline2").textContent="🟢 Sei online — cerca giocatori";
+  heartbeatLobby();aggiornaLobby();
+  clearInterval(timerLobby);
+  timerLobby=setInterval(function(){heartbeatLobby();aggiornaLobby()},5000);
+}
+
+/* --- bottoni --- */
+$("btnCrea").onclick=function(){creaPartita().catch(function(){mostraMessaggio("Errore di rete: riprova.")})};
+$("btnEntra").onclick=function(){entraConCodice($("codiceEntra").value).catch(function(){mostraMessaggio("Errore di rete: riprova.")})};
+$("btnOnline").onclick=accendiOnline;
+$("btnOnline2").onclick=accendiOnline;
+$("btnWhatsApp").onclick=function(){
+  var link=LINK_APP+"?codice="+codice;
+  var testo="Giochiamo a Bada come parli Multi! Entra nella mia partita (max 4 giocatori, ognuno col suo telefono): "+link+" Codice: "+codice;
+  window.open("https://wa.me/?text="+encodeURIComponent(testo),"_blank");
+};
+$("btnCopiaLink").onclick=async function(){
+  var link=LINK_APP+"?codice="+codice;
+  try{await navigator.clipboard.writeText(link);mostraMessaggio("Link copiato: "+link)}
+  catch(e){prompt("Copia il link:",link)}
+};
+$("btnAvvia").onclick=async function(){
+  partita.stato="gioco";partita.updatedAt=Date.now();
+  await push(codice,"partita",partita);disegnaPartita();
+};
+$("btnNuova").onclick=async function(){
+  partita.round=(partita.round||1)+1;partita.stato="gioco";partita.updatedAt=Date.now();
+  eventi=[];ultimoEventoVisto=null;
+  await push(codice,"partita",partita);aggiornaPartita();
+};
+$("btnAscolta").onclick=function(){ascoltando?fermaAscolto():avviaAscolto()};
+$("btnManuale").onclick=function(){
+  var p=prompt("Quale parola vietata hai detto?\n"+partita.parole.join(", "));
+  if(!p)return;
+  var trovata=partita.parole.filter(function(x){return norm(x)===norm(p)})[0];
+  registraParola(trovata||p);
+};
+$("btnEsci").onclick=async function(){
+  fermaAscolto();clearInterval(timerPartita);clearInterval(timerPresenza);
+  try{await push(codice,"giocatore",{id:mioId,nome:$("nome").value.trim(),avatar:mioAvatar,
+    entratoAt:Date.now(),lastSeen:Date.now(),left:true,updatedAt:Date.now()})}catch(e){}
+  codice=null;partita=null;giocatori=[];eventi=[];ultimoEventoVisto=null;
+  $("schermataPartita").classList.add("nascosto");
+  $("schermataHome").classList.remove("nascosto");
+};
+
+/* codice da link invito */
+var daLink=new URLSearchParams(location.search).get("codice");
+if(daLink){$("codiceEntra").value=daLink.toUpperCase();
+  mostraMessaggio("Hai ricevuto un invito! Scrivi il tuo nome, scegli avatar e tocca «Entra con codice».")}
+</script>
+</body>
+</html>
