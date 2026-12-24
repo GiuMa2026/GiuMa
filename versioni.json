@@ -148,12 +148,12 @@
   },
   "checkBudget": {
    "android": {
-    "versionName": "1.8",
-    "versionCode": 9,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.42/CheckBudget.apk",
-    "sha256": "cc89c46cfc96243944c590a665d1877bb1d55804e5049ae8747ca3f9f618878e",
+    "versionName": "1.9",
+    "versionCode": 10,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.43/CheckBudget.apk",
+    "sha256": "fb77a3a2849566791365c90860529e546b2c3b17bfe3eeaebda2afb94b156811",
     "size": 217598,
-    "note": "Cifra costante per sempre: ogni mese senza scadenza, finché decidi tu di annullarla. Ultima rata diversa solo se la scegli tu."
+    "note": "Spese mensili tipo mutuo: cifra costante per sempre e rata maggiore annuale fissa nel mese scelto finché elimini tu la spesa. Saldo 31 dicembre trasportato al 1 gennaio senza azzerare."
    }
   },
   "timeSend": {
