@@ -84,12 +84,12 @@
   },
   "badaComeParli": {
    "android": {
-    "versionName": "3.14",
-    "versionCode": 32,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.44/BadaComeParli.apk",
-    "sha256": "81e7ab8bc940162f69155984bdf7d4ff37f74c8d87932a9b4a074311d7cf64c9",
-    "size": 70307857,
-    "note": "Tromba più severa contro parole simili e rumori; tipo voce Uomo/Donna/Bambino/Bambina aiuta l'altezza, nome non decide."
+    "versionName": "3.15",
+    "versionCode": 33,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.45/BadaComeParli.apk",
+    "sha256": "cdac2118a88bbdbbc2d133f72042998469be09638cdfddfe0e0d0463d55a7946",
+    "size": 70311953,
+    "note": "Voce gia' esistente: scegli Uomo/Donna/Bambino/Bambina e tocca Salva voce, compare anche in Voci salvate senza registrare di nuovo."
    }
   },
   "pneusEdit": {
