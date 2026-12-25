@@ -153,24 +153,24 @@
     "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.43/CheckBudget.apk",
     "sha256": "fb77a3a2849566791365c90860529e546b2c3b17bfe3eeaebda2afb94b156811",
     "size": 217598,
-    "note": "Spese mensili tipo mutuo: cifra costante per sempre e rata maggiore annuale fissa nel mese scelto finché elimini tu la spesa. Saldo 31 dicembre trasportato al 1 gennaio senza azzerare."
+    "note": "Spese mensili tipo mutuo: cifra costante per sempre e rata maggiore annuale fissa nel mese scelto finch\u00e9 elimini tu la spesa. Saldo 31 dicembre trasportato al 1 gennaio senza azzerare."
    }
   },
   "timeSend": {
    "android": {
-    "versionName": "1.4",
-    "versionCode": 5,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.47/TimeSend.apk",
-    "sha256": "631eeb4dc562fafe170f8156be8e5bfe19302c2fa0bfbbe69428fad32b5adb27",
-    "size": 534745,
-    "note": "TimeSend 1.4 operatore fino a 3 mansioni, icona piena nuova."
+    "versionName": "1.5",
+    "versionCode": 6,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.49/TimeSend.apk",
+    "sha256": "f7dec2976c53977d4c56a3478123955e75b1af033bd6bd25393cb78d7df5f65c",
+    "size": 657625,
+    "note": "TimeSend 1.5 nuovo logo F.A.S.T. 40 anni sopra la pagina e nuova icona piena."
    },
    "windows": {
-    "version": "1.4.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.47/TimeSend-Setup.exe",
-    "sha256": "ee6a1a937614e81e283f86555deb34aba6b69b96b22112833e36adf4d40802ee",
-    "size": 110100360,
-    "note": "TimeSend 1.4 operatore fino a 3 mansioni, icona piena nuova."
+    "version": "1.5.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.49/TimeSend-Setup.exe",
+    "sha256": "a16bf90b292725a3b5f5c12bb9bdc4a69ca10e4acc6cdc0a543ae7bff4721a25",
+    "size": 110331936,
+    "note": "TimeSend 1.5 nuovo logo F.A.S.T. 40 anni sopra la pagina e nuova icona piena."
    }
   },
   "badaMulti": {
