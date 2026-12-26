@@ -1,0 +1,52 @@
+name: Estrai Dacia anti-cache
+on:
+  push:
+    paths:
+      - "catalogo-dacia-anti-cache.zip"
+permissions:
+  contents: write
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai e pubblica
+        run: |
+          set -eux
+          rm -rf /tmp/estratto
+          mkdir -p /tmp/estratto
+          unzip -o catalogo-dacia-anti-cache.zip -d /tmp/estratto
+          find /tmp/estratto -type f | sort
+          python3 - <<'PY'
+          import os, shutil, json
+          files=[]
+          for root,dirs,names in os.walk('/tmp/estratto'):
+              for n in names:
+                  files.append(os.path.join(root,n))
+          print('file estratti:', len(files))
+          assert len(files)==25, files
+          cats=[f for f in files if os.path.basename(f)=='catalogo.json']
+          imgs=[f for f in files if f.lower().endswith('-nuovo-logo.jpg')]
+          assert len(cats)==1, cats
+          assert len(imgs)==24, imgs
+          data=json.load(open(cats[0],encoding='utf-8'))
+          print('catalogo tipo:', type(data).__name__)
+          if isinstance(data,dict):
+              print('chiavi:', list(data.keys())[:20])
+              for k,v in data.items():
+                  if isinstance(v,(list,dict)):
+                      print(k, len(v))
+          elif isinstance(data,list):
+              print('elementi:', len(data))
+          os.makedirs('mycardroid/catalogo/dacia',exist_ok=True)
+          shutil.copyfile(cats[0],'mycardroid/catalogo/catalogo.json')
+          for f in imgs:
+              shutil.copyfile(f, os.path.join('mycardroid/catalogo/dacia',os.path.basename(f)))
+          PY
+          rm catalogo-dacia-anti-cache.zip .github/workflows/estrai-dacia-anti-cache.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Catalogo MyCardroid: Dacia nuovo logo anti-cache"
+          git push
