@@ -180,7 +180,7 @@
     "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.48/BadaMulti.apk",
     "sha256": "6e927d30bd5eb623a6bd0ceeb59add9ce9f8ba3524b957acd87c6fc3e4121a57",
     "size": 2426921,
-    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."
+    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}}, "myCardroid": {"android": {"note": "MyCardroid 1.0: radio internet, musica del telefono e rubrica con preferiti, dentro Android Auto.", "sha256": "fc52bf11b22525466b2b57f516c0d6c53eabcf254377a1f246190ecd3d48e325", "size": 344651, "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.52/MyCardroid.apk", "versionCode": 1, "versionName": "1.0"
    }
   }
  }
