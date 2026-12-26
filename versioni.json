@@ -74,8 +74,8 @@
   },
   "sizeLine": {
    "android": {
-    "versionName": "1.8",
-    "versionCode": 9,
+    "versionName": "1.7",
+    "versionCode": 8,
     "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.29/SizeLine.apk",
     "sha256": "8dec7dfafe0c95c4b33e1a58dca8ae85a93b3bc83a0dbf97b33f3876e8e80e5e",
     "size": 33448,
