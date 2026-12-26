@@ -1686,6 +1686,2106 @@
      ]
     }
    ]
+  },
+  {
+   "nome": "Nissan",
+   "slug": "nissan",
+   "modelli": [
+    {
+     "nome": "Micra",
+     "slug": "micra",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "nissan/micra-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "nissan/micra-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "nissan/micra-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "nissan/micra-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "nissan/micra-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "nissan/micra-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Juke",
+     "slug": "juke",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "nissan/juke-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "nissan/juke-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "nissan/juke-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "nissan/juke-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "nissan/juke-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "nissan/juke-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Qashqai",
+     "slug": "qashqai",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "nissan/qashqai-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "nissan/qashqai-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "nissan/qashqai-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "nissan/qashqai-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "nissan/qashqai-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "nissan/qashqai-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "X-Trail",
+     "slug": "x-trail",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "nissan/x-trail-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "nissan/x-trail-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "nissan/x-trail-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "nissan/x-trail-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "nissan/x-trail-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "nissan/x-trail-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Jeep",
+   "slug": "jeep",
+   "modelli": [
+    {
+     "nome": "Avenger",
+     "slug": "avenger",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "jeep/avenger-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "jeep/avenger-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "jeep/avenger-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "jeep/avenger-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "jeep/avenger-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "jeep/avenger-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Renegade",
+     "slug": "renegade",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "jeep/renegade-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "jeep/renegade-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "jeep/renegade-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "jeep/renegade-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "jeep/renegade-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "jeep/renegade-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Compass",
+     "slug": "compass",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "jeep/compass-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "jeep/compass-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "jeep/compass-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "jeep/compass-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "jeep/compass-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "jeep/compass-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Grand Cherokee",
+     "slug": "grand-cherokee",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "jeep/grand-cherokee-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "jeep/grand-cherokee-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "jeep/grand-cherokee-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "jeep/grand-cherokee-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "jeep/grand-cherokee-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "jeep/grand-cherokee-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Alfa Romeo",
+   "slug": "alfa-romeo",
+   "modelli": [
+    {
+     "nome": "Junior",
+     "slug": "junior",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "alfa-romeo/junior-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "alfa-romeo/junior-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "alfa-romeo/junior-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "alfa-romeo/junior-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "alfa-romeo/junior-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "alfa-romeo/junior-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Tonale",
+     "slug": "tonale",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "alfa-romeo/tonale-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "alfa-romeo/tonale-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "alfa-romeo/tonale-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "alfa-romeo/tonale-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "alfa-romeo/tonale-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "alfa-romeo/tonale-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Stelvio",
+     "slug": "stelvio",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "alfa-romeo/stelvio-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "alfa-romeo/stelvio-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "alfa-romeo/stelvio-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "alfa-romeo/stelvio-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "alfa-romeo/stelvio-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "alfa-romeo/stelvio-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Giulia",
+     "slug": "giulia",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "alfa-romeo/giulia-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "alfa-romeo/giulia-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "alfa-romeo/giulia-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "alfa-romeo/giulia-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "alfa-romeo/giulia-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "alfa-romeo/giulia-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Lancia",
+   "slug": "lancia",
+   "modelli": [
+    {
+     "nome": "Ypsilon",
+     "slug": "ypsilon",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "lancia/ypsilon-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "lancia/ypsilon-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "lancia/ypsilon-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "lancia/ypsilon-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "lancia/ypsilon-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "lancia/ypsilon-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Ypsilon 2011",
+     "slug": "ypsilon-2011",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "lancia/ypsilon-2011-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "lancia/ypsilon-2011-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "lancia/ypsilon-2011-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "lancia/ypsilon-2011-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "lancia/ypsilon-2011-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "lancia/ypsilon-2011-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Delta",
+     "slug": "delta",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "lancia/delta-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "lancia/delta-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "lancia/delta-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "lancia/delta-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "lancia/delta-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "lancia/delta-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Musa",
+     "slug": "musa",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "lancia/musa-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "lancia/musa-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "lancia/musa-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "lancia/musa-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "lancia/musa-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "lancia/musa-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Audi",
+   "slug": "audi",
+   "modelli": [
+    {
+     "nome": "A1",
+     "slug": "a1",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "audi/a1-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "audi/a1-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "audi/a1-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "audi/a1-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "audi/a1-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "audi/a1-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "A3",
+     "slug": "a3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "audi/a3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "audi/a3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "audi/a3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "audi/a3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "audi/a3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "audi/a3-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Q2",
+     "slug": "q2",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "audi/q2-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "audi/q2-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "audi/q2-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "audi/q2-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "audi/q2-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "audi/q2-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Q3",
+     "slug": "q3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "audi/q3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "audi/q3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "audi/q3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "audi/q3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "audi/q3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "audi/q3-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "BMW",
+   "slug": "bmw",
+   "modelli": [
+    {
+     "nome": "Serie 1",
+     "slug": "serie-1",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "bmw/serie-1-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "bmw/serie-1-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "bmw/serie-1-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "bmw/serie-1-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "bmw/serie-1-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "bmw/serie-1-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Serie 3",
+     "slug": "serie-3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "bmw/serie-3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "bmw/serie-3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "bmw/serie-3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "bmw/serie-3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "bmw/serie-3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "bmw/serie-3-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "X1",
+     "slug": "x1",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "bmw/x1-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "bmw/x1-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "bmw/x1-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "bmw/x1-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "bmw/x1-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "bmw/x1-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "X3",
+     "slug": "x3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "bmw/x3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "bmw/x3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "bmw/x3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "bmw/x3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "bmw/x3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "bmw/x3-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Mercedes",
+   "slug": "mercedes",
+   "modelli": [
+    {
+     "nome": "Classe A",
+     "slug": "classe-a",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mercedes/classe-a-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mercedes/classe-a-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mercedes/classe-a-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mercedes/classe-a-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mercedes/classe-a-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mercedes/classe-a-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Classe C",
+     "slug": "classe-c",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mercedes/classe-c-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mercedes/classe-c-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mercedes/classe-c-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mercedes/classe-c-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mercedes/classe-c-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mercedes/classe-c-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "GLA",
+     "slug": "gla",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mercedes/gla-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mercedes/gla-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mercedes/gla-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mercedes/gla-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mercedes/gla-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mercedes/gla-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "GLC",
+     "slug": "glc",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mercedes/glc-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mercedes/glc-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mercedes/glc-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mercedes/glc-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mercedes/glc-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mercedes/glc-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Skoda",
+   "slug": "skoda",
+   "modelli": [
+    {
+     "nome": "Fabia",
+     "slug": "fabia",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "skoda/fabia-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "skoda/fabia-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "skoda/fabia-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "skoda/fabia-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "skoda/fabia-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "skoda/fabia-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Octavia",
+     "slug": "octavia",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "skoda/octavia-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "skoda/octavia-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "skoda/octavia-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "skoda/octavia-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "skoda/octavia-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "skoda/octavia-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Kamiq",
+     "slug": "kamiq",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "skoda/kamiq-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "skoda/kamiq-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "skoda/kamiq-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "skoda/kamiq-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "skoda/kamiq-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "skoda/kamiq-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Karoq",
+     "slug": "karoq",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "skoda/karoq-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "skoda/karoq-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "skoda/karoq-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "skoda/karoq-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "skoda/karoq-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "skoda/karoq-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Seat",
+   "slug": "seat",
+   "modelli": [
+    {
+     "nome": "Ibiza",
+     "slug": "ibiza",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "seat/ibiza-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "seat/ibiza-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "seat/ibiza-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "seat/ibiza-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "seat/ibiza-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "seat/ibiza-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Leon",
+     "slug": "leon",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "seat/leon-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "seat/leon-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "seat/leon-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "seat/leon-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "seat/leon-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "seat/leon-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Arona",
+     "slug": "arona",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "seat/arona-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "seat/arona-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "seat/arona-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "seat/arona-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "seat/arona-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "seat/arona-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Ateca",
+     "slug": "ateca",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "seat/ateca-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "seat/ateca-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "seat/ateca-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "seat/ateca-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "seat/ateca-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "seat/ateca-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Suzuki",
+   "slug": "suzuki",
+   "modelli": [
+    {
+     "nome": "Swift",
+     "slug": "swift",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "suzuki/swift-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "suzuki/swift-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "suzuki/swift-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "suzuki/swift-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "suzuki/swift-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "suzuki/swift-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Vitara",
+     "slug": "vitara",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "suzuki/vitara-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "suzuki/vitara-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "suzuki/vitara-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "suzuki/vitara-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "suzuki/vitara-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "suzuki/vitara-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "S-Cross",
+     "slug": "s-cross",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "suzuki/s-cross-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "suzuki/s-cross-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "suzuki/s-cross-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "suzuki/s-cross-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "suzuki/s-cross-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "suzuki/s-cross-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Jimny",
+     "slug": "jimny",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "suzuki/jimny-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "suzuki/jimny-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "suzuki/jimny-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "suzuki/jimny-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "suzuki/jimny-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "suzuki/jimny-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Mazda",
+   "slug": "mazda",
+   "modelli": [
+    {
+     "nome": "Mazda2",
+     "slug": "mazda2",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mazda/mazda2-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mazda/mazda2-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mazda/mazda2-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mazda/mazda2-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mazda/mazda2-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mazda/mazda2-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Mazda3",
+     "slug": "mazda3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mazda/mazda3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mazda/mazda3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mazda/mazda3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mazda/mazda3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mazda/mazda3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mazda/mazda3-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "CX-30",
+     "slug": "cx-30",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mazda/cx-30-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mazda/cx-30-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mazda/cx-30-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mazda/cx-30-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mazda/cx-30-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mazda/cx-30-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "CX-5",
+     "slug": "cx-5",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mazda/cx-5-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mazda/cx-5-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mazda/cx-5-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mazda/cx-5-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mazda/cx-5-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mazda/cx-5-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Honda",
+   "slug": "honda",
+   "modelli": [
+    {
+     "nome": "Jazz",
+     "slug": "jazz",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "honda/jazz-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "honda/jazz-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "honda/jazz-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "honda/jazz-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "honda/jazz-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "honda/jazz-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Civic",
+     "slug": "civic",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "honda/civic-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "honda/civic-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "honda/civic-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "honda/civic-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "honda/civic-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "honda/civic-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "HR-V",
+     "slug": "hr-v",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "honda/hr-v-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "honda/hr-v-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "honda/hr-v-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "honda/hr-v-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "honda/hr-v-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "honda/hr-v-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "CR-V",
+     "slug": "cr-v",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "honda/cr-v-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "honda/cr-v-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "honda/cr-v-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "honda/cr-v-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "honda/cr-v-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "honda/cr-v-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Mitsubishi",
+   "slug": "mitsubishi",
+   "modelli": [
+    {
+     "nome": "Space Star",
+     "slug": "space-star",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mitsubishi/space-star-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mitsubishi/space-star-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mitsubishi/space-star-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mitsubishi/space-star-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mitsubishi/space-star-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mitsubishi/space-star-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "ASX",
+     "slug": "asx",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mitsubishi/asx-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mitsubishi/asx-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mitsubishi/asx-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mitsubishi/asx-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mitsubishi/asx-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mitsubishi/asx-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Eclipse Cross",
+     "slug": "eclipse-cross",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mitsubishi/eclipse-cross-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mitsubishi/eclipse-cross-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mitsubishi/eclipse-cross-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mitsubishi/eclipse-cross-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mitsubishi/eclipse-cross-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mitsubishi/eclipse-cross-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Outlander",
+     "slug": "outlander",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mitsubishi/outlander-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mitsubishi/outlander-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mitsubishi/outlander-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mitsubishi/outlander-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mitsubishi/outlander-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mitsubishi/outlander-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "MG",
+   "slug": "mg",
+   "modelli": [
+    {
+     "nome": "MG3",
+     "slug": "mg3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mg/mg3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mg/mg3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mg/mg3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mg/mg3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mg/mg3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mg/mg3-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "MG ZS",
+     "slug": "mg-zs",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mg/mg-zs-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mg/mg-zs-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mg/mg-zs-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mg/mg-zs-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mg/mg-zs-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mg/mg-zs-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "MG HS",
+     "slug": "mg-hs",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mg/mg-hs-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mg/mg-hs-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mg/mg-hs-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mg/mg-hs-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mg/mg-hs-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mg/mg-hs-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "MG4",
+     "slug": "mg4",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "mg/mg4-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "mg/mg4-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "mg/mg4-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "mg/mg4-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "mg/mg4-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "mg/mg4-verde.jpg"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
