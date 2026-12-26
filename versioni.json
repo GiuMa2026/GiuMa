@@ -180,8 +180,15 @@
     "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.48/BadaMulti.apk",
     "sha256": "6e927d30bd5eb623a6bd0ceeb59add9ce9f8ba3524b957acd87c6fc3e4121a57",
     "size": 2426921,
-    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}}, "myCardroid": {"android": {"note": "MyCardroid 1.6: Metti la tua auto alla prima apertura, foto della tua auto nella schermata, Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.", "sha256": "dd24b81eab801d7abc898bf35cf34efd318580226da8f4c340574bd9b2f7f920", "size": 361035, "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.58/MyCardroid.apk", "versionCode": 7, "versionName": "1.6"
-   }
+    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}}, "myCardroid": {
+  "android": {
+    "note": "MyCardroid 1.7: Metti la tua auto, scegli tu Catalogo auto (Fiat, Dacia, Renault, Citroën, Kia: marca, modello e colore) oppure Foto mia (la tua foto diventa icona con sfondo blu), Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.",
+    "sha256": "57ca681d95dd2c1c0e7cd323f5c4326d7b96341b7820c5f9754412b50adade3b",
+    "size": 373323,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.59/MyCardroid.apk",
+    "versionCode": 8,
+    "versionName": "1.7"
   }
+}
  }
 }
