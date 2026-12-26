@@ -148,6 +148,42 @@
        "immagine": "fiat/600-verde.jpg"
       }
      ]
+    },
+    {
+     "nome": "Panda 2004",
+     "slug": "panda-2004",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "fiat/panda-2004-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "fiat/panda-2004-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "fiat/panda-2004-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "fiat/panda-2004-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "fiat/panda-2004-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "fiat/panda-2004-verde.jpg"
+      }
+     ]
     }
    ]
   },
@@ -746,6 +782,906 @@
        "nome": "Verde",
        "slug": "verde",
        "immagine": "kia/sportage-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Volkswagen",
+   "slug": "volkswagen",
+   "modelli": [
+    {
+     "nome": "Polo",
+     "slug": "polo",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "volkswagen/polo-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "volkswagen/polo-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "volkswagen/polo-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "volkswagen/polo-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "volkswagen/polo-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "volkswagen/polo-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Golf",
+     "slug": "golf",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "volkswagen/golf-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "volkswagen/golf-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "volkswagen/golf-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "volkswagen/golf-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "volkswagen/golf-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "volkswagen/golf-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "T-Roc",
+     "slug": "t-roc",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "volkswagen/t-roc-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "volkswagen/t-roc-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "volkswagen/t-roc-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "volkswagen/t-roc-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "volkswagen/t-roc-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "volkswagen/t-roc-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Tiguan",
+     "slug": "tiguan",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "volkswagen/tiguan-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "volkswagen/tiguan-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "volkswagen/tiguan-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "volkswagen/tiguan-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "volkswagen/tiguan-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "volkswagen/tiguan-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Ford",
+   "slug": "ford",
+   "modelli": [
+    {
+     "nome": "Fiesta",
+     "slug": "fiesta",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "ford/fiesta-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "ford/fiesta-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "ford/fiesta-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "ford/fiesta-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "ford/fiesta-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "ford/fiesta-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Focus",
+     "slug": "focus",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "ford/focus-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "ford/focus-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "ford/focus-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "ford/focus-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "ford/focus-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "ford/focus-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Puma",
+     "slug": "puma",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "ford/puma-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "ford/puma-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "ford/puma-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "ford/puma-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "ford/puma-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "ford/puma-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Kuga",
+     "slug": "kuga",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "ford/kuga-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "ford/kuga-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "ford/kuga-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "ford/kuga-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "ford/kuga-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "ford/kuga-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Toyota",
+   "slug": "toyota",
+   "modelli": [
+    {
+     "nome": "Yaris",
+     "slug": "yaris",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "toyota/yaris-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "toyota/yaris-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "toyota/yaris-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "toyota/yaris-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "toyota/yaris-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "toyota/yaris-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Corolla",
+     "slug": "corolla",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "toyota/corolla-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "toyota/corolla-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "toyota/corolla-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "toyota/corolla-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "toyota/corolla-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "toyota/corolla-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "C-HR",
+     "slug": "c-hr",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "toyota/c-hr-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "toyota/c-hr-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "toyota/c-hr-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "toyota/c-hr-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "toyota/c-hr-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "toyota/c-hr-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "RAV4",
+     "slug": "rav4",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "toyota/rav4-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "toyota/rav4-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "toyota/rav4-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "toyota/rav4-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "toyota/rav4-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "toyota/rav4-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Peugeot",
+   "slug": "peugeot",
+   "modelli": [
+    {
+     "nome": "208",
+     "slug": "208",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "peugeot/208-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "peugeot/208-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "peugeot/208-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "peugeot/208-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "peugeot/208-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "peugeot/208-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "2008",
+     "slug": "2008",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "peugeot/2008-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "peugeot/2008-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "peugeot/2008-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "peugeot/2008-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "peugeot/2008-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "peugeot/2008-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "308",
+     "slug": "308",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "peugeot/308-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "peugeot/308-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "peugeot/308-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "peugeot/308-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "peugeot/308-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "peugeot/308-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "3008",
+     "slug": "3008",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "peugeot/3008-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "peugeot/3008-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "peugeot/3008-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "peugeot/3008-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "peugeot/3008-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "peugeot/3008-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Opel",
+   "slug": "opel",
+   "modelli": [
+    {
+     "nome": "Corsa",
+     "slug": "corsa",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "opel/corsa-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "opel/corsa-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "opel/corsa-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "opel/corsa-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "opel/corsa-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "opel/corsa-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Astra",
+     "slug": "astra",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "opel/astra-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "opel/astra-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "opel/astra-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "opel/astra-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "opel/astra-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "opel/astra-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Mokka",
+     "slug": "mokka",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "opel/mokka-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "opel/mokka-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "opel/mokka-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "opel/mokka-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "opel/mokka-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "opel/mokka-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Grandland",
+     "slug": "grandland",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "opel/grandland-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "opel/grandland-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "opel/grandland-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "opel/grandland-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "opel/grandland-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "opel/grandland-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Hyundai",
+   "slug": "hyundai",
+   "modelli": [
+    {
+     "nome": "i10",
+     "slug": "i10",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "hyundai/i10-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "hyundai/i10-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "hyundai/i10-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "hyundai/i10-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "hyundai/i10-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "hyundai/i10-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "i20",
+     "slug": "i20",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "hyundai/i20-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "hyundai/i20-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "hyundai/i20-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "hyundai/i20-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "hyundai/i20-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "hyundai/i20-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Tucson",
+     "slug": "tucson",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "hyundai/tucson-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "hyundai/tucson-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "hyundai/tucson-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "hyundai/tucson-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "hyundai/tucson-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "hyundai/tucson-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Kona",
+     "slug": "kona",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "hyundai/kona-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "hyundai/kona-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "hyundai/kona-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "hyundai/kona-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "hyundai/kona-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "hyundai/kona-verde.jpg"
       }
      ]
     }
