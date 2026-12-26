@@ -148,12 +148,12 @@
   },
   "checkBudget": {
    "android": {
-    "versionName": "2.1",
-    "versionCode":  12,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.64/CheckBudget.apk",
-    "sha256": "340a29e604b0bc6d1c2bec0616c46a434ff40b1b9157c6bac98554f2d776c049",
+    "versionName": "2.2",
+    "versionCode":  13,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.65/CheckBudget.apk",
+    "sha256": "cbe8279b2aafb30095a14f1b1a679d4ffe72527f13f9d965f08be339d2fc9a80",
     "size": 217598,
-    "note": "Spese mensili: la spesa tolta oggi conta subito nella somma realmente tolta, anche rientrando nell'app rimasta aperta da ieri; le spese future contano dal loro giorno. Cifra costante per sempre, rata maggiore annuale e ultima rata diversa nel mese scelto da te, saldo 31 dicembre trasportato al 1 gennaio."
+    "note": "Spese mensili: regola unica col Promemoria, tutto ciò che oggi ha tolto conta subito nella somma realmente tolta, anche la spesa occasionale di oggi; le future contano dal loro giorno. Cifra costante per sempre, rata maggiore annuale e ultima rata diversa nel mese scelto da te, saldo 31 dicembre trasportato al 1 gennaio."
    }
   },
   "timeSend": {
