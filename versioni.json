@@ -148,12 +148,12 @@
   },
   "checkBudget": {
    "android": {
-    "versionName": "1.9",
-    "versionCode": 10,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.43/CheckBudget.apk",
-    "sha256": "fb77a3a2849566791365c90860529e546b2c3b17bfe3eeaebda2afb94b156811",
+    "versionName": "2.0",
+    "versionCode": 11,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.63/CheckBudget.apk",
+    "sha256": "4ea2dced64e2d61468bde0ffba18faedc6afd40a93d176bad0354606dbfd8060",
     "size": 217598,
-    "note": "Spese mensili tipo mutuo: cifra costante per sempre e rata maggiore annuale fissa nel mese scelto finch\u00e9 elimini tu la spesa. Saldo 31 dicembre trasportato al 1 gennaio senza azzerare."
+    "note": "Spese mensili: la somma in home è solo quella realmente tolta fino a oggi, le spese future del mese contano dal loro giorno. Cifra costante per sempre, rata maggiore annuale e ultima rata diversa nel mese scelto da te, saldo 31 dicembre trasportato al 1 gennaio."
    }
   },
   "timeSend": {
