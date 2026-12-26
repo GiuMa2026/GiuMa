@@ -184,12 +184,12 @@
   "}},
   "myCardroid": {
     "android": {
-      "note": "MyCardroid 1.9: tasti 3D in rilievo che affondano al tocco come pulsanti veri (Radio, Musica, Telefono, Navigatore, Play e Cambia auto), auto in home in un quadrato pieno senza bordo bianco, tasto Navigatore che apre Google Maps o il navigatore del telefono (in auto a fianco quando lo schermo lo permette, tocco per schermo pieno), Catalogo auto con 11 marche oppure Foto mia icona sfondo blu, Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.",
-    "sha256": "288f2fe4322490ad20223b93560fff5db45db69fb83f7c3866f5df37a236cc4f",
+      "note": "MyCardroid 1.10: corretto l'effetto tasti 3D, affonda solo il tasto toccato e gli altri restano fermi in rilievo (Radio, Musica, Telefono, Navigatore, Play e Cambia auto), auto in home in un quadrato pieno senza bordo bianco, tasto Navigatore che apre Google Maps o il navigatore del telefono (in auto a fianco quando lo schermo lo permette, tocco per schermo pieno), Catalogo auto con 11 marche oppure Foto mia icona sfondo blu, Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.",
+    "sha256": "074d0b438f90901f04f2bb333e921ab45e403310b2cb0f9df377c8e19be97859",
     "size": 377419,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.61/MyCardroid.apk",
-    "versionCode": 10,
-      "versionName": "1.9"
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.62/MyCardroid.apk",
+    "versionCode": 11,
+      "versionName": "1.10"
     }
   }
 }
