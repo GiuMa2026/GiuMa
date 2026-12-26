@@ -180,7 +180,7 @@
     "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.48/BadaMulti.apk",
     "sha256": "6e927d30bd5eb623a6bd0ceeb59add9ce9f8ba3524b957acd87c6fc3e4121a57",
     "size": 2426921,
-    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}}, "myCardroid": {"android": {"note": "MyCardroid 1.4: Cerca radio più furba, capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.", "sha256": "635dea07b1c6a83d4ffc594e6b0985eb2401dc2760b651d924542755dc371b08", "size": 356939, "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.56/MyCardroid.apk", "versionCode": 5, "versionName": "1.4"
+    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}}, "myCardroid": {"android": {"note": "MyCardroid 1.5: testi generici per ogni auto, Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.", "sha256": "4653968fb8761e401fe1b273bbef2aff85cbbf425221b1c00589deba100a8e53", "size": 356939, "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.57/MyCardroid.apk", "versionCode": 6, "versionName": "1.5"
    }
   }
  }
