@@ -27,7 +27,7 @@ jobs:
           open('index.html', 'w', encoding='utf-8').write(home)
           raw = open('versioni.json', encoding='utf-8').read()
           before = json.loads(raw)
-          block = '''    "myCardroid": {
+          block = '''"myCardroid": {
             "android": {
               "note": "MyCardroid 1.7: Metti la tua auto, scegli tu Catalogo auto (Fiat, Dacia, Renault, Citro\u00ebn, Kia: marca, modello e colore) oppure Foto mia (la tua foto diventa icona con sfondo blu), Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napul\u00e8 gi\u00e0 in lista, Cartelle musica e rubrica, dentro Android Auto.",
               "sha256": "57ca681d95dd2c1c0e7cd323f5c4326d7b96341b7820c5f9754412b50adade3b",
@@ -37,8 +37,24 @@ jobs:
               "versionName": "1.7"
             }
           }'''
-          new, n = re.subn(r'    "myCardroid": \{.*?\n    \}', lambda m: block, raw, flags=re.S)
-          assert n == 1, n
+          start = raw.index('"myCardroid"')
+          brace = raw.index('{', start)
+          depth = 0; end = None; in_str = False; esc = False
+          for i in range(brace, len(raw)):
+              c = raw[i]
+              if in_str:
+                  if esc: esc = False
+                  elif c == '\\': esc = True
+                  elif c == '"': in_str = False
+              elif c == '"': in_str = True
+              elif c == '{': depth += 1
+              elif c == '}':
+                  depth -= 1
+                  if depth == 0:
+                      end = i; break
+          assert end is not None
+          print('Blocco vecchio inizio:', raw[start:start+120])
+          new = raw[:start] + block + raw[end+1:]
           after = json.loads(new)
           assert len(after['apps']) == 15, len(after['apps'])
           b = copy.deepcopy(before); a = copy.deepcopy(after)
