@@ -1,0 +1,755 @@
+{
+ "versione": 1,
+ "marche": [
+  {
+   "nome": "Fiat",
+   "slug": "fiat",
+   "modelli": [
+    {
+     "nome": "Panda",
+     "slug": "panda",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "fiat/panda-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "fiat/panda-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "fiat/panda-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "fiat/panda-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "fiat/panda-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "fiat/panda-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "500",
+     "slug": "500",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "fiat/500-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "fiat/500-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "fiat/500-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "fiat/500-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "fiat/500-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "fiat/500-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Tipo",
+     "slug": "tipo",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "fiat/tipo-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "fiat/tipo-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "fiat/tipo-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "fiat/tipo-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "fiat/tipo-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "fiat/tipo-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "600",
+     "slug": "600",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "fiat/600-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "fiat/600-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "fiat/600-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "fiat/600-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "fiat/600-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "fiat/600-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Dacia",
+   "slug": "dacia",
+   "modelli": [
+    {
+     "nome": "Sandero",
+     "slug": "sandero",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "dacia/sandero-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "dacia/sandero-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "dacia/sandero-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "dacia/sandero-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "dacia/sandero-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "dacia/sandero-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Sandero Stepway",
+     "slug": "sandero-stepway",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "dacia/sandero-stepway-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "dacia/sandero-stepway-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "dacia/sandero-stepway-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "dacia/sandero-stepway-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "dacia/sandero-stepway-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "dacia/sandero-stepway-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Duster",
+     "slug": "duster",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "dacia/duster-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "dacia/duster-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "dacia/duster-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "dacia/duster-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "dacia/duster-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "dacia/duster-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Jogger",
+     "slug": "jogger",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "dacia/jogger-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "dacia/jogger-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "dacia/jogger-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "dacia/jogger-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "dacia/jogger-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "dacia/jogger-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Renault",
+   "slug": "renault",
+   "modelli": [
+    {
+     "nome": "Clio",
+     "slug": "clio",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "renault/clio-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "renault/clio-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "renault/clio-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "renault/clio-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "renault/clio-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "renault/clio-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Captur",
+     "slug": "captur",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "renault/captur-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "renault/captur-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "renault/captur-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "renault/captur-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "renault/captur-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "renault/captur-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Austral",
+     "slug": "austral",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "renault/austral-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "renault/austral-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "renault/austral-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "renault/austral-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "renault/austral-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "renault/austral-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Kangoo",
+     "slug": "kangoo",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "renault/kangoo-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "renault/kangoo-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "renault/kangoo-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "renault/kangoo-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "renault/kangoo-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "renault/kangoo-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Citroën",
+   "slug": "citroen",
+   "modelli": [
+    {
+     "nome": "C3",
+     "slug": "c3",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "citroen/c3-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "citroen/c3-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "citroen/c3-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "citroen/c3-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "citroen/c3-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "citroen/c3-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "C3 Aircross",
+     "slug": "c3-aircross",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "citroen/c3-aircross-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "citroen/c3-aircross-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "citroen/c3-aircross-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "citroen/c3-aircross-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "citroen/c3-aircross-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "citroen/c3-aircross-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "C4",
+     "slug": "c4",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "citroen/c4-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "citroen/c4-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "citroen/c4-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "citroen/c4-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "citroen/c4-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "citroen/c4-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Berlingo",
+     "slug": "berlingo",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "citroen/berlingo-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "citroen/berlingo-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "citroen/berlingo-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "citroen/berlingo-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "citroen/berlingo-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "citroen/berlingo-verde.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Kia",
+   "slug": "kia",
+   "modelli": [
+    {
+     "nome": "Picanto",
+     "slug": "picanto",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "kia/picanto-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "kia/picanto-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "kia/picanto-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "kia/picanto-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "kia/picanto-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "kia/picanto-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Stonic",
+     "slug": "stonic",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "kia/stonic-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "kia/stonic-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "kia/stonic-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "kia/stonic-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "kia/stonic-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "kia/stonic-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Ceed",
+     "slug": "ceed",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "kia/ceed-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "kia/ceed-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "kia/ceed-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "kia/ceed-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "kia/ceed-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "kia/ceed-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "Sportage",
+     "slug": "sportage",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "kia/sportage-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "kia/sportage-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "kia/sportage-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "kia/sportage-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "kia/sportage-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "kia/sportage-verde.jpg"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
