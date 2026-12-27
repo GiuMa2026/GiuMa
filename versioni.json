@@ -158,18 +158,18 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.6", "versionCode": 13,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.74/TimeSend.apk",
-    "sha256": "8cea20beda4ed8835ee6d6b7a0dedfe249c2d9b1b2fce6b1b9f7b9ba2cae4f34",
+    "versionName": "2.7", "versionCode": 14,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.75/TimeSend.apk",
+    "sha256": "922e2d1e2df8e5f5c807d7f8f11a9ce71b734ca03731cda42cba9d16240262f0",
     "size": 1010284,
-    "note": "TimeSend 2.6: sfondo onde blu scelto da Maurizio, tasti 3D singoli, logo originale; Elimina Android con conferma Sì/No; Windows solo .exe."
+    "note": "TimeSend 2.7: correzione onde blu visibili dietro le schede trasparenti, Android e Windows."
    },
    "windows": {
-    "version": "2.6.0",
-      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.74/TimeSend-Setup.exe",
-      "sha256": "56b5490b0c0dc14c0e12672ce386252a68851efd7d63eeee1ce18faf75e2d7a4",
+    "version": "2.7.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.75/TimeSend-Setup.exe",
+      "sha256": "cb303b41377f31244423258f149b5f92cbc3d8af1a46e96d2d4e573f6a373249",
       "size": 110537892,
-    "note": "TimeSend 2.6: sfondo onde blu scelto da Maurizio, tasti 3D singoli, logo originale; Elimina Android con conferma Sì/No; Windows solo .exe."
+    "note": "TimeSend 2.7: correzione onde blu visibili dietro le schede trasparenti, Android e Windows."
    }
   },
   "badaMulti": {
