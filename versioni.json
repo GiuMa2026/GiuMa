@@ -183,12 +183,11 @@
     "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}},
     "myCardroid": {
     "android": {
-      "note": "MyCardroid 1.10: corretto l'effetto tasti 3D, affonda solo il tasto toccato e gli altri restano fermi in rilievo (Radio, Musica, Telefono, Navigatore, Play e Cambia auto), auto in home in un quadrato pieno senza bordo bianco, tasto Navigatore che apre Google Maps o il navigatore del telefono (in auto a fianco quando lo schermo lo permette, tocco per schermo pieno), Catalogo auto con 11 marche oppure Foto mia icona sfondo blu, Cerca radio capisce i nomi come li scrivi tu (es. Bella e Monella), RTL 102.5 Napulè già in lista, Cartelle musica e rubrica, dentro Android Auto.",
-    "sha256": "074d0b438f90901f04f2bb333e921ab45e403310b2cb0f9df377c8e19be97859",
-    "size": 377419,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.62/MyCardroid.apk",
-    "versionCode": 11,
-      "versionName": "1.10"
+      "note": "MyCardroid 1.11: nuovo sfondo aurora boreale, con l'auto scelta grande in basso a destra.",
+    "sha256": "7133a2f81b8dbc419d7bc9361d51a4d5a9b72a16483a99a9ea6ea91c3fa16f42",
+    "size": 672409,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.68/MyCardroid.apk",
+    "versionCode": 12,      "versionName": "1.11"
     }
   }
 }
