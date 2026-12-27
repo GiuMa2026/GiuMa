@@ -158,19 +158,19 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.0",
-    "versionCode": 7,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.66/TimeSend.apk",
-    "sha256": "0682e74e25a88150b433768fdb67c4ce7c584cbc050e7624fb62b3ca9247edc9",
+    "versionName": "2.1",
+      "versionCode": 8,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.69/TimeSend.apk",
+    "sha256": "6c4ed0e9f8ebd7f236c3c430e87d93e301354d08a050805b272453b645d89e61",
     "size": 870957,
-    "note": "TimeSend 2.0: reparti Costruzioni/Finitura, mansione scelta nel foglio tra tutte, scheda Riparazioni e Rapporti riparazioni in ufficio, voci nuova attivazione/attivazione avvenuta, Elimina attivazioni e commesse chiuse archiviate, telefono tutto visibile, credenziali Officina/Ufficio e indicazione aperta da."
+    "note": "TimeSend 2.1: se apre l'ufficio la cartella riporta Aperta da: Ufficio · Reparto Ufficio, senza scelta Costruzioni/Finitura e senza mansione; se apre l'operatore riporta nome e reparto suo Costruzioni/Finitura. Cartelle ufficio esistenti migrate a Reparto Ufficio in cartella, dettaglio, PDF ed Excel."
    },
    "windows": {
-    "version": "2.0.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.66/TimeSend-Setup.exe",
-    "sha256": "abe2d75c7a42927e7cf8cdf8142c4eb4cb054abdc7afe864ce1fa677972c17ef",
-    "size": 110401999,
-    "note": "TimeSend 2.0: reparti Costruzioni/Finitura, mansione scelta nel foglio tra tutte, scheda Riparazioni e Rapporti riparazioni in ufficio, voci nuova attivazione/attivazione avvenuta, Elimina attivazioni e commesse chiuse archiviate, telefono tutto visibile, credenziali Officina/Ufficio e indicazione aperta da."
+    "version": "2.1.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.69/TimeSend-Setup.exe",
+      "sha256": "65d9af092d088c4b054e64e79639d65caf116c9725c5380a046eb4343e929604",
+      "size": 110402214,
+    "note": "TimeSend 2.1: se apre l'ufficio la cartella riporta Aperta da: Ufficio · Reparto Ufficio, senza scelta Costruzioni/Finitura e senza mansione; se apre l'operatore riporta nome e reparto suo Costruzioni/Finitura. Cartelle ufficio esistenti migrate a Reparto Ufficio in cartella, dettaglio, PDF ed Excel."
    }
   },
   "badaMulti": {
