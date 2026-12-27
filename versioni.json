@@ -158,18 +158,18 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.8", "versionCode": 15,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.76/TimeSend.apk",
-    "sha256": "ae4376bffe85b8ce4a68d4b4d181b22ef969c58297589984b713680e8e393ff1",
-    "size": 1014380,
-    "note": "TimeSend 2.8: onde blu più visibili, scritta TimeSend in alto a destra, bordo logo argento, Android e Windows."
+    "versionName": "2.9", "versionCode": 16,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.77/TimeSend.apk",
+    "sha256": "fb125d425084f26cabc0ac685949181222c780416e2c6b4d83f8e9a4342326e2",
+    "size": 1145452,
+    "note": "TimeSend 2.9: sfondo onde blu esatto incorporato Android/Windows, scritte leggibili, TimeSend alto destra, bordo logo argento."
    },
    "windows": {
-    "version": "2.8.0",
-      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.76/TimeSend-Setup.exe",
-      "sha256": "3541cb5c9a04b804464c0f6a6ecc7d51c230f502629e7b6714d2af59943d8486",
-      "size": 110538031,
-    "note": "TimeSend 2.8: onde blu più visibili, scritta TimeSend in alto a destra, bordo logo argento, Android e Windows."
+    "version": "2.9.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.77/TimeSend-Setup.exe",
+      "sha256": "0ea5978f9c8d22fbe3c5f5ef6ad1ae4c299a890f9d960c510c0eaccf15078273",
+      "size": 110671872,
+    "note": "TimeSend 2.9: sfondo onde blu esatto incorporato Android/Windows, scritte leggibili, TimeSend alto destra, bordo logo argento."
    }
   },
   "badaMulti": {
