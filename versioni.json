@@ -94,19 +94,19 @@
   },
   "pneusEdit": {
    "android": {
-    "versionName": "7.13",
-    "versionCode": 37,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.51/PneusEdit.apk",
-    "sha256": "deeccddcafec5f303f374598d65875765923510f894ef67177f6f11128dc8d73",
+    "versionName": "7.14",
+    "versionCode": 38,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.67/PneusEdit.apk",
+    "sha256": "93c9e7da67ea588cdf1341281c5c80f99f2c990658ce6e7f8947118fd7bd82af",
     "size": 1127794,
-    "note": "Aggiornamento Pneus Edit Android 7.13: Terzo modulatore V2 con quattro 21 e cerchio 1."
+    "note": "Aggiornamento Pneus Edit Android 7.14: Riduci/ingrandisci i componenti, i numeri che girano restano visibili."
    },
    "windows": {
-    "version": "7.13.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.51/PneusEdit-Setup.exe",
-    "sha256": "620040dac878a07b6d47fb12df23b1e4923b119721e1779529d547c45f3f8f5a",
-    "size": 105908512,
-    "note": "Aggiornamento Pneus Edit Windows 7.13.0: Terzo modulatore V2 con quattro 21 e cerchio 1."
+    "version": "7.14.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.67/PneusEdit-Setup.exe",
+    "sha256": "33dc6c955d2959e7a535a968020c27bd62c7df976602e52f89ea3767449ff25c",
+    "size": 105891929,
+    "note": "Aggiornamento Pneus Edit Windows 7.14.0: Riduci/ingrandisci i componenti, i numeri che girano restano visibili."
    }
   },
   "paramTrailer": {
