@@ -182,11 +182,11 @@
     "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}},
     "myCardroid": {
     "android": {
-      "note": "MyCardroid 1.11: nuovo sfondo aurora boreale, con l'auto scelta grande in basso a destra.",
-    "sha256": "7133a2f81b8dbc419d7bc9361d51a4d5a9b72a16483a99a9ea6ea91c3fa16f42",
-    "size": 672409,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.68/MyCardroid.apk",
-    "versionCode": 12,      "versionName": "1.11"
+      "note": "MyCardroid 1.12: sfondo aurora tutto schermo telefono e Android Auto, auto scelta ritagliata sul contorno niente rettangolo.",
+    "sha256": "1ebed40abfb0c827eef97b91eea77b02742a0d8950ec989eec0f0b0234775e81",
+    "size": 676505,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.79/MyCardroid.apk",
+    "versionCode": 13,      "versionName": "1.12"
     }
   }
 }
