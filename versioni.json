@@ -158,18 +158,18 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.3", "versionCode": 10,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.71/TimeSend.apk",
-    "sha256": "48587c7771e7bbdcd33e15869e7704ca6465c09c3545c9fc103a7e606ed6b457",
+    "versionName": "2.4", "versionCode": 11,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.72/TimeSend.apk",
+    "sha256": "7e1ea5bcd7268ec5e477aea9a69432c8dea44cb6f0fcecce1b240ae544641225",
     "size": 875053,
-    "note": "TimeSend 2.3: presentazione Menu Info TimeSend By Giuliano Maurizio."
+    "note": "TimeSend 2.4: in Le mie riparazioni tasti Correggi ed Elimina; Windows aggiorna con installer .exe, mai APK."
    },
    "windows": {
-    "version": "2.3.0",
-      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.71/TimeSend-Setup.exe",
-      "sha256": "e905d6c1b19705da2388cba899791b1fd39b457d993cc71d8946b54829fc68e0",
-      "size": 110403650,
-    "note": "TimeSend 2.3: presentazione Menu Info TimeSend By Giuliano Maurizio."
+    "version": "2.4.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.72/TimeSend-Setup.exe",
+      "sha256": "ecd3d2cf5c1d63540cebf621079fa26a8c8306fd2e7317374da415a7042de6b0",
+      "size": 110404234,
+    "note": "TimeSend 2.4: in Le mie riparazioni tasti Correggi ed Elimina; Windows aggiorna con installer .exe, mai APK."
    }
   },
   "badaMulti": {
