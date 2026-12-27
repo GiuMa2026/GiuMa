@@ -158,18 +158,18 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.5", "versionCode": 12,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.73/TimeSend.apk",
-    "sha256": "55a9d97abcc6015c9d886ec3b776d5aa7c84058ac5aa2f26f0b9184daed66f00",
-    "size": 875053,
-    "note": "TimeSend 2.5: sfondo blu, tasti 3D che si schiacciano solo quello toccato, logo originale; Elimina riparazione Android con conferma Sì/No; Windows aggiorna solo .exe."
+    "versionName": "2.6", "versionCode": 13,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.74/TimeSend.apk",
+    "sha256": "8cea20beda4ed8835ee6d6b7a0dedfe249c2d9b1b2fce6b1b9f7b9ba2cae4f34",
+    "size": 1010284,
+    "note": "TimeSend 2.6: sfondo onde blu scelto da Maurizio, tasti 3D singoli, logo originale; Elimina Android con conferma Sì/No; Windows solo .exe."
    },
    "windows": {
-    "version": "2.5.0",
-      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.73/TimeSend-Setup.exe",
-      "sha256": "9c1e504c0bdf172248a9ab9f113b8347bf9434dc74c10c80d8b0211b7d66faf3",
-      "size": 110404781,
-    "note": "TimeSend 2.5: sfondo blu, tasti 3D che si schiacciano solo quello toccato, logo originale; Elimina riparazione Android con conferma Sì/No; Windows aggiorna solo .exe."
+    "version": "2.6.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.74/TimeSend-Setup.exe",
+      "sha256": "56b5490b0c0dc14c0e12672ce386252a68851efd7d63eeee1ce18faf75e2d7a4",
+      "size": 110537892,
+    "note": "TimeSend 2.6: sfondo onde blu scelto da Maurizio, tasti 3D singoli, logo originale; Elimina Android con conferma Sì/No; Windows solo .exe."
    }
   },
   "badaMulti": {
