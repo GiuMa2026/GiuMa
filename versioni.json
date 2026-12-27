@@ -158,18 +158,18 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.4", "versionCode": 11,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.72/TimeSend.apk",
-    "sha256": "7e1ea5bcd7268ec5e477aea9a69432c8dea44cb6f0fcecce1b240ae544641225",
+    "versionName": "2.5", "versionCode": 12,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.73/TimeSend.apk",
+    "sha256": "55a9d97abcc6015c9d886ec3b776d5aa7c84058ac5aa2f26f0b9184daed66f00",
     "size": 875053,
-    "note": "TimeSend 2.4: in Le mie riparazioni tasti Correggi ed Elimina; Windows aggiorna con installer .exe, mai APK."
+    "note": "TimeSend 2.5: sfondo blu, tasti 3D che si schiacciano solo quello toccato, logo originale; Elimina riparazione Android con conferma Sì/No; Windows aggiorna solo .exe."
    },
    "windows": {
-    "version": "2.4.0",
-      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.72/TimeSend-Setup.exe",
-      "sha256": "ecd3d2cf5c1d63540cebf621079fa26a8c8306fd2e7317374da415a7042de6b0",
-      "size": 110404234,
-    "note": "TimeSend 2.4: in Le mie riparazioni tasti Correggi ed Elimina; Windows aggiorna con installer .exe, mai APK."
+    "version": "2.5.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.73/TimeSend-Setup.exe",
+      "sha256": "9c1e504c0bdf172248a9ab9f113b8347bf9434dc74c10c80d8b0211b7d66faf3",
+      "size": 110404781,
+    "note": "TimeSend 2.5: sfondo blu, tasti 3D che si schiacciano solo quello toccato, logo originale; Elimina riparazione Android con conferma Sì/No; Windows aggiorna solo .exe."
    }
   },
   "badaMulti": {
