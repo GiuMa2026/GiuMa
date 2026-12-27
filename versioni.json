@@ -182,11 +182,11 @@
     "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}},
     "myCardroid": {
     "android": {
-      "note": "MyCardroid 1.15: tasti sottili 3x2, tasto La mia app: ogni utente sceglie la sua app, auto visibile intera.",
-    "sha256": "7471dc2274e63df836843919ec6488edc6ffb757484eb89dd05fef655177fafc",
+      "note": "MyCardroid 1.16: note scritte intere nei tasti.",
+    "sha256": "a3e0537ee96adedf670f9b66ff778d554b1ec95e1ba9dcd2706ddeb6b46fa742",
     "size": 680601,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.82/MyCardroid.apk",
-    "versionCode": 16, "versionName": "1.15"
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.83/MyCardroid.apk",
+    "versionCode": 17, "versionName": "1.16"
     }
   }
 }
