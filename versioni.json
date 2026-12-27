@@ -158,19 +158,18 @@
   },
   "timeSend": {
    "android": {
-    "versionName": "2.2",
-      "versionCode": 9,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.70/TimeSend.apk",
-    "sha256": "1305ca7e74b5850b454c68bc39e5c1e6f8031637daff8d3cfad4c73845be28eb",
+    "versionName": "2.3", "versionCode": 10,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.71/TimeSend.apk",
+    "sha256": "48587c7771e7bbdcd33e15869e7704ca6465c09c3545c9fc103a7e606ed6b457",
     "size": 875053,
-    "note": "TimeSend 2.2: ufficio senza Foglio ore, al suo posto Archivio riparazione. In Rapporti riparazioni Archivia scheda o cartella: sparisce all'operatore senza notifica. Riparazioni seguono Cliente + Targa o VIN, qualsiasi operatore, stessa cartella senza doppione, nome operatore su ogni scheda. In Archivio riparazione e Commesse chiuse archivio, Elimina avvisa prima di salvare PDF o Excel."
+    "note": "TimeSend 2.3: presentazione Menu Info TimeSend By Giuliano Maurizio."
    },
    "windows": {
-    "version": "2.2.0",
-      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.70/TimeSend-Setup.exe",
-      "sha256": "8fa1a7032b7a73cc0a1e3f69d0db808786945f8a1b1ec3dc98db32d07318e2a7",
-      "size": 110403429,
-    "note": "TimeSend 2.2: ufficio senza Foglio ore, al suo posto Archivio riparazione. In Rapporti riparazioni Archivia scheda o cartella: sparisce all'operatore senza notifica. Riparazioni seguono Cliente + Targa o VIN, qualsiasi operatore, stessa cartella senza doppione, nome operatore su ogni scheda. In Archivio riparazione e Commesse chiuse archivio, Elimina avvisa prima di salvare PDF o Excel."
+    "version": "2.3.0",
+      "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.71/TimeSend-Setup.exe",
+      "sha256": "e905d6c1b19705da2388cba899791b1fd39b457d993cc71d8946b54829fc68e0",
+      "size": 110403650,
+    "note": "TimeSend 2.3: presentazione Menu Info TimeSend By Giuliano Maurizio."
    }
   },
   "badaMulti": {
