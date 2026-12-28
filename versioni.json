@@ -159,5 +159,16 @@
     "versionCode": 18, "versionName": "1.17"
     }
   }
-}
+,
+    "giumaIpTv": {
+      "android": {
+        "versionName": "1.2",
+        "versionCode": 3,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.94/GiuMaIpTV.apk",
+        "sha256": "8f40a3a5754bab0c05a66b9d247328000709c943fa4d314f4e2df3f4a2185ffa",
+        "size": 292718,
+        "note": "GiuMaIpTV 1.2: canali ufficiali, Aggiungi lista, Mirroring."
+      }
+    }
+  }
 }
