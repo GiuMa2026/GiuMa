@@ -111,19 +111,19 @@
   },
   "paramTrailer": {
    "android": {
-    "versionName": "1.12",
-   "versionCode": 13,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.84/ParamTrailer.apk",
-    "sha256": "171bd8dfdff1f9a804d6b83ea1b86a8e4a593d926927d22db9b2fe49a01c742f",
-    "size": 550890,
-    "note": "Aggiornamento ParamTrailer Android 1.12: Cilindri freno Tipo Singolo/Doppio, tendine 1-4 asse, assi oltre bianchi."
+    "versionName": "1.13",
+   "versionCode": 14,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.85/ParamTrailer.apk",
+    "sha256": "7e9b13a3d81e1534fd288c67a0049606b2fbf7336fb151d311def54b65f55273",
+    "size": 550894,
+    "note": "Aggiornamento ParamTrailer Android 1.13: Cilindri freno, scheda nuova forzata."
   },
   "windows": {
-   "version": "1.12.0",
-   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.84/ParamTrailer-Setup.exe",
-   "sha256": "d32c95bfc0fd5ed7152e1f472bab809e44a18c837ab5c326ae4c661fde5e9562",
-   "size": 104931281,
-   "note": "Aggiornamento ParamTrailer Windows 1.12.0: Cilindri freno Tipo Singolo/Doppio, tendine 1-4 asse, assi oltre bianchi."
+   "version": "1.13.0",
+   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.85/ParamTrailer-Setup.exe",
+   "sha256": "19d3ea170071c768906194640e7544332378b21316f0b15fc54a46eb5c25a890",
+   "size": 104931282,
+   "note": "Aggiornamento ParamTrailer Windows 1.13.0: Cilindri freno, scheda nuova forzata."
    }
   },
   "paramTrailerPro": {
