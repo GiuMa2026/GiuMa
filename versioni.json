@@ -128,19 +128,19 @@
   },
   "paramTrailerPro": {
    "android": {
-    "versionName": "1.2",
-    "versionCode": 3,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.08/ParamTrailerPro.apk",
-    "sha256": "4ec9458a80225d9982e8d5f0282065a1a7440d60ae17c61da171f3a74a2261dd",
-    "size": 727176,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.2."
+    "versionName": "1.3",
+    "versionCode":  4,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.86/ParamTrailerPro.apk",
+    "sha256": "d43714f1962cfd35606b1672663694015d4ac316b0d33b4d21a3640303cbc616",
+    "size": 727179,
+    "note": "Aggiornamento ParamTrailer Pro Android 1.3: Cilindri freno, Tipo Singolo/Doppio, tendine 1-4 asse."
    },
    "windows": {
-    "version": "1.2.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.08/ParamTrailerPro-Setup.exe",
-    "sha256": "41d8ade0f2ba88247e1aaf714da0871d0d236953ee428088b65489608e25104e",
-    "size": 108857309,
-    "note": "Aggiornamento ParamTrailer Pro Windows 1.2.0."
+    "version": "1.3.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.86/ParamTrailerPro-Setup.exe",
+    "sha256": "4a9c1601a4ffbee58bedb2430c932632bdcefa1278c80df0976a243e3f4e765f",
+    "size": 105157909,
+    "note": "Aggiornamento ParamTrailer Pro Windows 1.3.0: Cilindri freno, Tipo Singolo/Doppio, tendine 1-4 asse."
    }
   },
   "dolceTeglia": {
