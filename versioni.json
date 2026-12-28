@@ -111,36 +111,35 @@
   },
   "paramTrailer": {
    "android": {
-    "versionName": "1.14",
-   "versionCode": 15,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.88/ParamTrailer.apk",
-    "sha256": "b8e23ddf7ade95e46d4ff1a28e1c05e8e2db687bd4c60b6a2ae3760206220066",
+    "versionName": "1.15",      "versionCode": 16,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.90/ParamTrailer.apk",
+    "sha256": "fdaa965d9f930e0e5403c40bb2f7497bf70adf282779ac84f7bc496bb6a45ecf",
     "size": 550894,
-    "note": "Aggiornamento ParamTrailer Android 1.14: Note ufficio vede solo assi esistenti."
+    "note": "Aggiornamento ParamTrailer Android 1.15: ogni asse ha il suo Singolo/Doppio."
   },
   "windows": {
-   "version": "1.14.0",
-   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.88/ParamTrailer-Setup.exe",
-   "sha256": "31a0c6b214c089bc0296d28eba32d34d2790e520b5aed8c4bf56c61cae77df0c",
-   "size": 104952067,
-   "note": "Aggiornamento ParamTrailer Windows 1.14.0: Note ufficio vede solo assi esistenti."
+   "version": "1.15.0",
+   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.90/ParamTrailer-Setup.exe",
+   "sha256": "fc1a1766a563336a74089b499b8bc15b2632c4b1cd59b4d36741884b4dca3173",
+   "size": 104935925,
+   "note": "Aggiornamento ParamTrailer Windows 1.15.0: ogni asse ha il suo Singolo/Doppio."
    }
   },
   "paramTrailerPro": {
    "android": {
-    "versionName": "1.4",
-    "versionCode":  5,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.87/ParamTrailerPro.apk",
-    "sha256": "9ddfd5230a8b73c81f2860d2f104080f6865e6eb829dcd8e25030faec34278e3",
+    "versionName": "1.5",
+    "versionCode":6,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.89/ParamTrailerPro.apk",
+    "sha256": "5d9b74a6014fd2f26ba8412c5c10bec2f5018187b3fecd5512cf1f5b33544b73",
     "size": 727179,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.4: Note ufficio vede solo assi esistenti."
+    "note": "Aggiornamento ParamTrailer Pro Android 1.5: ogni asse ha il suo Singolo/Doppio."
    },
    "windows": {
-    "version": "1.4.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.87/ParamTrailerPro-Setup.exe",
-    "sha256": "94504fef420735dadc21732491af390e33273c365a204f9b2e29e43b53075ca5",
-    "size": 105132610,
-    "note": "Aggiornamento ParamTrailer Pro Windows 1.4.0: Note ufficio vede solo assi esistenti."
+    "version": "1.5.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.89/ParamTrailerPro-Setup.exe",
+    "sha256": "799e98bd17480f1b630c00c7d5f7b6affca52ea3cddff296bdd79204d061db39",
+    "size": 105177452,
+    "note": "Aggiornamento ParamTrailer Pro Windows 1.5.0: ogni asse ha il suo Singolo/Doppio."
    }
   },
   "dolceTeglia": {
