@@ -161,14 +161,11 @@
   }
 ,
     
-    "giumaIpTv": {
-    "android": {
-      "versionName": "1.7",
-      "versionCode": 8,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.97/GiuMaIpTV.apk",
-        "sha256": "53d2266a300ce7832e7f83ae2cec645c828218c80b330fea0d02d8eab82b53fc",
+    "giumaIpTv": {"android": {"versionName": "1.8","versionCode": 9,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.98/GiuMaIpTV.apk",
+        "sha256": "6993d514921bd915213c27994e037a31938522fa80e008ecce8306dae7373f1f",
         "size": 313261,
-        "note": "GiuMaIpTV 1.7: gruppi in Mia lista."
+        "note": "GiuMaIpTV 1.8: canali ufficiali e Mia lista visibili."
       }
     }
   }
