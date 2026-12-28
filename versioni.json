@@ -161,11 +161,11 @@
   }
 ,
     
-    "giumaIpTv": {"android": {"versionName": "2.0","versionCode": 11,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.00/GiuMaIpTV.apk",
-        "sha256": "90e1a5810115d5523d27d66466b847591605cb56db62810ac40bd0223bbacd03",
+    "giumaIpTv": {"android": {"versionName": "2.1","versionCode": 12,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.01/GiuMaIpTV.apk",
+        "sha256": "6f8108f25b46f11b06913efc62fdcab9e4b339ba0902fa12d7a3667cd12c3c6e",
         "size": 3154365,
-        "note": "GiuMaIpTV 2.0: riproduzione con ExoPlayer."
+        "note": "GiuMaIpTV 2.1: corretta la chiusura dell'app, prima non si chiudeva correttamente."
       }
     }
   }
