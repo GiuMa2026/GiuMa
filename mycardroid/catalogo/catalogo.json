@@ -198,32 +198,32 @@
       {
        "nome": "Bianco",
        "slug": "bianco",
-       "immagine": "dacia/sandero-bianco-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-bianco.jpg"
       },
       {
        "nome": "Nero",
        "slug": "nero",
-       "immagine": "dacia/sandero-nero-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-nero.jpg"
       },
       {
        "nome": "Grigio",
        "slug": "grigio",
-       "immagine": "dacia/sandero-grigio-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-grigio.jpg"
       },
       {
        "nome": "Rosso",
        "slug": "rosso",
-       "immagine": "dacia/sandero-rosso-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-rosso.jpg"
       },
       {
        "nome": "Blu",
        "slug": "blu",
-       "immagine": "dacia/sandero-blu-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-blu.jpg"
       },
       {
        "nome": "Verde",
        "slug": "verde",
-       "immagine": "dacia/sandero-verde-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-verde.jpg"
       }
      ]
     },
@@ -234,32 +234,32 @@
       {
        "nome": "Bianco",
        "slug": "bianco",
-       "immagine": "dacia/sandero-stepway-bianco-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-stepway-bianco.jpg"
       },
       {
        "nome": "Nero",
        "slug": "nero",
-       "immagine": "dacia/sandero-stepway-nero-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-stepway-nero.jpg"
       },
       {
        "nome": "Grigio",
        "slug": "grigio",
-       "immagine": "dacia/sandero-stepway-grigio-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-stepway-grigio.jpg"
       },
       {
        "nome": "Rosso",
        "slug": "rosso",
-       "immagine": "dacia/sandero-stepway-rosso-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-stepway-rosso.jpg"
       },
       {
        "nome": "Blu",
        "slug": "blu",
-       "immagine": "dacia/sandero-stepway-blu-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-stepway-blu.jpg"
       },
       {
        "nome": "Verde",
        "slug": "verde",
-       "immagine": "dacia/sandero-stepway-verde-nuovo-logo.jpg"
+       "immagine": "dacia/sandero-stepway-verde.jpg"
       }
      ]
     },
@@ -270,32 +270,32 @@
       {
        "nome": "Bianco",
        "slug": "bianco",
-       "immagine": "dacia/duster-bianco-nuovo-logo.jpg"
+       "immagine": "dacia/duster-bianco.jpg"
       },
       {
        "nome": "Nero",
        "slug": "nero",
-       "immagine": "dacia/duster-nero-nuovo-logo.jpg"
+       "immagine": "dacia/duster-nero.jpg"
       },
       {
        "nome": "Grigio",
        "slug": "grigio",
-       "immagine": "dacia/duster-grigio-nuovo-logo.jpg"
+       "immagine": "dacia/duster-grigio.jpg"
       },
       {
        "nome": "Rosso",
        "slug": "rosso",
-       "immagine": "dacia/duster-rosso-nuovo-logo.jpg"
+       "immagine": "dacia/duster-rosso.jpg"
       },
       {
        "nome": "Blu",
        "slug": "blu",
-       "immagine": "dacia/duster-blu-nuovo-logo.jpg"
+       "immagine": "dacia/duster-blu.jpg"
       },
       {
        "nome": "Verde",
        "slug": "verde",
-       "immagine": "dacia/duster-verde-nuovo-logo.jpg"
+       "immagine": "dacia/duster-verde.jpg"
       }
      ]
     },
@@ -306,32 +306,32 @@
       {
        "nome": "Bianco",
        "slug": "bianco",
-       "immagine": "dacia/jogger-bianco-nuovo-logo.jpg"
+       "immagine": "dacia/jogger-bianco.jpg"
       },
       {
        "nome": "Nero",
        "slug": "nero",
-       "immagine": "dacia/jogger-nero-nuovo-logo.jpg"
+       "immagine": "dacia/jogger-nero.jpg"
       },
       {
        "nome": "Grigio",
        "slug": "grigio",
-       "immagine": "dacia/jogger-grigio-nuovo-logo.jpg"
+       "immagine": "dacia/jogger-grigio.jpg"
       },
       {
        "nome": "Rosso",
        "slug": "rosso",
-       "immagine": "dacia/jogger-rosso-nuovo-logo.jpg"
+       "immagine": "dacia/jogger-rosso.jpg"
       },
       {
        "nome": "Blu",
        "slug": "blu",
-       "immagine": "dacia/jogger-blu-nuovo-logo.jpg"
+       "immagine": "dacia/jogger-blu.jpg"
       },
       {
        "nome": "Verde",
        "slug": "verde",
-       "immagine": "dacia/jogger-verde-nuovo-logo.jpg"
+       "immagine": "dacia/jogger-verde.jpg"
       }
      ]
     }
@@ -2432,6 +2432,42 @@
        "nome": "Verde",
        "slug": "verde",
        "immagine": "audi/q3-verde.jpg"
+      }
+     ]
+    },
+    {
+     "nome": "A4",
+     "slug": "a4",
+     "colori": [
+      {
+       "nome": "Bianco",
+       "slug": "bianco",
+       "immagine": "audi/a4-bianco.jpg"
+      },
+      {
+       "nome": "Nero",
+       "slug": "nero",
+       "immagine": "audi/a4-nero.jpg"
+      },
+      {
+       "nome": "Grigio",
+       "slug": "grigio",
+       "immagine": "audi/a4-grigio.jpg"
+      },
+      {
+       "nome": "Rosso",
+       "slug": "rosso",
+       "immagine": "audi/a4-rosso.jpg"
+      },
+      {
+       "nome": "Blu",
+       "slug": "blu",
+       "immagine": "audi/a4-blu.jpg"
+      },
+      {
+       "nome": "Verde",
+       "slug": "verde",
+       "immagine": "audi/a4-verde.jpg"
       }
      ]
     }
