@@ -163,12 +163,12 @@
     
     "giumaIpTv": {
       "android": {
-        "versionName": "1.3",
-        "versionCode": 4,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.94/GiuMaIpTV.apk",
-        "sha256": "9bd0ffd4b0ba2e749b62a5ceb8f60af7b6ca94f8e3d460c45534c3eecf08ee96",
-        "size": 296877,
-        "note": "GiuMaIpTV 1.3: canali ufficiali, Aggiungi lista, Mirroring, tasti 3D."
+        "versionName": "1.4",
+        "versionCode": 5,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.95/GiuMaIpTV.apk",
+        "sha256": "f0d85a198a24e8fd4840fd9212ad1fd886efe4f15bdf0ce498598872d1a32a22",
+        "size": 300973,
+        "note": "GiuMaIpTV 1.4: canali ufficiali, Aggiungi lista, Carica file txt/m3u, Mirroring, tasti 3D."
       }
     }
   }
