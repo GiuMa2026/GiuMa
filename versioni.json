@@ -162,13 +162,13 @@
 ,
     
     "giumaIpTv": {
-      "android": {
-        "versionName": "1.5",
-        "versionCode": 6,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.96/GiuMaIpTV.apk",
-        "sha256": "bd081d07a6f6dd6c0a21aeb6a9b0f39f568a72722e057deaedc1816c5eb50f10",
+    "android": {
+      "versionName": "1.7",
+      "versionCode": 8,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.97/GiuMaIpTV.apk",
+        "sha256": "53d2266a300ce7832e7f83ae2cec645c828218c80b330fea0d02d8eab82b53fc",
         "size": 313261,
-        "note": "GiuMaIpTV 1.5: limite file txt/m3u 40 MB e autoaggiornamento."
+        "note": "GiuMaIpTV 1.7: gruppi in Mia lista."
       }
     }
   }
