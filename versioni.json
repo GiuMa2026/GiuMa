@@ -57,19 +57,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.70",
-    "versionCode": 78,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit.apk",
-    "sha256": "5ea7be56da184802ca9d2dc60e3153adcb141feb1d4ffea9d8b461b8b84d6610",
+    "versionName": "2.71",
+    "versionCode": 79,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.92/EditCircuit.apk",
+    "sha256": "565bd7bc307db2ac7fffdfff0d9db15d50c569e5906bd34fc24e71f7c38d6cc7",
     "size": 1034555,
-    "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
+    "note": "Nel menu componenti il simbolo non copre più il titolo."
    },
    "windows": {
-    "version": "2.70.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.38/EditCircuit-Setup.exe",
-    "sha256": "1bd96785806cfa12745ed83f5b4934c5825e87d5bd72224fe9288248efd19e63",
-    "size": 106103697,
-    "note": "Connessione testa/coda: allunga e accorcia la stessa connessione."
+    "version": "2.71.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.92/EditCircuit-Setup.exe",
+    "sha256": "044a745c9a05d3913ed028edb34f6e17e5a2c6277a9dc4d900f84b48df3deb39",
+    "size": 106066801,
+    "note": "Nel menu componenti il simbolo non copre più il titolo."
    }
   },
   "sizeLine": {
