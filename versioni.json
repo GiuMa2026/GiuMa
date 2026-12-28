@@ -45,16 +45,6 @@
     "note": "Controllo aggiornamenti a ogni apertura."
    }
   },
-  "itpmsEdit": {
-   "android": {
-    "versionName": "1.6",
-    "versionCode": 7,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v1.9/ITpmsEdit.apk",
-    "sha256": "3d072868bf226af72322606fffac46fbfd19516f4d8eadba57d30d3a74ea3538",
-    "size": 53928,
-    "note": "Controllo aggiornamenti a ogni apertura."
-   }
-  },
   "editCircuit": {
    "android": {
     "versionName": "2.71",
@@ -82,16 +72,6 @@
     "note": "Caduta regolabile."
    }
   },
-  "badaComeParli": {
-   "android": {
-    "versionName": "3.15",
-    "versionCode": 33,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.45/BadaComeParli.apk",
-    "sha256": "cdac2118a88bbdbbc2d133f72042998469be09638cdfddfe0e0d0463d55a7946",
-    "size": 70311953,
-    "note": "Voce gia' esistente: scegli Uomo/Donna/Bambino/Bambina e tocca Salva voce, compare anche in Voci salvate senza registrare di nuovo."
-   }
-  },
   "pneusEdit": {
    "android": {
     "versionName": "7.14",
@@ -107,22 +87,6 @@
     "sha256": "33dc6c955d2959e7a535a968020c27bd62c7df976602e52f89ea3767449ff25c",
     "size": 105891929,
     "note": "Aggiornamento Pneus Edit Windows 7.14.0: Riduci/ingrandisci i componenti, i numeri che girano restano visibili."
-   }
-  },
-  "paramTrailer": {
-   "android": {
-    "versionName": "1.15",      "versionCode": 16,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.90/ParamTrailer.apk",
-    "sha256": "fdaa965d9f930e0e5403c40bb2f7497bf70adf282779ac84f7bc496bb6a45ecf",
-    "size": 550894,
-    "note": "Aggiornamento ParamTrailer Android 1.15: ogni asse ha il suo Singolo/Doppio."
-  },
-  "windows": {
-   "version": "1.15.0",
-   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.90/ParamTrailer-Setup.exe",
-   "sha256": "fc1a1766a563336a74089b499b8bc15b2632c4b1cd59b4d36741884b4dca3173",
-   "size": 104935925,
-   "note": "Aggiornamento ParamTrailer Windows 1.15.0: ogni asse ha il suo Singolo/Doppio."
    }
   },
   "paramTrailerPro": {
@@ -180,12 +144,12 @@
   },
   "badaMulti": {
    "android": {
-    "versionName": "1.0",
-    "versionCode": 1,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.48/BadaMulti.apk",
-    "sha256": "6e927d30bd5eb623a6bd0ceeb59add9ce9f8ba3524b957acd87c6fc3e4121a57",
+    "versionName": "1.1",
+  "versionCode": 2,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.93/BadaMulti.apk",
+    "sha256": "3a4b8180c3f2d516a87b59d543308a5442210a089ee842bf933feb6ef92bce6c",
     "size": 2426921,
-    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web."}},
+    "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web. Novità 1.1: chiamata vocale partita."}},
     "myCardroid": {
     "android": {
       "note": "MyCardroid 1.17: catalogo auto aggiornato con Audi A4.",
