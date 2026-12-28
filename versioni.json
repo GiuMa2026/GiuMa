@@ -111,36 +111,36 @@
   },
   "paramTrailer": {
    "android": {
-    "versionName": "1.13",
-   "versionCode": 14,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.85/ParamTrailer.apk",
-    "sha256": "7e9b13a3d81e1534fd288c67a0049606b2fbf7336fb151d311def54b65f55273",
+    "versionName": "1.14",
+   "versionCode": 15,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.88/ParamTrailer.apk",
+    "sha256": "b8e23ddf7ade95e46d4ff1a28e1c05e8e2db687bd4c60b6a2ae3760206220066",
     "size": 550894,
-    "note": "Aggiornamento ParamTrailer Android 1.13: Cilindri freno, scheda nuova forzata."
+    "note": "Aggiornamento ParamTrailer Android 1.14: Note ufficio vede solo assi esistenti."
   },
   "windows": {
-   "version": "1.13.0",
-   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.85/ParamTrailer-Setup.exe",
-   "sha256": "19d3ea170071c768906194640e7544332378b21316f0b15fc54a46eb5c25a890",
-   "size": 104931282,
-   "note": "Aggiornamento ParamTrailer Windows 1.13.0: Cilindri freno, scheda nuova forzata."
+   "version": "1.14.0",
+   "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.88/ParamTrailer-Setup.exe",
+   "sha256": "31a0c6b214c089bc0296d28eba32d34d2790e520b5aed8c4bf56c61cae77df0c",
+   "size": 104952067,
+   "note": "Aggiornamento ParamTrailer Windows 1.14.0: Note ufficio vede solo assi esistenti."
    }
   },
   "paramTrailerPro": {
    "android": {
-    "versionName": "1.3",
-    "versionCode":  4,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.86/ParamTrailerPro.apk",
-    "sha256": "d43714f1962cfd35606b1672663694015d4ac316b0d33b4d21a3640303cbc616",
+    "versionName": "1.4",
+    "versionCode":  5,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.87/ParamTrailerPro.apk",
+    "sha256": "9ddfd5230a8b73c81f2860d2f104080f6865e6eb829dcd8e25030faec34278e3",
     "size": 727179,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.3: Cilindri freno, Tipo Singolo/Doppio, tendine 1-4 asse."
+    "note": "Aggiornamento ParamTrailer Pro Android 1.4: Note ufficio vede solo assi esistenti."
    },
    "windows": {
-    "version": "1.3.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.86/ParamTrailerPro-Setup.exe",
-    "sha256": "4a9c1601a4ffbee58bedb2430c932632bdcefa1278c80df0976a243e3f4e765f",
-    "size": 105157909,
-    "note": "Aggiornamento ParamTrailer Pro Windows 1.3.0: Cilindri freno, Tipo Singolo/Doppio, tendine 1-4 asse."
+    "version": "1.4.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.87/ParamTrailerPro-Setup.exe",
+    "sha256": "94504fef420735dadc21732491af390e33273c365a204f9b2e29e43b53075ca5",
+    "size": 105132610,
+    "note": "Aggiornamento ParamTrailer Pro Windows 1.4.0: Note ufficio vede solo assi esistenti."
    }
   },
   "dolceTeglia": {
