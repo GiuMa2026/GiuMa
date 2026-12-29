@@ -91,19 +91,19 @@
   },
   "paramTrailerPro": {
    "android": {
-    "versionName": "1.8",
-    "versionCode": 9,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.06/ParamTrailerPro.apk",
-    "sha256": "2637b812d199f693eff00fc541529a78fdbab913c65016eedffafdfde2a0237e",
+    "versionName": "1.9",
+    "versionCode": 10,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.07/ParamTrailerPro.apk",
+    "sha256": "a873efbafaf26f0f27fe19751133edacecc29e24786c048815a8bc50b207b28c",
     "size": 731275,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.8."
+    "note": "Aggiornamento ParamTrailer Pro Android 1.9."
    },
    "windows": {
-    "version": "1.8.0", 
-            "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.06/ParamTrailerPro-Setup.exe",
-    "sha256": "0672a80f7b078c580c26fb16d369a0d24c8e7b8636fe9e3823332570f325910f",
-    "size": 105180919,
-    "note": "Aggiornamento ParamTrailer Pro Windows 1.8.0."
+    "version": "1.9.0", 
+            "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.07/ParamTrailerPro-Setup.exe",
+    "sha256": "6925d9a97333ca6f93f18594bbb36e45f039e8371539d6b198c20e4c0f6a6d54",
+    "size": 105193477,
+    "note": "Aggiornamento ParamTrailer Pro Windows 1.9.0."
    }
   },
   "dolceTeglia": {
