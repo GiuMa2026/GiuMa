@@ -74,19 +74,19 @@
   },
   "pneusEdit": {
    "android": {
-    "versionName": "7.14",
-    "versionCode": 38,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.67/PneusEdit.apk",
-    "sha256": "93c9e7da67ea588cdf1341281c5c80f99f2c990658ce6e7f8947118fd7bd82af",
+    "versionName": "7.15",
+    "versionCode": 39,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.04/PneusEdit.apk",
+    "sha256": "f633e12653b8a1329b944438e40e171e693b314229805461aa8af756212a2c05",
     "size": 1127794,
-    "note": "Aggiornamento Pneus Edit Android 7.14: Riduci/ingrandisci i componenti, i numeri che girano restano visibili."
+    "note": "Aggiornamento Pneus Edit Android 7.15."
    },
    "windows": {
-    "version": "7.14.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.67/PneusEdit-Setup.exe",
-    "sha256": "33dc6c955d2959e7a535a968020c27bd62c7df976602e52f89ea3767449ff25c",
-    "size": 105891929,
-    "note": "Aggiornamento Pneus Edit Windows 7.14.0: Riduci/ingrandisci i componenti, i numeri che girano restano visibili."
+    "version": "7.15.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.04/PneusEdit-Setup.exe",
+    "sha256": "cfe2e091f778f257d4b5887dc581d6c6fbaede9033a997975807edafcd2951de",
+    "size": 105901659,
+    "note": "Aggiornamento Pneus Edit Windows 7.15.0."
    }
   },
   "paramTrailerPro": {
