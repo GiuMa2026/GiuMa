@@ -91,19 +91,19 @@
   },
   "paramTrailerPro": {
    "android": {
-    "versionName": "1.5",
-    "versionCode":6,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.89/ParamTrailerPro.apk",
-    "sha256": "5d9b74a6014fd2f26ba8412c5c10bec2f5018187b3fecd5512cf1f5b33544b73",
+    "versionName": "1.6",
+    "versionCode":7,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.03/ParamTrailerPro.apk",
+    "sha256": "5d0d86ffe3d97cc329263eaa4205c6c76cc703856bd53390c592781e24a51882",
     "size": 727179,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.5: ogni asse ha il suo Singolo/Doppio."
+    "note": "Aggiornamento ParamTrailer Pro Android 1.6: ogni asse ha il suo Singolo/Doppio."
    },
    "windows": {
-    "version": "1.5.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.89/ParamTrailerPro-Setup.exe",
-    "sha256": "799e98bd17480f1b630c00c7d5f7b6affca52ea3cddff296bdd79204d061db39",
-    "size": 105177452,
-    "note": "Aggiornamento ParamTrailer Pro Windows 1.5.0: ogni asse ha il suo Singolo/Doppio."
+    "version": "1.6.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.03/ParamTrailerPro-Setup.exe",
+    "sha256": "8358686786f6c53e0f469f6d58249977ed2b1fad0ec2e5edc91570c51d5725e0",
+    "size": 105165328,
+    "note": "Aggiornamento ParamTrailer Pro Windows 1.6.0: ogni asse ha il suo Singolo/Doppio."
    }
   },
   "dolceTeglia": {
