@@ -161,11 +161,11 @@
   }
 ,
     
-    "giumaIpTv": {"android": {"versionName": "2.1","versionCode": 12,
-        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.01/GiuMaIpTV.apk",
-        "sha256": "6f8108f25b46f11b06913efc62fdcab9e4b339ba0902fa12d7a3667cd12c3c6e",
+    "giumaIpTv": {"android": {"versionName": "2.2","versionCode": 13,
+        "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.02/GiuMaIpTV.apk",
+        "sha256": "9e74691d47125b53eeb739aab3dfd66d9763714c792668732453d17fbc869d34",
         "size": 3154365,
-        "note": "GiuMaIpTV 2.1: corretta la chiusura dell'app, prima non si chiudeva correttamente."
+        "note": "GiuMaIpTV 2.2: EPG con guida Ora/Dopo, solo Mia lista (tolti i canali Ufficiali). Ricaricare la lista una volta."
       }
     }
   }
