@@ -152,11 +152,11 @@
     "note": "Bada come parli Multi: max 4 giocatori ognuno col suo telefono, codice invito, cerca giocatori online, iPhone web. Novità 1.1: chiamata vocale partita."}},
     "myCardroid": {
     "android": {
-      "note": "MyCardroid 1.17: catalogo auto aggiornato con Audi A4.",
-    "sha256": "77267b00ef4ddd21951d0749e54be37be671def2571e952a7d3e05e41f38a3fa",
-    "size": 680601,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.91/MyCardroid.apk",
-    "versionCode": 18, "versionName": "1.17"
+      "note": "MyCardroid 1.18.",
+    "sha256": "af61245feee5a797775ec115b1f7dcfc542699c186a06901ad3e97207137f6e2",
+    "size": 684697,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.08/MyCardroid.apk",
+    "versionCode": 19, "versionName": "1.18"
     }
   }
 ,
