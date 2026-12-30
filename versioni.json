@@ -168,6 +168,6 @@
         "note": "GiuMaIpTV 2.2: EPG con guida Ora/Dopo, solo Mia lista (tolti i canali Ufficiali). Ricaricare la lista una volta."
       }
     }
-  ,"myNav":{"android":{"note":"MyNav 1.7.","sha256":"66d4c4a4b86d76c8b4faa095831904bc85a993cbf8ad9c4e3fdc8af30bee591e","size":1545781,"url":"https://github.com/GiuMa2026/GiuMa/releases/download/v3.09/MyNav.apk","versionCode":8,"versionName":"1.7"}}
+  ,"myNav":{"android":{"note":"MyNav 1.8.","sha256":"688d8a4cf4da31541d718796cab5c61dd08b48f43ecd9fefaf8adb00db4a2647","size":1549877,"url":"https://github.com/GiuMa2026/GiuMa/releases/download/v3.10/MyNav.apk","versionCode":9,"versionName":"1.8"}}
 }
 }
