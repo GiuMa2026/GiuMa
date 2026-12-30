@@ -47,19 +47,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.71",
-    "versionCode": 79,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.92/EditCircuit.apk",
-    "sha256": "565bd7bc307db2ac7fffdfff0d9db15d50c569e5906bd34fc24e71f7c38d6cc7",
+    "versionName": "2.72",
+    "versionCode": 80,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.12/EditCircuit.apk",
+    "sha256": "f07327001f13620fd73881a5cfe2386d882fd61201e5cc4502efb7d617ac3e26",
     "size": 1034555,
-    "note": "Nel menu componenti il simbolo non copre più il titolo."
+    "note": "Hella riparte, numeri 86/85, rele normale scatta a 24 V."
    },
    "windows": {
-    "version": "2.71.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.92/EditCircuit-Setup.exe",
-    "sha256": "044a745c9a05d3913ed028edb34f6e17e5a2c6277a9dc4d900f84b48df3deb39",
-    "size": 106066801,
-    "note": "Nel menu componenti il simbolo non copre più il titolo."
+    "version": "2.72.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.12/EditCircuit-Setup.exe",
+    "sha256": "d8e0555c4c5149f37b97503fe67db631d1634319132b371022d39ee772e389ab",
+    "size": 106095037,
+    "note": "Hella riparte, numeri 86/85, rele normale scatta a 24 V."
    }
   },
   "sizeLine": {
