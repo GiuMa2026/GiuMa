@@ -47,19 +47,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.72",
-    "versionCode": 80,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.12/EditCircuit.apk",
-    "sha256": "f07327001f13620fd73881a5cfe2386d882fd61201e5cc4502efb7d617ac3e26",
+    "versionName": "2.73",
+    "versionCode": 81,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.15/EditCircuit.apk",
+    "sha256": "50a817d61623ab6c2c5a92e2dc1e8c04bf0c3b7a466bbf97eaf0d0c84f7e5670",
     "size": 1034555,
-    "note": "Hella riparte, numeri 86/85, rele normale scatta a 24 V."
+    "note": "Hella: numeri originali vicino ai pallini."
    },
    "windows": {
-    "version": "2.72.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.12/EditCircuit-Setup.exe",
-    "sha256": "d8e0555c4c5149f37b97503fe67db631d1634319132b371022d39ee772e389ab",
-    "size": 106095037,
-    "note": "Hella riparte, numeri 86/85, rele normale scatta a 24 V."
+    "version": "2.73.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.15/EditCircuit-Setup.exe",
+    "sha256": "f264fbba4461a9118b57280cca616e115359c14d8ef0417f373f650bf34b895d",
+    "size": 106108731,
+    "note": "Hella: numeri originali vicino ai pallini."
    }
   },
   "sizeLine": {
