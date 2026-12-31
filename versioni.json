@@ -47,19 +47,19 @@
   },
   "editCircuit": {
    "android": {
-    "versionName": "2.73",
-    "versionCode": 81,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.15/EditCircuit.apk",
-    "sha256": "50a817d61623ab6c2c5a92e2dc1e8c04bf0c3b7a466bbf97eaf0d0c84f7e5670",
-    "size": 1034555,
-    "note": "Hella: numeri originali vicino ai pallini."
+    "versionName": "2.74",
+    "versionCode": 82,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.16/EditCircuit.apk",
+    "sha256": "a9c5176cedfc0c21792b83f2a6f67730fad05ffccf7552d1a0e4be1357182fa7",
+    "size": 1042747,
+    "note": "Niente ombre, Connessione obbligatoria 1-2 poi 1-3, percorso fili e grandezza componenti."
    },
    "windows": {
-    "version": "2.73.0",
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.15/EditCircuit-Setup.exe",
-    "sha256": "f264fbba4461a9118b57280cca616e115359c14d8ef0417f373f650bf34b895d",
-    "size": 106108731,
-    "note": "Hella: numeri originali vicino ai pallini."
+    "version": "2.74.0",
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.16/EditCircuit-Setup.exe",
+    "sha256": "91b49af5c6c15e45db5f86e4160a4d2920c6776a5ea77d31ea4211ac589d31e3",
+    "size": 15883809,
+    "note": "Niente ombre, Connessione obbligatoria 1-2 poi 1-3, percorso fili e grandezza componenti."
    }
   },
   "sizeLine": {
