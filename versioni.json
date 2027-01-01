@@ -20,12 +20,12 @@
   },
   "samarPro": {
    "android": {
-    "versionName": "1.11",
-      "versionCode": 12,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.23/SamarPro.apk",
-    "sha256": "be2422080d03c428d68acc798e798d6773e898edeb4a50a2829a6d9451f28d20",
-    "size": 435119,
-      "note": "Samar Pro 1.11."
+    "versionName": "1.12",
+      "versionCode": 13,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.24/SamarPro.apk",
+    "sha256": "c090a27df65e6add806ee17ed338fe7efa18ea5ec9b00460e673effab9686abf",
+    "size": 447407,
+      "note": "Samar Pro 1.12."
    },
    "windows": {
     "version": "1.5.0",
