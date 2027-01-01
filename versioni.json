@@ -20,12 +20,12 @@
   },
   "samarPro": {
    "android": {
-    "versionName": "1.8",
-    "versionCode": 9,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v2.16/SamarPro.apk",
-    "sha256": "b7389fea472a457ba7f247b1ffbbf6c10c7c30277a6e5823a0cf8dc0d6698db2",
-    "size": 418735,
-    "note": "Credenziali Operatore/Reparto, PIN condivisione, PIN ufficio, PDF Operatore-numero, In arrivo/Ordine ricevuto, correzioni notifiche vocali, nuova icona."
+    "versionName": "1.9",
+      "versionCode": 10,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.22/SamarPro.apk",
+    "sha256": "337be565d669abbf69e29ff68644b4c617bdeb744b3a952a10a5efd0b0246228",
+    "size": 431023,
+      "note": "Email rubrica 3D."
    },
    "windows": {
     "version": "1.5.0",
