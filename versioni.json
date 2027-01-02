@@ -89,14 +89,11 @@
     "note": "Aggiornamento Pneus Edit Windows 7.16.0."
    }
   },
-  "paramTrailerPro": {
-   "android": {
-    "versionName": "1.9",
-    "versionCode": 10,
-    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.07/ParamTrailerPro.apk",
-    "sha256": "a873efbafaf26f0f27fe19751133edacecc29e24786c048815a8bc50b207b28c",
-    "size": 731275,
-    "note": "Aggiornamento ParamTrailer Pro Android 1.9."
+  "paramTrailerPro": {    "android": {      "versionName": "1.11",      "versionCode": 12,
+    "url": "https://github.com/GiuMa2026/GiuMa/releases/download/v3.27/ParamTrailerPro.apk",
+    "sha256": "6263b1d5a75a28b33cbf0d6bb577902dbaab7d363de7e8115a12b033450fc8d1",
+    "size": 768140,
+    "note": "Aggiornamento ParamTrailer Pro Android 1.11."
    },
    "windows": {
     "version": "1.9.0", 
